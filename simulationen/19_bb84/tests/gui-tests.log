@@ -1,0 +1,50 @@
+PASS controls visible 1000
+PASS fixed bit Z/Z
+PASS single photon deterministic
+PASS basis mismatch
+PASS 100 no Eve
+PASS decimal Eve clears
+PASS invalid
+PASS clamp
+PASS slider
+PASS 1000 intercept
+PASS disclose matching basis sample
+PASS fresh sample invalidated
+PASS play
+PASS pause
+PASS clear
+PASS full reset
+PASS controls visible 1336
+PASS fixed bit Z/Z
+PASS single photon deterministic
+PASS basis mismatch
+PASS 100 no Eve
+PASS decimal Eve clears
+PASS invalid
+PASS clamp
+PASS slider
+PASS 1000 intercept
+PASS disclose matching basis sample
+PASS fresh sample invalidated
+PASS play
+PASS pause
+PASS clear
+PASS full reset
+PASS controls visible 1600
+PASS fixed bit Z/Z
+PASS single photon deterministic
+PASS basis mismatch
+PASS 100 no Eve
+PASS decimal Eve clears
+PASS invalid
+PASS clamp
+PASS slider
+PASS 1000 intercept
+PASS disclose matching basis sample
+PASS fresh sample invalidated
+PASS play
+PASS pause
+PASS clear
+PASS full reset
+PASS no Tk callback errors []
+49/49 PASS

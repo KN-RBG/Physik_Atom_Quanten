@@ -1,0 +1,11 @@
+test_born (__main__.Test.test_born) ... ok
+test_eve (__main__.Test.test_eve) ... ok
+test_fixed (__main__.Test.test_fixed) ... ok
+test_no_eve (__main__.Test.test_no_eve) ... ok
+test_sample (__main__.Test.test_sample) ... ok
+test_theory (__main__.Test.test_theory) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.276s
+
+OK
