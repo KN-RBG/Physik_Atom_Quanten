@@ -1,0 +1,10 @@
+test_bragg (__main__.ModelTests.test_bragg) ... ok
+test_inverse (__main__.ModelTests.test_inverse) ... ok
+test_lambda (__main__.ModelTests.test_lambda) ... ok
+test_monotonic (__main__.ModelTests.test_monotonic) ... ok
+test_radius_diameter (__main__.ModelTests.test_radius_diameter) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.033s
+
+OK

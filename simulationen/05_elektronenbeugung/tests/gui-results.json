@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Startwerte, vier Diagramme",
+    "passed": true
+  },
+  {
+    "name": "Innerer Modellring exakt rückgerechnet",
+    "passed": true
+  },
+  {
+    "name": "Spannung direkt",
+    "passed": true
+  },
+  {
+    "name": "Schirmentfernung direkt",
+    "passed": true
+  },
+  {
+    "name": "Messwert direkt",
+    "passed": true
+  },
+  {
+    "name": "Ungültiger Wert verworfen",
+    "passed": true
+  },
+  {
+    "name": "Spannungsregler",
+    "passed": true
+  },
+  {
+    "name": "Abstandsregler",
+    "passed": true
+  },
+  {
+    "name": "Messwertregler",
+    "passed": true
+  },
+  {
+    "name": "Klassische Näherung umschaltbar",
+    "passed": true
+  },
+  {
+    "name": "Relativistisch zurück",
+    "passed": true
+  },
+  {
+    "name": "Ebener Schirm und größere Radien",
+    "passed": true
+  },
+  {
+    "name": "Äußerer Ring",
+    "passed": true
+  },
+  {
+    "name": "Modellring übernehmen exakt",
+    "passed": true
+  },
+  {
+    "name": "Durchmesserumstellung erhält Radius",
+    "passed": true
+  },
+  {
+    "name": "Radius zurück",
+    "passed": true
+  },
+  {
+    "name": "Messung durch Mausklick",
+    "passed": true
+  },
+  {
+    "name": "Spannung per Klick",
+    "passed": true
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true
+  },
+  {
+    "name": "Kugelprojektion ungültig erkannt",
+    "passed": true
+  },
+  {
+    "name": "Controls sichtbar 1000",
+    "passed": true
+  },
+  {
+    "name": "Controls sichtbar 1880",
+    "passed": true
+  },
+  {
+    "name": "Keine Callback-Fehler",
+    "passed": true
+  }
+]
