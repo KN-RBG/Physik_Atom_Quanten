@@ -1,0 +1,22 @@
+OK Startwert Dunkelport
+OK Ein Photon, Detektor A
+OK 100 Photonen exakt A
+OK Phase 180°, Statistik zurückgesetzt und Dunkelport vertauscht
+OK Ein Photon am B
+OK Phase 90° per Slider
+OK Dunkelport-Kalibrierung
+OK Ein Absorber, 25/25/50 und Zeugenbedingung
+OK Statistik Summe 100
+OK Beide Absorber: Absorption
+OK Unterer Absorber symmetrisch
+OK T2 entfernt, 50/50
+OK Rate synchron
+OK Kontinuierliche Serie
+OK Pause hält Statistik
+OK Statistik löschen
+OK Ungültiger Wert
+OK Vollständiger Reset
+OK Kompakt alle Controls
+OK Keine Callback-Ausnahmen
+[]
+FINAL 20 / 20

@@ -1,0 +1,5 @@
+# Testbericht QM16 – Python
+- 36/36 Elemente unabhängig tabelliert, 288/288 Unterschalen auf Elektronenzahl, Pauli und Hund geprüft (einschließlich Cr/Cu); 3025/3025 Zustandskombinationen n≤5 unabhängig gegen E1-Regeln und Energiedifferenzen, 1/1 ungültige Kombination.
+- 17/17 tatsächliche Tk-GUI-Prüfgruppen: drei PC-Größen 1000×660, 1336×738, 1600×900, Cr/Cu, abhängige Quantenzahlbegrenzung, Dezimalkomma, Anfang, Start/Pause, Reset, keine Callback-Fehler. Direktstart als .py 6 s ohne Absturz. Screenshots aller Größen sowie Cr, Cu und verbotener Übergang visuell geprüft. Überlange Titel/Texte und Überlappungen bei kleinen Fenstern korrigiert, erneut geprüft.
+- Modellgrenzen: neutrale Atome Z≤36, idealisierte Grundzustandsbesetzung, keine realen Energien der Mehrelektronenatome; Wasserstoff nichtrelativistisch, Feinstruktur, Hyperfeinstruktur, Übergangsraten und Ionisationsspektrum nicht enthalten. Kein Windows-Test. Persönliche Freigabe offen.
+- Reproduzierbar: `python tests/test_reference.py`, `bash tests/run_gui_tests.sh`; Logs und PNG unter tests/.

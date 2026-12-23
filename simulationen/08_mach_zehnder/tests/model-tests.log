@@ -1,0 +1,11 @@
+test_block (__main__.Tests.test_block) ... ok
+test_both (__main__.Tests.test_both) ... ok
+test_dark (__main__.Tests.test_dark) ... ok
+test_norm (__main__.Tests.test_norm) ... ok
+test_open (__main__.Tests.test_open) ... ok
+test_phase (__main__.Tests.test_phase) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.062s
+
+OK
