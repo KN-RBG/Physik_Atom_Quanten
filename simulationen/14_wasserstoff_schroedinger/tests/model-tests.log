@@ -1,0 +1,11 @@
+test_ground (__main__.Tests.test_ground) ... ok
+test_levels (__main__.Tests.test_levels) ... ok
+test_norm (__main__.Tests.test_norm) ... ok
+test_other_eigen (__main__.Tests.test_other_eigen) ... ok
+test_trial (__main__.Tests.test_trial) ... ok
+test_z (__main__.Tests.test_z) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.621s
+
+OK

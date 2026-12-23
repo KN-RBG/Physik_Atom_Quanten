@@ -1,0 +1,17 @@
+OK Startwert Rateversuch
+OK Eigenwert numerisch übernimmt normierte Lösung
+OK Rohintegration separat
+OK 2s Eigenwert und ein Knoten
+OK 2p Eigenwert und null Knoten
+OK n dynamisch zulässig, 4f
+OK Z-Skalierung der Energie
+OK Bohr-Vergleichswert
+OK Feinwert direkt, Rateversuch ohne Dichte
+OK Regler für radialen Ausschnitt
+OK Grobwert direkt synchron
+OK Ungültiger n unter ell+1
+OK Vollständiger Reset
+OK Kompakt Controls vollständig
+OK Keine Callback-Ausnahmen
+[]
+FINAL 15 / 15
