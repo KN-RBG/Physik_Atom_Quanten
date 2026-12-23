@@ -1,0 +1,11 @@
+# QM11 – Wasserstoffspektrum und Bohrs Atommodell (JG1/JG2)
+
+**Python-Prototyp zur persönlichen Prüfung, nicht veröffentlicht.**
+
+`python wasserstoffspektrum.py` mit NumPy, Matplotlib, Pillow und Tkinter starten. Keine Netzwerkverbindung erforderlich.
+
+Wähle unteres und oberes Energieniveau (1≤n_unten<n_oben≤10), Emission, Photonenabsorption oder Stoßanregung. Der Übergang zeigt den diskreten Wechsel des atomaren Zustands; Start/Pause, Anfang und Startwerte. Bei Absorption wird die passende Photonenenergie über die Schaltfläche exakt gesetzt. Eingaben innerhalb der Rundung auf vier Dezimalstellen (±0,00005 eV) werden auf die exakte Energie zurückgeführt, keine reale Linienbreite. Ein nichtresonantes Photon lässt den gewählten Zustand unverändert. Stoßanregung ist im ausgewählten gebundenen Übergang bei hinreichender Energie möglich, die verbleibende Energie wird angegeben; Ionisation und konkurrierende Übergänge werden nicht simuliert.
+
+Serien Lyman, Balmer, Paschen, Brackett, Pfund, Humphreys oder alle gebundenen Übergänge bis n=10 anzeigen. Der breite Spektralbereich verwendet eine logarithmische Wellenlängenachse, daneben der sichtbare Bereich; UV/IR-Farben sind symbolisch. Klick ins Spektrum wählt die nächstgelegene angezeigte Linie. Die Niveaudarstellung kann ab n=2 vergrößert werden, wenn beide ausgewählten Niveaus dort liegen.
+
+Modell: Wasserstoff-Rydbergkonstante mit reduzierter Masse R_H = R∞/(1+m_e/m_p); E_n = −hcR_H/n², ΔE=hf=hc/λ₀. Vakuumwellenlängen unterscheiden sich geringfügig von Tabellenwerten in Luft (z. B. Hα 656,47 statt rund 656,28 nm). Historische Bohr-Radien proportional n², keine echten Elektronenbahnen oder kontinuierliche Zwischenenergien; Grenzen: nur Niveaudifferenzen, keine Übergangswahrscheinlichkeiten, Linienintensität, Auswahlregeln einzelner Unterniveaus, Fein-/Hyperfeinstruktur oder Ionisation.

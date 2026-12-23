@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Start, vier Diagramme, H-alpha",
+    "passed": true
+  },
+  {
+    "name": "Oberes n direkt",
+    "passed": true
+  },
+  {
+    "name": "Unteres n direkt",
+    "passed": true
+  },
+  {
+    "name": "Ungültige Reihenfolge abgelehnt",
+    "passed": true
+  },
+  {
+    "name": "Nichtganzzahliges Niveau abgelehnt",
+    "passed": true
+  },
+  {
+    "name": "Unteres n Slider",
+    "passed": true
+  },
+  {
+    "name": "Oberes n Slider",
+    "passed": true
+  },
+  {
+    "name": "Balmer-Serie",
+    "passed": true
+  },
+  {
+    "name": "Niveaubereich vergrößert",
+    "passed": true
+  },
+  {
+    "name": "Niveaubereich zurück",
+    "passed": true
+  },
+  {
+    "name": "Linienspektrum per Klick auswählbar",
+    "passed": true
+  },
+  {
+    "name": "Absorption aktiviert Energieeingabe",
+    "passed": true
+  },
+  {
+    "name": "Nichtresonantes Photon abgelehnt",
+    "passed": true
+  },
+  {
+    "name": "Resonanz-Preset exakt",
+    "passed": true
+  },
+  {
+    "name": "Animation startet und pausiert",
+    "passed": true
+  },
+  {
+    "name": "Anfang setzt diskreten Anfangszustand",
+    "passed": true
+  },
+  {
+    "name": "Resonante Absorption endet im oberen Zustand",
+    "passed": true
+  },
+  {
+    "name": "Stoßanregung zu wenig Energie",
+    "passed": true
+  },
+  {
+    "name": "Stoßangebot und Restenergie",
+    "passed": true
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true
+  },
+  {
+    "name": "Controls sichtbar 1000",
+    "passed": true
+  },
+  {
+    "name": "Controls sichtbar 1880",
+    "passed": true
+  },
+  {
+    "name": "Keine Callback-Fehler",
+    "passed": true
+  }
+]

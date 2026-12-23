@@ -1,0 +1,10 @@
+test_balmer (__main__.ModelTests.test_balmer) ... ok
+test_energy (__main__.ModelTests.test_energy) ... ok
+test_lyman (__main__.ModelTests.test_lyman) ... ok
+test_outcome (__main__.ModelTests.test_outcome) ... ok
+test_series (__main__.ModelTests.test_series) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
