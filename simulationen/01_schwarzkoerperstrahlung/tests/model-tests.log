@@ -1,0 +1,12 @@
+test_decimal (__main__.Test.test_decimal) ... ok
+test_integral (__main__.Test.test_integral) ... ok
+test_limits (__main__.Test.test_limits) ... ok
+test_peak (__main__.Test.test_peak) ... ok
+test_stefan (__main__.Test.test_stefan) ... ok
+test_transform (__main__.Test.test_transform) ... ok
+test_visible (__main__.Test.test_visible) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.197s
+
+OK
