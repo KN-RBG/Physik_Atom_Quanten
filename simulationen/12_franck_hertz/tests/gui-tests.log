@@ -1,0 +1,27 @@
+PASS Eingabe U
+PASS Eingabe G
+PASS Eingabe K
+PASS Eingabe w
+PASS Eingabe speed
+PASS NaN abgewehrt
+PASS Slider
+PASS Virtueller Messpunkt
+PASS Vakuum
+PASS Vakuum-Messwert
+PASS Vergleich aus
+PASS Messreihe löschen
+PASS Neues Elektron
+PASS Start/Pause
+PASS Pause stabil
+PASS Anfang
+PASS Spannungsscan
+PASS Vollständiger Reset
+PASS Screenshot QM12_Hg_1000x690
+PASS Screenshot QM12_Vakuum_1000x690
+PASS Screenshot QM12_Hg_1326x722
+PASS Screenshot QM12_Vakuum_1326x722
+PASS Screenshot QM12_Hg_1600x900
+PASS Screenshot QM12_Vakuum_1600x900
+PASS Screenshot QM12_Gegenfeld_1600x900
+PASS keine Callback-Ausnahmen
+26 passed
