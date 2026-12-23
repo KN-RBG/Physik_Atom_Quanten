@@ -1,0 +1,59 @@
+PASS controls visible 1000
+PASS decimal L
+PASS invalid
+PASS clamp
+PASS slider
+PASS distinct eigenstates
+PASS superposition
+PASS entry n2
+PASS entry p
+PASS entry phase
+PASS entry lo
+PASS entry hi
+PASS seek
+PASS rewind
+PASS play
+PASS pause
+PASS interval bound
+PASS interval reversed
+PASS full reset
+PASS controls visible 1336
+PASS decimal L
+PASS invalid
+PASS clamp
+PASS slider
+PASS distinct eigenstates
+PASS superposition
+PASS entry n2
+PASS entry p
+PASS entry phase
+PASS entry lo
+PASS entry hi
+PASS seek
+PASS rewind
+PASS play
+PASS pause
+PASS interval bound
+PASS interval reversed
+PASS full reset
+PASS controls visible 1600
+PASS decimal L
+PASS invalid
+PASS clamp
+PASS slider
+PASS distinct eigenstates
+PASS superposition
+PASS entry n2
+PASS entry p
+PASS entry phase
+PASS entry lo
+PASS entry hi
+PASS seek
+PASS rewind
+PASS play
+PASS pause
+PASS interval bound
+PASS interval reversed
+PASS full reset
+PASS no Tk callback errors []
+58/58 PASS
