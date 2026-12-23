@@ -1,0 +1,39 @@
+PASS Start |+>
+PASS Eingabe theta
+PASS Eingabe phi
+PASS Eingabe gamma
+PASS Eingabe rate
+PASS NaN abgewehrt
+PASS Slider
+PASS Klassisches Gemisch
+PASS Präparation
+PASS Gatter X
+PASS Gatter Z
+PASS Gatter H
+PASS Gatter S
+PASS X-Messbasis
+PASS Eine Messung
+PASS 100 Messungen
+PASS Start/Pause
+PASS Pause stabil
+PASS Zähler null
+PASS Projektionsmessung
+PASS Katze symbolisch
+PASS 2 Qubits
+PASS Bell-Versuch
+PASS Klassisch korreliert
+PASS Zielqubit 2
+PASS CNOT
+PASS Startwerte vollständig
+PASS Screenshot QM18_one_1000x690
+PASS Screenshot QM18_cat_1000x690
+PASS Screenshot QM18_two_1000x690
+PASS Screenshot QM18_one_1326x722
+PASS Screenshot QM18_cat_1326x722
+PASS Screenshot QM18_two_1326x722
+PASS Screenshot QM18_one_1600x900
+PASS Screenshot QM18_cat_1600x900
+PASS Screenshot QM18_two_1600x900
+PASS Screenshot QM18_Klassisch_Korreliert_1600x900
+PASS keine Callback-Ausnahmen
+38 passed
