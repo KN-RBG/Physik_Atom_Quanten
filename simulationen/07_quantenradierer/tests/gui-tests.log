@@ -1,0 +1,59 @@
+PASS controls visible 1000
+PASS entry a1
+PASS entry a2
+PASS entry theta
+PASS entry phase
+PASS invalid
+PASS clamp
+PASS slider
+PASS parallel
+PASS one photon
+PASS 100 photons
+PASS orthogonal reset
+PASS postselection preserves ensemble
+PASS complementary selection
+PASS analyzer off
+PASS play
+PASS pause
+PASS clear
+PASS full reset
+PASS controls visible 1336
+PASS entry a1
+PASS entry a2
+PASS entry theta
+PASS entry phase
+PASS invalid
+PASS clamp
+PASS slider
+PASS parallel
+PASS one photon
+PASS 100 photons
+PASS orthogonal reset
+PASS postselection preserves ensemble
+PASS complementary selection
+PASS analyzer off
+PASS play
+PASS pause
+PASS clear
+PASS full reset
+PASS controls visible 1600
+PASS entry a1
+PASS entry a2
+PASS entry theta
+PASS entry phase
+PASS invalid
+PASS clamp
+PASS slider
+PASS parallel
+PASS one photon
+PASS 100 photons
+PASS orthogonal reset
+PASS postselection preserves ensemble
+PASS complementary selection
+PASS analyzer off
+PASS play
+PASS pause
+PASS clear
+PASS full reset
+PASS no Tk callback errors []
+58/58 PASS
