@@ -5,7 +5,7 @@ Stand 23.12.2026. Python-Entwicklung im Main-Branch; noch keine persönliche Pyt
 | Nr. | Simulation | Entwicklungsstand | Python-Datei | HTML-Version | Testergebnisse | Freigaben / bekannte Probleme |
 |---|---|---|---|---|---|---|
 | 01 | Schwarzkörperstrahlung – Planck, Wien und Rayleigh-Jeans | Python in Entwicklung | — | — | — | Persönliche Python-Freigabe ausstehend. |
-| 02 | Hallwachs-Versuch | Python in Entwicklung | — | — | — | Persönliche Python-Freigabe ausstehend. |
+| 02 | Hallwachs-Versuch | Python wartet auf persönliche Freigabe | [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_Atom_Quanten/main/simulationen/02_hallwachs/hallwachs.py) | — | 8/8 Modelltests, 1/1 unabhängige ODE-Referenz (108×101 Werte), 18/18 echte Tk-GUI, Direktstart, 7 Screenshots; [Testbericht](simulationen/02_hallwachs/TESTBERICHT.md) | Analytisches begrenztes Potential-/Ladungs-Lehrmodell; ideal UV-Filter; persönliche Python-Freigabe offen. |
 | 03 | Äußerer Photoeffekt – Gegenspannung und Haltepotential | Python in Entwicklung | — | — | — | Persönliche Python-Freigabe ausstehend. |
 | 04 | Compton-Effekt | Python in Entwicklung | — | — | — | Persönliche Python-Freigabe ausstehend. |
 | 05 | Elektronenbeugung und de-Broglie-Wellenlänge | Python in Entwicklung | — | — | — | Persönliche Python-Freigabe ausstehend. |

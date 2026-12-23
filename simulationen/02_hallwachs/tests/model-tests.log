@@ -1,0 +1,13 @@
+test_charge_balance (__main__.Tests.test_charge_balance) ... ok
+test_energy (__main__.Tests.test_energy) ... ok
+test_flux (__main__.Tests.test_flux) ... ok
+test_glass (__main__.Tests.test_glass) ... ok
+test_neutral (__main__.Tests.test_neutral) ... ok
+test_positive (__main__.Tests.test_positive) ... ok
+test_uv (__main__.Tests.test_uv) ... ok
+test_visible (__main__.Tests.test_visible) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
