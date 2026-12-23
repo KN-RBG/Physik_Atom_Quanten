@@ -1,0 +1,3 @@
+# Prüfbericht QM15
+
+Modellprüfung: 60 Parametergruppen aller n≤4,l,m und reeller/komplexer Basis gegen unabhängige SciPy-Kugelflächenfunktionen, numerische Winkel-Normierung und Monte-Carlo-Radius; 10 Radialgruppen (Laguerrepolynome, Norm, mittlerer Radius) und 3 bekannte Werte (1s Ursprung, 2s Knoten, reelles 2p Orientierung). Alle bestanden. 15 tatsächliche Tk-GUI-Gruppen und separater Direktstart bei 1366×768; Screenshots zusätzlich 1000×660, 1920×1080 sowie d-Orbital und Treffer. Nach erster Sichtprüfung kurze Erklärung, MathText-Orbitalnamen, Ausschnitt und nodale Restwerte verbessert. Testprogramme und Logs unter tests/. Keine Windows- oder HTML-Prüfung. Das Modell zeigt statische stationäre Zustände, Schnitte und Projektionen, keine realen Elektronenbahnen.
