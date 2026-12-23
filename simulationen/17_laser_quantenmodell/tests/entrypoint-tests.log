@@ -1,0 +1,2 @@
+     0x200050 "17 – Laser als Quantensystem | JG1/JG2": ("tk" "Tk")  1334x722+10+10  +10+10
+PASS: standalone .py entry point opens its actual Tk window.

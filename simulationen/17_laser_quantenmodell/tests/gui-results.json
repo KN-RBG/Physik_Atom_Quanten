@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Start, drei Diagramme, Grundzustand",
+    "passed": true
+  },
+  {
+    "name": "Zahleingabe pump",
+    "passed": true
+  },
+  {
+    "name": "Zahleingabe stim",
+    "passed": true
+  },
+  {
+    "name": "Zahleingabe tempo",
+    "passed": true
+  },
+  {
+    "name": "Ungültiger Wert abgelehnt",
+    "passed": true
+  },
+  {
+    "name": "Slider pump",
+    "passed": true
+  },
+  {
+    "name": "Slider stim",
+    "passed": true
+  },
+  {
+    "name": "Slider tempo",
+    "passed": true
+  },
+  {
+    "name": "Absorption: einfallender Photonenzug",
+    "passed": true
+  },
+  {
+    "name": "Spontan: unterschiedliche Phasen",
+    "passed": true
+  },
+  {
+    "name": "Stimuliert: gleiche Frequenz und Phase",
+    "passed": true
+  },
+  {
+    "name": "Tatsächliche Animation und Pause",
+    "passed": true
+  },
+  {
+    "name": "Pause hält Zustand",
+    "passed": true
+  },
+  {
+    "name": "Tatsächliche Besetzungsinversion durch Pumpen",
+    "passed": true
+  },
+  {
+    "name": "Pumpe aus ohne Sprung der Population",
+    "passed": true
+  },
+  {
+    "name": "Anfang erhält Parameter und setzt Population zurück",
+    "passed": true
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true
+  },
+  {
+    "name": "Controls sichtbar 1000",
+    "passed": true
+  },
+  {
+    "name": "Controls sichtbar 1880",
+    "passed": true
+  },
+  {
+    "name": "Keine Callback-Fehler",
+    "passed": true
+  }
+]

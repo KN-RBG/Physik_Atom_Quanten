@@ -1,0 +1,10 @@
+test_conservation (__main__.ModelTests.test_conservation) ... ok
+test_no_pump (__main__.ModelTests.test_no_pump) ... ok
+test_relaxation (__main__.ModelTests.test_relaxation) ... ok
+test_stim (__main__.ModelTests.test_stim) ... ok
+test_waves (__main__.ModelTests.test_waves) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.098s
+
+OK

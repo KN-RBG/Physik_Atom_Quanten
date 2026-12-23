@@ -1,0 +1,21 @@
+OK Start, drei Diagramme, Grundzustand
+OK Zahleingabe pump
+OK Zahleingabe stim
+OK Zahleingabe tempo
+OK Ungültiger Wert abgelehnt
+OK Slider pump
+OK Slider stim
+OK Slider tempo
+OK Absorption: einfallender Photonenzug
+OK Spontan: unterschiedliche Phasen
+OK Stimuliert: gleiche Frequenz und Phase
+OK Tatsächliche Animation und Pause
+OK Pause hält Zustand
+OK Tatsächliche Besetzungsinversion durch Pumpen
+OK Pumpe aus ohne Sprung der Population
+OK Anfang erhält Parameter und setzt Population zurück
+OK Vollständiger Reset
+OK Controls sichtbar 1000
+OK Controls sichtbar 1880
+OK Keine Callback-Fehler
+FINAL 20 / 20
