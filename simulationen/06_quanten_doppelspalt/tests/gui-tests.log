@@ -1,0 +1,33 @@
+PASS Einzeltreffer
+PASS 100 Treffer
+PASS Eingabe/Reset lam
+PASS Eingabe/Reset d
+PASS Eingabe/Reset b1
+PASS Eingabe/Reset b2
+PASS Eingabe/Reset L
+PASS NaN abgewehrt
+PASS Slider
+PASS links
+PASS rechts
+PASS Wegmarkierung
+PASS Theorie aus
+PASS Vergleich ein
+PASS Trefferrate
+PASS Start/Pause
+PASS Pause stabil
+PASS Anfang
+PASS Elektronen
+PASS Klassisch kein Wegmarker
+PASS Startwerte vollständig
+PASS Screenshot QM06_photon_1000x690
+PASS Screenshot QM06_electron_1000x690
+PASS Screenshot QM06_classical_1000x690
+PASS Screenshot QM06_photon_1326x722
+PASS Screenshot QM06_electron_1326x722
+PASS Screenshot QM06_classical_1326x722
+PASS Screenshot QM06_photon_1600x900
+PASS Screenshot QM06_electron_1600x900
+PASS Screenshot QM06_classical_1600x900
+PASS Screenshot QM06_Wegmarkierung_1600x900
+PASS keine Callback-Ausnahmen
+32 passed
