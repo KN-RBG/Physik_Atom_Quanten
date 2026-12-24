@@ -112,16 +112,16 @@ class Simulation(App):
  def on_reset(self):self.edited('Z')
  def draw(self):
   self.clear();a,b,c,d=self.ax;Z=int(self.p['Z']);cfg=configuration(Z);i=tuple(int(self.p[k]) for k in ('ni','li','mi'));f=tuple(int(self.p[k]) for k in ('nf','lf','mf'));E,ok,msg=transition(i,f)
-  a.set_title('Orbitalbesetzung: '+ELEMENTS[Z-1]+r' ($Z='+str(Z)+'$)');a.axis('off');a.set_xlim(0,7);a.set_ylim(-.75,8.5)
+  a.set_title('Orbitalbesetzung: '+ELEMENTS[Z-1]+r' ($Z='+str(Z)+'$)');a.axis('off');a.set_xlim(0,7);a.set_ylim(-.95,8.5)
   left=math.floor(Z*self.progress+1e-9)
   for j,((n,l),k) in enumerate(cfg.items()):
-   yy=7.6-j;g=2*l+1;a.text(.05,yy,f'{n}{LETTERS[l]}',va='center');occ=orbital_occupancy(l,min(k,left));left=max(0,left-k)
+   yy=.6+j;g=2*l+1;a.text(.05,yy,f'{n}{LETTERS[l]}',va='center');occ=orbital_occupancy(l,min(k,left));left=max(0,left-k)
    for idx,(u,v) in enumerate(occ):
     xx=1.1+idx*.9;a.add_patch(Rectangle((xx,yy-.35),.76,.7,edgecolor='#a0b0ba',facecolor='#f5f7fa'))
     if u:a.annotate('',(xx+.25,yy+.27),(xx+.25,yy-.26),arrowprops={'arrowstyle':'-|>','color':BLUE,'lw':1.4})
     if v:a.annotate('',(xx+.52,yy-.27),(xx+.52,yy+.26),arrowprops={'arrowstyle':'-|>','color':RED,'lw':1.4})
-   a.text(6.1,yy,str(k),ha='center',va='center')
-  a.text(.05,-.55,'Max. 2 Elektronen je Orbital (Spin ↑↓).',fontsize=8)
+   a.text(6.35,yy,str(k),ha='center',va='center')
+  a.annotate('',(5.7,8.),(5.7,.1),arrowprops={'arrowstyle':'->','color':'#536477','lw':1.});a.text(5.6,4.2,'Aufbaufolge',rotation=90,ha='right',va='center',color='#536477',fontsize=8);a.text(6.35,8.15,'Ziel',ha='center',fontsize=8);a.text(.05,-.72,'Max. 2 Elektronen je Orbital (Spin ↑↓).',fontsize=8)
   shell=[sum(k for (n,l),k in cfg.items() if n==j) for j in range(1,5)];b.bar([1,2,3,4],shell,color=BLUE);b.set_xticks([1,2,3,4]);b.set_xlabel(r'$n$');b.set_ylabel('Elektronenzahl');b.set_title('Schalenbesetzung (Ziel)');b.set_ylim(0,23);b.text(.5,.95,'$'+r'\;'.join(f'{n}\\mathrm{{{LETTERS[l]}}}^{{{k}}}' for (n,l),k in cfg.items() if k)+'$',transform=b.transAxes,ha='center',va='top',fontsize=8)
   c.set_title('Energieniveaus – Wasserstoff');c.set_xlim(0,1);c.set_xticks([]);c.set_ylabel(r'$E$ / eV');c.set_ylim(-14.6,2.7)
   for n in range(1,6):
