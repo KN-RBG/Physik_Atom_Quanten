@@ -6,6 +6,7 @@ OK Direct chirp
 OK FFT enabled
 OK Slit disables chirp
 OK Slit explains divergence
+OK Slit labels and sharp edges
 OK Wave hidden
 OK Markers hidden
 OK Slider width
@@ -14,5 +15,7 @@ OK Pause retains width
 OK Reset
 OK Axes labels inside figure
 OK Axes labels inside figure
+OK Spalt vergrößert sichtbar
+OK Axes labels inside figure
 OK No callback errors
-17 GUI groups
+20 GUI groups

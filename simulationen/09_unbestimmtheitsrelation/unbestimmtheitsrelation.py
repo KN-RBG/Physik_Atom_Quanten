@@ -92,7 +92,7 @@ class MathLabel(_ttk.Label):
 import tkinter as tk
 from tkinter import ttk
 HBAR=6.62607015e-34/(2*np.pi);P_UNIT=HBAR/1e-9
-MODES=("Gaußpaket","Scharfer Einzelspalt")
+MODES=("Gaußpaket","Einzelspalt (ideal rechteckig)")
 @dataclass(frozen=True)
 class Parameters:
     width:float=.7 # sigma nm in Gaussian, b nm in slit
@@ -130,10 +130,10 @@ class App:
         self.playbtn=ttk.Button(left,text="Breite variieren – Start",command=self.toggle);self.playbtn.pack(fill="x",pady=4)
         self.resetbtn=ttk.Button(left,text="Standardwerte",command=self.reset);self.resetbtn.pack(fill="x",pady=4)
         self.status=tk.StringVar();ttk.Label(left,textvariable=self.status,foreground=RED,wraplength=265).pack(fill="x")
-        ttk.Label(left,text="Die Animation verändert die Präparation (Breitenparameter), nicht die physikalische Zeit. Die Fourier-Verteilungen beschreiben denselben Zustand.",wraplength=265,justify="left").pack(anchor="w",pady=6)
+        ttk.Label(left,text="Die Animation variiert die Breite der Zustandspräparation, nicht die physikalische Zeit.",wraplength=265,justify="left").pack(anchor="w",pady=6)
         self.explain=tk.StringVar();ttk.Label(left,textvariable=self.explain,wraplength=265,justify="left",foreground=NAVY).pack(anchor="w")
         right=ttk.Frame(body,padding=(7,0,0,0));right.pack(side="left",fill="both",expand=True);self.info=tk.StringVar();MathLabel(right,textvariable=self.info,size=10,color=NAVY).pack(anchor="w",fill="x",pady=3)
-        self.fig=Figure(figsize=(9,6),dpi=100,facecolor=WHITE);gs=self.fig.add_gridspec(2,2,left=.17,right=.95,top=.93,bottom=.16,wspace=.31,hspace=.48,height_ratios=[1,1.15]);self.wave=self.fig.add_subplot(gs[0,:]);self.loc=self.fig.add_subplot(gs[1,0]);self.mom=self.fig.add_subplot(gs[1,1]);self.canvas=FigureCanvasTkAgg(self.fig,master=right);self.canvas.get_tk_widget().pack(fill="both",expand=True)
+        self.fig=Figure(figsize=(9,6),dpi=100,facecolor=WHITE);gs=self.fig.add_gridspec(2,2,left=.17,right=.95,top=.93,bottom=.16,wspace=.44,hspace=.48,height_ratios=[1,1.15]);self.wave=self.fig.add_subplot(gs[0,:]);self.loc=self.fig.add_subplot(gs[1,0]);self.mom=self.fig.add_subplot(gs[1,1]);self.canvas=FigureCanvasTkAgg(self.fig,master=right);self.canvas.get_tk_widget().pack(fill="both",expand=True)
         self.guard=False;self.sync();self.draw();r.after(90,self.tick)
     def sync(self):
         self.guard=True
@@ -177,9 +177,10 @@ class App:
             self.info.set(rf"$\Delta x={fmt(dx)}\,\mathrm{{nm}}$   $\Delta p={fmt(dk)}\,\hbar/\mathrm{{nm}}$   $\Delta x\Delta p={fmt(dx*dk)}\,\hbar$   $\geq\hbar/2$"+"\n"+rf"$p_0={fmt(p.k0)}\,\hbar/\mathrm{{nm}}$   $\chi={fmt(p.chirp)}$ · normierte Verteilungen")
             self.explain.set("Gaußpaket ohne quadratische Phase: minimale Unbestimmtheit. Eine quadratische Phase kann die Impulsbreite erhöhen, ohne die Ortsdichte zu ändern.")
         else:
-            self.info.set(rf"$b={fmt(p.width)}\,\mathrm{{nm}}$   $\Delta x={fmt(dx)}\,\mathrm{{nm}}$   $p_\mathrm{{erste\,Nullstelle}}-p_0=\pm {fmt(dk)}\,\hbar/\mathrm{{nm}}$"+"\n"+r"$\Delta p$ (Standardabweichung) divergiert beim ideal scharfen Spalt! Nullstellenabstand ist keine Standardabweichung.")
-            self.explain.set("Ein idealer Rechteckspalt liefert sinc²-Impulsdichte mit langen Flanken. Die Standardabweichung des Impulses ist unendlich; die erste Nullstelle kennzeichnet nur eine andere Breite.")
-        x=np.linspace(-max(3,5*p.width),max(3,5*p.width),2001);q=psi(x,p)
+            self.info.set(rf"$b={fmt(p.width)}\,\mathrm{{nm}}$   $\Delta x={fmt(dx)}\,\mathrm{{nm}}$   $p_\mathrm{{erste\,Nullstelle}}-p_0=\pm {fmt(dk)}\,\hbar/\mathrm{{nm}}$"+"\n"+r"Bei abrupten Kanten divergiert $\Delta p$. Nullstellenabstand $\ne\Delta p$.")
+            self.explain.set("Ein ideal rechteckiger Einzelspalt der Breite b lässt innerhalb der Öffnung überall gleich viel durch; an den Kanten fällt die Wellenfunktion abrupt auf null. Die Impulsdichte hat lange Ausläufer. Die erste Nullstelle misst die Breite des Hauptmaximums, nicht die Standardabweichung Δp.")
+        xrange=max(3,5*p.width) if gauss else max(.4,2*p.width)
+        x=np.linspace(-xrange,xrange,2001);q=psi(x,p)
         krange=max(8,5*dk) if gauss else 3*dk;k=np.linspace(p.k0-krange,p.k0+krange,2001);y=dens(k,p)
         for a in (self.wave,self.loc,self.mom):a.clear();a.grid(color=GRID,linewidth=.7)
         if self.waves.get():
@@ -187,6 +188,14 @@ class App:
         else:self.wave.text(.5,.5,"Wellenfunktion ausgeblendet",transform=self.wave.transAxes,ha="center")
         self.wave.set_xlim(x[0],x[-1]);self.wave.set_xlabel(r"Ort $x$ in nm");self.wave.set_ylabel(r"$\psi$ in nm$^{-1/2}$");self.wave.set_title("Ortswellenfunktion",fontsize=11,color=NAVY)
         self.loc.plot(x,abs(q)**2,color=BLUE,lw=2);self.loc.fill_between(x,0,abs(q)**2,color=BLUE,alpha=.12);self.loc.set_xlim(x[0],x[-1]);self.loc.set_ylim(0,1.12*max(abs(q)**2));self.loc.set_xlabel(r"Ort $x$ in nm");self.loc.set_ylabel(r"$|\psi(x)|^2$ in nm$^{-1}$");self.loc.set_title("Ortswahrscheinlichkeitsdichte",fontsize=10,color=NAVY)
+        if not gauss:
+            self.loc.axvspan(x[0],-p.width/2,color=GRID,alpha=.55,zorder=0)
+            self.loc.axvspan(p.width/2,x[-1],color=GRID,alpha=.55,zorder=0)
+            self.loc.annotate("",xy=(p.width/2,.84/p.width),xytext=(-p.width/2,.84/p.width),arrowprops=dict(arrowstyle="<->",color=INK,lw=1.6))
+            self.loc.text(0,.84/p.width,r"$b$",ha="center",va="bottom",fontsize=10,color=INK)
+            self.loc.text(.04,.08,"Blende",transform=self.loc.transAxes,fontsize=8,color=MUTED)
+            self.loc.text(.96,.08,"Blende",transform=self.loc.transAxes,ha="right",fontsize=8,color=MUTED)
+            self.loc.set_title("Rechteckige Spaltöffnung · Ortsdichte",fontsize=10,color=NAVY)
         self.mom.plot(k,y,color=GREEN,lw=2,label="Analytisch");self.mom.fill_between(k,0,y,color=GREEN,alpha=.12)
         if self.fft.get():
             kk,ff=fourier_fft(self.mode,p);mask=(kk>=k[0])&(kk<=k[-1]);self.mom.plot(kk[mask],ff[mask],color=RED,ls="--",label="Numerische FFT")
@@ -196,7 +205,7 @@ class App:
             for kk in [p.k0-dk,p.k0+dk]:self.mom.axvline(kk,color=PURPLE,ls="--")
             self.loc.text(.03,.94,r"$\pm\Delta x$",transform=self.loc.transAxes,va="top",color=PURPLE,fontsize=9);self.mom.text(.03,.94,r"$p_0\pm\Delta p$" if gauss else "1. Nullstellen",transform=self.mom.transAxes,va="top",color=PURPLE,fontsize=9)
         for ax in (self.wave,self.loc,self.mom):
-            ax.xaxis.set_major_locator(MaxNLocator(5));ax.yaxis.set_major_locator(MaxNLocator(5));ax.xaxis.set_major_formatter(FuncFormatter(lambda x,pos:fmt(x,2)));ax.yaxis.set_major_formatter(FuncFormatter(lambda x,pos:fmt(x,2)))
+            ax.xaxis.set_major_locator(MaxNLocator(5));ax.yaxis.set_major_locator(MaxNLocator(5));ax.xaxis.set_major_formatter(FuncFormatter(lambda x,pos:fmt(x,3)));ax.yaxis.set_major_formatter(FuncFormatter(lambda x,pos:fmt(x,3)))
         self.canvas.draw() if immediate else self.canvas.draw_idle()
 def main():r=tk.Tk();App(r);r.mainloop()
 if __name__=="__main__":main()
