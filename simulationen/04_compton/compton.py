@@ -3,11 +3,17 @@ import numpy as np
 import matplotlib
 from matplotlib.figure import Figure
 from matplotlib.ticker import FuncFormatter
-from matplotlib.patches import FancyArrowPatch,Rectangle,Circle
+from matplotlib.patches import FancyArrowPatch,Rectangle,Circle,Arc
+from matplotlib.lines import Line2D
 matplotlib.rcParams.update({'font.family':'DejaVu Sans','mathtext.fontset':'dejavusans','font.size':10,'axes.titlesize':11,'axes.labelsize':10})
 BG='#f5f7fa'; INK='#203248'; BLUE='#246da3'; RED='#c83d42'; GREEN='#21815e'; GOLD='#c58b30'
 def fmt(v,n=3):return f'{float(v):.{n}f}'.rstrip('0').rstrip('.').replace('.',',') or '0'
 def tick(v,p):return fmt(v)
+def mathnum(v,n=5):
+ if v!=0 and abs(v)<10**(-n):
+  exp=math.floor(math.log10(abs(v)))
+  return fmt(v/10**exp,3).replace(',','{,}')+r'\cdot10^{'+str(exp)+'}'
+ return fmt(v,n).replace(',','{,}')
 class App:
  def __init__(self,root):
   import tkinter as tk
@@ -81,16 +87,47 @@ def scatter(w,b):
  return wp,e,ep,T,px,py
 class Simulation(App):
  def build(self):
-  self.row('w','Wellenlänge',r'\lambda','pm',1,1000,1,25);self.row('b','Streuwinkel',r'\beta','°',0,180,1,90);self.buttons();self.hint('Freies, anfangs ruhendes Elektron. Der Winkel ist vorgegeben, keine Streuwahrscheinlichkeit. Pfeile zeigen Impulse, nicht Teilchenbahnen. Animation: Winkelscan von 0° zum eingestellten Winkel.')
+  self.row('w','Wellenlänge',r'\lambda','pm',1,1000,1,25);self.row('b','Streuwinkel',r'\beta','°',0,180,1,90);self.buttons()
+  for color,desc,symbol in [(BLUE,'Einfallendes Photon',r'\vec p'),(GREEN,'Gestreutes Photon',r'\vec p^{\,\prime}'),(RED,'Elektron nach Stoß',r'\vec p_\mathrm{e}')]:
+   row=self.ttk.Frame(self.controls);row.pack(fill='x',pady=1);self.tk.Label(row,text='━',fg=color,bg=BG,font=('DejaVu Sans',17,'bold')).pack(side='left');self.label(row,symbol);self.ttk.Label(row,text='  '+desc).pack(side='left')
+  self.vector_read=self.tk.StringVar();self.ttk.Label(self.controls,textvariable=self.vector_read,justify='left',wraplength=252).pack(fill='x',pady=6)
+  self.hint('Freies, anfangs ruhendes Elektron. Pfeillängen entsprechen den Impulsbeträgen relativ zum einfallenden Photon. Keine Teilchenbahnen. Animation: Winkelscan von 0° zum eingestellten Winkel.')
  def draw(self):
   self.clear();w,b=self.p['w'],self.p['b']*self.progress;wp,e,ep,T,px,py=scatter(w,b);r=math.radians(b);p=np.hypot(px,py);a,c,d,f=self.ax
-  a.set_title('Impulsvektoren am Stoßpunkt');a.set_aspect('equal');a.set_xlim(-1.22,2.1);a.set_ylim(-1.22,1.22);a.axis('off');a.scatter([0],[0],s=40,c=INK)
-  def arrow(ax,p0,p1,color,label):
-   if np.linalg.norm(np.subtract(p1,p0))>1e-8:ax.add_patch(FancyArrowPatch(p0,p1,arrowstyle='-|>',mutation_scale=15,color=color,lw=2));ax.text(*p1,label,color=color,fontsize=10)
-  arrow(a,(-1,0),(0,0),BLUE,r'$\vec p$');arrow(a,(0,0),(ep/e*np.cos(r),ep/e*np.sin(r)),GREEN,r'$\vec p\,^\prime$');arrow(a,(0,0),(px/e,py/e),RED,r'$\vec p_\mathrm{e}$');a.text(-1.05,-1.1,r'$\beta='+fmt(b,1).replace(',','{,}')+r'^\circ$; Pfeillänge relativ zu $p$')
-  c.set_title('Impulsbilanz (Vektoraddition)');c.set_aspect('equal');c.set_xlim(-1.15,2.1);c.set_ylim(-1.2,1.2);c.axhline(0,color='#c4ccd2');c.axvline(0,color='#c4ccd2');c.set_xlabel(r'$p_x/p$');c.set_ylabel(r'$p_y/p$');q=(ep/e*np.cos(r),ep/e*np.sin(r));arrow(c,(0,0),q,GREEN,r'$\vec p\,^\prime$');arrow(c,q,(1,0),RED,r'$\vec p_\mathrm{e}$');arrow(c,(0,0),(1,0),BLUE,'');c.set_title(r'$\vec p=\vec p\,^\prime+\vec p_\mathrm{e}$')
-  ang=np.linspace(0,b,181);W,E,EP,TT,_,_=scatter(w,ang);d.plot(ang,W-w,color=BLUE,label=r'$\Delta\lambda$');d.scatter([b],[wp-w],color=BLUE);d.set_xlim(0,180);d.set_ylim(0,2*LC*1.08);d.set_xlabel(r'$\beta$ / °');d.set_ylabel(r'$\Delta\lambda$ / pm');d.grid(alpha=.3);d.set_title(r'$\Delta\lambda=\lambda_\mathrm{C}(1-\cos\beta)$')
-  f.bar(['vorher','nachher'],[e/1000,ep/1000],color=GREEN,label='Photon');f.bar(['vorher','nachher'],[0,T/1000],bottom=[e/1000,ep/1000],color=RED,label='Elektron (kinetisch)');f.set_xticks([0,1],['vorher','nachher']);f.set_ylim(0,1.18*e/1000);f.set_ylabel(r'$E$ / keV');f.legend(loc='upper right',fontsize=8);f.set_title('Energiebilanz ohne Ruheenergie');f.text(.5,.03,r"$\lambda^\prime="+fmt(wp).replace(',','{,}')+r"\,\mathrm{pm}$"+'\n'+r'$E_\mathrm{kin}='+fmt(T/1000,5).replace(',','{,}')+r'\,\mathrm{keV}$',transform=f.transAxes,ha='center',va='bottom',bbox=dict(facecolor='white',alpha=.9,edgecolor='none'))
+  # No endpoint labels: these become illegible where vectors meet
+  # or are parallel. Fixed colour key in sidebar is independent of angle.
+  q=(ep/e*np.cos(r),ep/e*np.sin(r));v=(px/e,py/e)
+  def arrow(ax,p0,p1,color,*,lw=2.6,ls='-',z=3):
+   length=float(np.linalg.norm(np.subtract(p1,p0)))
+   if length>1e-8:
+    # Arrowhead scales DOWN on short vectors; ends remain exact.
+    heads=min(15,max(1.0,12*length))
+    ax.add_patch(FancyArrowPatch(p0,p1,arrowstyle='-|>',mutation_scale=heads,color=color,lw=lw,linestyle=ls,shrinkA=0,shrinkB=0,zorder=z))
+  def view(ax,xs,ys,grid=False):
+   ax.set_aspect('equal',adjustable='box')
+   ax.set_xlim(min(xs)-.18,max(xs)+.18)
+   ax.set_ylim(min(min(ys)-.18,-.42),max(max(ys)+.18,.42))
+   if not grid:ax.axis('off')
+  a.set_title('Streuung · Impulse vor und nach dem Stoß')
+  view(a,[-1,0,q[0],v[0]],[0,q[1],v[1]])
+  a.axhline(0,color='#c4ccd2',ls=':',lw=1,zorder=1)
+  arrow(a,(-1,0),(0,0),BLUE,lw=5,z=2);arrow(a,(0,0),q,GREEN);arrow(a,(0,0),v,RED)
+  a.scatter([0],[0],s=14,c=INK,zorder=1)
+  if b>=12:
+   rad=min(.30,max(.08,ep/e*.65));a.add_patch(Arc((0,0),2*rad,2*rad,theta1=0,theta2=b,color=GOLD,lw=1.6,zorder=2))
+   # Arc carries no moving text: the numerical angle is fixed below.
+  a.text(.5,.015,r'$\beta='+fmt(b,1).replace(',','{,}')+r'^\circ$',transform=a.transAxes,ha='center',va='bottom',color=GOLD,bbox=dict(facecolor='white',edgecolor='none',pad=1))
+  c.set_title(r'$\vec p=\vec p^{\,\prime}+\vec p_\mathrm{e}$ · Impulsbilanz')
+  view(c,[0,1,q[0]],[0,q[1]],True)
+  c.axhline(0,color='#c4ccd2',lw=.8);c.axvline(0,color='#c4ccd2',lw=.8)
+  c.set_xlabel(r'$p_x/p$');c.set_ylabel(r'$p_y/p$')
+  # Blue first and thicker: coincident vectors stay recognizable at 0°
+  # and 180° as a blue outline under the other colours.
+  arrow(c,(0,0),(1,0),BLUE,lw=5,z=2);arrow(c,(0,0),q,GREEN,lw=4 if b>=179 else 2.6);arrow(c,q,(1,0),RED)
+  c.scatter([0],[0],s=18,c=INK,zorder=5)
+  self.vector_read.set('Relative Pfeillängen:\nEinfallend: 1\nGestreut: '+fmt(ep/e,5)+'\nElektron: '+fmt(float(p/e),6)+(' (kein Rückstoß)' if p==0 else ''))
+  ang=np.linspace(0,b,181);W,E,EP,TT,_,_=scatter(w,ang);d.plot(ang,W-w,color=BLUE,label=r'$\Delta\lambda$');d.scatter([b],[wp-w],color=BLUE,clip_on=False);d.set_xlim(0,180);d.set_ylim(0,2*LC*1.08);d.set_xlabel(r'$\beta$ / °');d.set_ylabel(r'$\Delta\lambda$ / pm');d.grid(alpha=.3);d.set_title(r'$\Delta\lambda=\lambda_\mathrm{C}(1-\cos\beta)$')
+  f.bar(['vorher','nachher'],[e/1000,ep/1000],color=GREEN,label='Photon');f.bar(['vorher','nachher'],[0,T/1000],bottom=[e/1000,ep/1000],color=RED,label='Elektron (kinetisch)');f.set_xticks([0,1],['vorher','nachher']);f.set_ylim(0,1.18*e/1000);f.set_ylabel(r'$E$ / keV');f.legend(loc='upper right',fontsize=8);f.set_title('Energiebilanz ohne Ruheenergie');f.text(.5,.03,r"$\lambda^\prime="+fmt(wp).replace(',','{,}')+r"\,\mathrm{pm}$"+'\n'+r'$E_\mathrm{kin}='+mathnum(T/1000)+r'\,\mathrm{keV}$',transform=f.transAxes,ha='center',va='bottom',bbox=dict(facecolor='white',alpha=.9,edgecolor='none'))
   self.canvas.draw()
 if __name__=='__main__':
  import tkinter as tk
