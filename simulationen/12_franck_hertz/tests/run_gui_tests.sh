@@ -16,7 +16,7 @@ cat >/tmp/qm12-fonts.conf <<'XML'
 XML
 export FONTCONFIG_FILE=/tmp/qm12-fonts.conf
 export XAUTHORITY=/tmp/qm12-x/Xauthority
-export QM12_DISPLAY=${QM12_DISPLAY:-190}
+export QM12_DISPLAY=${QM12_DISPLAY:-439}
 export DISPLAY=127.0.0.1:$QM12_DISPLAY
 : > "$XAUTHORITY"; chmod 600 "$XAUTHORITY"
 cookie=$(python -c 'import secrets;print(secrets.token_hex(16))')

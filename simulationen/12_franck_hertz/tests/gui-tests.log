@@ -22,6 +22,7 @@ PASS Screenshot QM12_Hg_1326x722
 PASS Screenshot QM12_Vakuum_1326x722
 PASS Screenshot QM12_Hg_1600x900
 PASS Screenshot QM12_Vakuum_1600x900
+PASS Gegenfeld-Fall tatsächlich reflektiert
 PASS Screenshot QM12_Gegenfeld_1600x900
 PASS keine Callback-Ausnahmen
-26 passed
+27 passed

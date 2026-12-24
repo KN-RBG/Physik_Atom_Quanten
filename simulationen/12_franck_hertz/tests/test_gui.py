@@ -2,7 +2,7 @@ import sys,time,pathlib
 from PIL import ImageGrab
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]))
 import tkinter as tk
-from franck_hertz import App,current
+from franck_hertz import App,current,energy_profile
 r=tk.Tk();errors=[];r.report_callback_exception=lambda *e:errors.append(e);app=App(r);n=0
 def check(v,t):
  global n
@@ -38,6 +38,6 @@ for w,h in [(1000,690),(1326,722),(1600,900)]:
  r.geometry(f"{w}x{h}+0+0");update(.15)
  for gas in [True,False]:
   app.rad[gas].invoke();app.buttons["measure"].invoke();update();snap(f"QM12_{'Hg' if gas else 'Vakuum'}_{w}x{h}")
-app.rad[True].invoke();entry("U","10,3");app.buttons["play"].invoke();update(.6);app.buttons["play"].invoke();snap("QM12_Gegenfeld_1600x900")
+app.rad[True].invoke();entry("U","11,2");check(not energy_profile(app.E0,app.p["U"],app.p["G"],app.p["K"],True,app.seed)[3],"Gegenfeld-Fall tatsächlich reflektiert");app.buttons["play"].invoke();update(.6);app.buttons["play"].invoke();snap("QM12_Gegenfeld_1600x900")
 check(not errors,"keine Callback-Ausnahmen")
 print(n,"passed");app.close()
