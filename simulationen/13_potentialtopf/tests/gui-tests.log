@@ -1,4 +1,13 @@
 PASS controls visible 1000
+PASS default eigenvalue scan
+PASS imaginary part hidden
+PASS imaginary part toggle on
+PASS imaginary part toggle off
+PASS fixed energy scale
+PASS scan rewind
+PASS optional eigenphase
+PASS phase seek 0.25
+PASS imaginary curve in phase mode
 PASS decimal L
 PASS invalid
 PASS clamp
@@ -10,7 +19,7 @@ PASS entry p
 PASS entry phase
 PASS entry lo
 PASS entry hi
-PASS seek
+PASS seek, full superposition values and controls
 PASS rewind
 PASS play
 PASS pause
@@ -18,6 +27,15 @@ PASS interval bound
 PASS interval reversed
 PASS full reset
 PASS controls visible 1336
+PASS default eigenvalue scan
+PASS imaginary part hidden
+PASS imaginary part toggle on
+PASS imaginary part toggle off
+PASS fixed energy scale
+PASS scan rewind
+PASS optional eigenphase
+PASS phase seek 0.25
+PASS imaginary curve in phase mode
 PASS decimal L
 PASS invalid
 PASS clamp
@@ -29,7 +47,7 @@ PASS entry p
 PASS entry phase
 PASS entry lo
 PASS entry hi
-PASS seek
+PASS seek, full superposition values and controls
 PASS rewind
 PASS play
 PASS pause
@@ -37,6 +55,15 @@ PASS interval bound
 PASS interval reversed
 PASS full reset
 PASS controls visible 1600
+PASS default eigenvalue scan
+PASS imaginary part hidden
+PASS imaginary part toggle on
+PASS imaginary part toggle off
+PASS fixed energy scale
+PASS scan rewind
+PASS optional eigenphase
+PASS phase seek 0.25
+PASS imaginary curve in phase mode
 PASS decimal L
 PASS invalid
 PASS clamp
@@ -48,12 +75,17 @@ PASS entry p
 PASS entry phase
 PASS entry lo
 PASS entry hi
-PASS seek
+PASS seek, full superposition values and controls
 PASS rewind
 PASS play
 PASS pause
 PASS interval bound
 PASS interval reversed
 PASS full reset
+PASS real timer progresses in eigenvalues, no phase oscillation
+PASS scan pause
+PASS scan stops at n=8
+PASS restart from completed scan
+PASS complete new controls reset
 PASS no Tk callback errors []
-58/58 PASS
+90/90 PASS

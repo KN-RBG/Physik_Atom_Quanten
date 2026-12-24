@@ -6,6 +6,6 @@ test_stationary (__main__.Test.test_stationary) ... ok
 test_superposition (__main__.Test.test_superposition) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.526s
+Ran 6 tests in 0.638s
 
 OK
