@@ -144,7 +144,9 @@ def entryfmt(value):
     return fmt(value,4,True)
 
 H=6.62607015e-34;C=299792458.;E=1.602176634e-19;RINF=10973731.56816;M_RATIO=1836.15267343;RH=RINF/(1+1/M_RATIO);EH=H*C*RH/E;A0=5.29177210544e-11
-MODES=('Emission','Absorption (Photon)','Stoßanregung')
+MODES=('Emission','Absorption (Photon)','Stoßanregung (Elektron)')
+PRESETS=('Hα: rotes Licht','Hβ: blaugrünes Licht','Lyman-α: UV-Licht','Passendes Photon','Unpassendes Photon','Stoß: Überschussenergie','Stoß: zu wenig Energie')
+PRESET_VALUES=((2,3,0,2.),(2,4,0,2.),(1,2,0,2.),(2,3,1,None),(2,3,1,1.),(2,3,2,3.),(2,3,2,1.))
 SERIES=('Alle (n ≤ 10)','Lyman (n = 1)','Balmer (n = 2)','Paschen (n = 3)','Brackett (n = 4)','Pfund (n = 5)','Humphreys (n = 6)')
 SCOLS=['#7657b3','#1759a7','#16805d','#bd7527','#b6383d','#536477','#708090','#8494a2','#9daab3']
 @dataclass(frozen=True)
@@ -191,20 +193,21 @@ class App:
         root.title('11 – Wasserstoffspektrum und Bohrs Atommodell | JG1/JG2');sw,sh=root.winfo_screenwidth(),root.winfo_screenheight();root.geometry(f"{min(1340,sw-32)}x{min(790,sh-46)}+10+10");root.minsize(min(980,sw-20),min(620,sh-20));root.configure(bg=BG);root.columnconfigure(0,weight=1);root.rowconfigure(1,weight=1);self.style()
         h=tk.Frame(root,bg='#f5f7fa',padx=12,pady=8);h.grid(row=0,column=0,sticky='ew');tk.Label(h,text='11 – Wasserstoffspektrum und Bohrs Atommodell',font=(UI_FONT,19,'bold'),bg='#f5f7fa',fg='#203248',anchor='w').pack(fill='x');tk.Label(h,text='Kursstufe JG1/JG2 · Quantisierte Energien und atomare Übergänge',font=(UI_FONT,10),bg='#f5f7fa',fg='#536477',anchor='w').pack(fill='x')
         body=ttk.Frame(root,padding=(8,5));body.grid(row=1,column=0,sticky='nsew');body.rowconfigure(0,weight=1);body.columnconfigure(1,weight=1);left=ttk.Frame(body);left.grid(row=0,column=0,sticky='nsew',padx=(0,7));left.columnconfigure(0,weight=1);left.rowconfigure(2,weight=1)
-        par=ttk.LabelFrame(left,text='Übergang und Anregung',padding=5);par.grid(row=0,column=0,sticky='ew',pady=(0,4));par.columnconfigure(1,weight=1)
-        self.mode=tk.StringVar();ttk.Label(par,text='Vorgang',style='Card.TLabel').grid(row=0,column=0,sticky='w');self.modebox=ttk.Combobox(par,textvariable=self.mode,values=MODES,state='readonly',width=22);self.modebox.grid(row=0,column=1,columnspan=2,sticky='ew');self.modebox.bind('<<ComboboxSelected>>',lambda _:self.change('mode',MODES.index(self.mode.get())))
+        par=ttk.LabelFrame(left,text='1 – Beispiel und Vorgang wählen',padding=5);par.grid(row=0,column=0,sticky='ew',pady=(0,4));par.columnconfigure(1,weight=1)
+        self.mode=tk.StringVar();ttk.Label(par,text='Vorgang',style='Card.TLabel').grid(row=1,column=0,sticky='w');self.modebox=ttk.Combobox(par,textvariable=self.mode,values=MODES,state='readonly',width=24);self.modebox.grid(row=1,column=1,columnspan=2,sticky='ew');self.modebox.bind('<<ComboboxSelected>>',lambda _:self.change('mode',MODES.index(self.mode.get())))
+        self.preset_var=tk.StringVar(value=PRESETS[0]);self.presetbox=ttk.Combobox(par,textvariable=self.preset_var,values=PRESETS,state='readonly',width=24);ttk.Label(par,text='Beispiel',style='Card.TLabel').grid(row=0,column=0,sticky='w');self.presetbox.grid(row=0,column=1,columnspan=2,sticky='ew',pady=(0,3));self.presetbox.bind('<<ComboboxSelected>>',lambda _:self.preset(PRESETS.index(self.preset_var.get())))
         self.vars={};self.scales={};self.entries={}
-        self.field(par,1,'lower',r'Unteres $n$',1,9,1);self.field(par,2,'upper',r'Oberes $n$',2,10,1)
-        self.field(par,3,'incoming',r'$E_\mathrm{zu}$ / eV',0,16,.01);self.match=ttk.Button(par,text='Passende Energie einstellen',command=self.match_energy);self.match.grid(row=4,column=0,columnspan=3,sticky='ew',pady=2)
-        row=ttk.Frame(par,style='Card.TFrame');row.grid(row=5,column=0,columnspan=3,sticky='ew',pady=3)
+        self.field(par,2,'lower',r'Unteres Niveau $n_\mathrm{u}$',1,9,1);self.field(par,3,'upper',r'Oberes Niveau $n_\mathrm{o}$',2,10,1)
+        self.field(par,4,'incoming',r'$E_\mathrm{zu}$ / eV',0,16,.01);self.match=ttk.Button(par,text='Passende Energie wählen',command=self.match_energy);self.match.grid(row=5,column=0,columnspan=3,sticky='ew',pady=2)
+        row=ttk.Frame(par,style='Card.TFrame');row.grid(row=6,column=0,columnspan=3,sticky='ew',pady=3)
         for i in range(3):row.columnconfigure(i,weight=1)
-        self.play=ttk.Button(row,text='Übergang',command=self.toggle,style='Primary.TButton');self.play.grid(row=0,column=0,sticky='ew',padx=1);self.begin=ttk.Button(row,text='Anfang',command=self.rewind);self.begin.grid(row=0,column=1,sticky='ew',padx=1);self.reset_button=ttk.Button(row,text='Startwerte',command=self.reset);self.reset_button.grid(row=0,column=2,sticky='ew',padx=1)
-        spec=ttk.LabelFrame(left,text='Spektrum und Energieniveaus',padding=5);spec.grid(row=1,column=0,sticky='ew',pady=(0,4));spec.columnconfigure(1,weight=1)
+        self.play=ttk.Button(row,text='Start',command=self.toggle,style='Primary.TButton');self.play.grid(row=0,column=0,sticky='ew',padx=1);self.begin=ttk.Button(row,text='Anfang',command=self.rewind);self.begin.grid(row=0,column=1,sticky='ew',padx=1);self.reset_button=ttk.Button(row,text='Startwerte',command=self.reset);self.reset_button.grid(row=0,column=2,sticky='ew',padx=1)
+        spec=ttk.LabelFrame(left,text='2 – Spektrum untersuchen',padding=5);spec.grid(row=1,column=0,sticky='ew',pady=(0,4));spec.columnconfigure(1,weight=1)
         self.series=tk.StringVar();ttk.Label(spec,text='Serie',style='Card.TLabel').grid(row=0,column=0,sticky='w');self.seriesbox=ttk.Combobox(spec,textvariable=self.series,values=SERIES,state='readonly',width=22);self.seriesbox.grid(row=0,column=1,sticky='ew');self.seriesbox.bind('<<ComboboxSelected>>',lambda _:self.change('series',SERIES.index(self.series.get())))
         self.zoom=tk.BooleanVar();self.zoomcheck=ttk.Checkbutton(spec,text='Energiebereich ab n = 2 vergrößern',variable=self.zoom,style='Card.TCheckbutton',command=lambda:self.change('zoom',self.zoom.get()));self.zoomcheck.grid(row=1,column=0,columnspan=2,sticky='w')
         MathLabel(spec,text=r'$E_n=-hcR_\mathrm{H}/n^2$'+'\n'+r'$\Delta E=hf=hc/\lambda_0$',style='Small.TLabel',color=MUTED).grid(row=2,column=0,columnspan=2,sticky='w')
-        info=ttk.LabelFrame(left,text='Energiebilanz',padding=5);info.grid(row=2,column=0,sticky='nsew');self.balance=tk.StringVar();MathLabel(info,textvariable=self.balance,style='Card.TLabel',color=NAVY).pack(anchor='w')
-        MathLabel(info,text='Bohr-Bild historisch: keine reale\nElektronenbahn. Gebundene Niveaus;\nkeine Fein-/Hyperfeinstruktur.',style='Small.TLabel',color=MUTED).pack(anchor='w',pady=3)
+        info=ttk.LabelFrame(left,text='3 – Ergebnis und Energiebilanz',padding=5);info.grid(row=2,column=0,sticky='nsew');self.guide=tk.StringVar();ttk.Label(info,textvariable=self.guide,style='Small.TLabel',wraplength=280,justify='left').pack(anchor='w',pady=(0,3));self.balance=tk.StringVar();MathLabel(info,textvariable=self.balance,style='Card.TLabel',color=NAVY).pack(anchor='w')
+        
         right=ttk.LabelFrame(body,text='Energieniveaus und Wasserstofflinien',padding=4);right.grid(row=0,column=1,sticky='nsew');right.columnconfigure(0,weight=1);right.rowconfigure(1,weight=1);self.readout=tk.StringVar();self.note=tk.StringVar();self.status=tk.StringVar()
         MathLabel(right,textvariable=self.readout,style='Card.TLabel',anchor='w').grid(row=0,column=0,sticky='ew',padx=3)
         self.fig=Figure(figsize=(7,5),dpi=100,facecolor=WHITE);gs=self.fig.add_gridspec(2,2,left=.10,right=.95,bottom=.12,top=.93,wspace=.31,hspace=.57)
@@ -223,16 +226,22 @@ class App:
             for k in self.vars:self.vars[k].set(entryfmt(getattr(self.p,k)));self.scales[k].set(getattr(self.p,k))
             for w in (self.entries['incoming'],self.scales['incoming'],self.match):w.state(['disabled'] if self.p.mode==0 else ['!disabled'])
         finally:self.updating=False
-        self.play.configure(text='Pause' if self.running else 'Übergang')
+        self.play.configure(text='Pause' if self.running else 'Start' if self.phase==0 else 'Erneut' if self.phase>=1 else 'Weiter')
+        self.match.configure(text='Resonanzenergie wählen' if self.p.mode==1 else 'Mindestenergie wählen' if self.p.mode==2 else 'Keine Zufuhr nötig')
+    def preset(self,i):
+        lo,hi,mode,ein=PRESET_VALUES[i];ein=transition(lo,hi)[0] if ein is None else ein
+        self.p=Params(lower=lo,upper=hi,mode=mode,incoming=ein,series=lo if lo<=6 else 0,zoom=lo>=2);self.preset_var.set(PRESETS[i]);self.rewind()
     def change(self,k,v):
         try:
             if k in ('lower','upper') and v==round(v):v=int(v)
             if k=='incoming' and self.p.mode==1 and math.isfinite(v) and abs(v-transition(self.p.lower,self.p.upper)[0])<=.00005:v=transition(self.p.lower,self.p.upper)[0]
             p=replace(self.p,**{k:v})
+            if k=='series' and v and p.lower!=v:p=replace(p,lower=v,upper=max(v+1,p.upper))
+            elif k in ('lower','upper') and p.series and p.series!=p.lower:p=replace(p,series=0)
         except (ValueError,TypeError,OverflowError) as e:self.status.set(str(e));self.sync();return
         if p!=self.p:
             # Series/zoom are views; transitions change initial state.
-            self.p=p
+            self.p=p;self.preset_var.set('Eigene Einstellung')
             if k not in ('series','zoom'):self.running=False;self.phase=0.
             self.draw()
         self.sync()
@@ -252,18 +261,18 @@ class App:
             self.running=True;self.last=time.monotonic()
         self.sync();self.draw()
     def rewind(self):self.running=False;self.phase=0.;self.sync();self.draw()
-    def reset(self):self.p=Params();self.rewind()
+    def reset(self):self.p=Params();self.preset_var.set(PRESETS[0]);self.rewind()
     def clicked(self,e):
         if e.button!=1 or e.xdata is None or e.inaxes not in (self.axS,self.axV):return
         candidates=[v for v in lines(self.p.series) if e.inaxes==self.axS or 380<=v[4]<=750]
         if not candidates or e.xdata<=0:return
-        lo,hi,*_=min(candidates,key=lambda v:abs(math.log(v[4]/e.xdata)) if e.inaxes==self.axS else abs(v[4]-e.xdata));self.p=replace(self.p,lower=lo,upper=hi);self.rewind()
+        lo,hi,*_=min(candidates,key=lambda v:abs(math.log(v[4]/e.xdata)) if e.inaxes==self.axS else abs(v[4]-e.xdata));self.p=replace(self.p,lower=lo,upper=hi);self.preset_var.set('Eigene Einstellung');self.rewind()
     def axes(self,a,x,y):
         a.clear();a.set_xlabel(x,fontsize=9,labelpad=1);a.set_ylabel(y,fontsize=9,labelpad=2);a.tick_params(labelsize=8);a.grid(True,color=GRID,lw=.7);a.set_axisbelow(True);a.xaxis.set_major_locator(MaxNLocator(5));a.yaxis.set_major_locator(MaxNLocator(5));f=FuncFormatter(lambda v,_:mathnum(v,2));a.xaxis.set_major_formatter(f);a.yaxis.set_major_formatter(f)
         for sp in a.spines.values():sp.set_color(BORDER)
     def draw(self):
         p=self.p;d,f,w=transition(p.lower,p.upper);ok,ph,rest=outcome(p);done=self.phase>=.5 and ok;start=p.upper if p.mode==0 else p.lower;end=p.lower if p.mode==0 else p.upper;level=end if done else start;self.current=(d,f,w,ok,ph,rest,level)
-        a=self.axE;self.axes(a,'',r'$E$ / eV');a.set_title('Energieniveaus',loc='left',fontsize=10,color=NAVY);a.set_xlim(0,1);a.set_xticks([]);zoom=p.zoom and p.lower>=2;a.set_ylim(-3.8 if zoom else -14.4,.7)
+        a=self.axE;self.axes(a,'',r'$E$ / eV');a.set_title('Energieniveaus',loc='left',fontsize=10,color=NAVY);a.set_xlim(-.12,1.08);a.set_xticks([]);zoom=p.zoom and p.lower>=2;a.set_ylim(-3.8 if zoom else -14.4,1.0)
         for n in range(1,11):
             en=float(energy(n));a.plot([.12,.78],[en,en],color=PURPLE if n in (p.lower,p.upper) else MUTED,lw=2 if n in (p.lower,p.upper) else .75)
             if n==p.upper:a.text(.09,en,r'$n$='+str(n),fontsize=8,va='center',ha='right',color=PURPLE,clip_on=True)
@@ -295,7 +304,8 @@ class App:
             if (not vis or 380<=w<=750):ax.vlines(w,0,1.03,color=wavecolor(w) if 380<=w<=750 else SCOLS[p.lower-1],lw=3);ax.annotate(r'$\lambda$='+mathnum(w,2)+' nm',xy=(w,1),xytext=(0,3),textcoords='offset points',ha='center',fontsize=8,color=NAVY,clip_on=True)
         self.readout.set(r'$\Delta E$ = '+mathnum(d,4)+' eV  |  '+r'$f$ = '+mathnum(f/1e12,2)+' THz  |  '+r'$\lambda_0$ = '+mathnum(w,2)+' nm')
         self.balance.set(r'$E_\mathrm{unten}$ = '+mathnum(float(energy(p.lower)),4)+' eV\n'+r'$E_\mathrm{oben}$ = '+mathnum(float(energy(p.upper)),4)+' eV\n'+r'$\Delta E$ = '+mathnum(d,4)+' eV\n'+(('Photon abgegeben: ' if done else 'Photon beim Übergang: ')+mathnum(d,4)+' eV' if p.mode==0 else (('Photon absorbiert: ' if done else 'Photon passend: ')+mathnum(d,4)+' eV' if ok else 'Photon nicht resonant.') if p.mode==1 else ('Restenergie: '+mathnum(rest,3)+' eV' if ok else 'Energie nicht ausreichend.'))+'\n'+r'$n_\mathrm{aktuell}$ = '+str(level))
-        self.note.set('Linienpositionen, keine Intensitäten; UV/IR symbolische Farben.\nLinie anklickbar. Bohr-Radien proportional zu '+r'$n^2$'+'; kein räumlicher Elektronenpfad.')
+        self.guide.set(('Start: oben; nach „Start“ fällt das Atom ins untere Niveau und sendet ein Photon aus.' if p.mode==0 else 'Start: unten. Wähle die Energie des Photons; bei Resonanz wird es absorbiert.' if p.mode==1 else 'Start: unten. Wähle die Stoßenergie; oberhalb der Schwelle bleibt dem Stoßelektron Restenergie.') if self.phase<.5 else ('Beobachte: '+('Photon abgegeben.' if p.mode==0 else 'Photon aufgenommen.' if p.mode==1 and ok else 'Stoß regt Atom an.' if ok else 'Kein Niveauwechsel.')+' Wähle im Spektrum eine andere Linie.'))
+        self.note.set('Spektrallinie anklicken: Niveaus ändern sich. Keine Intensitäten.\nUV/IR schematisch; Bohr-Bild: keine reale Elektronenbahn.')
         self.status.set(('Übergang energetisch möglich.' if ok else 'Kein Übergang in das gewählte Niveau.')+(' Ideale Resonanz (Eingaberundung); keine Linienbreite.' if p.mode==1 else ' Nur ausgewählter gebundener Übergang; keine Ionisation.' if p.mode==2 else ' Emissionsphoton trägt die Übergangsenergie.'))
         self.g.draw_idle()
     def tick(self):

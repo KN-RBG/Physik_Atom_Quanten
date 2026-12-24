@@ -17,6 +17,10 @@ def loop(t):
  while time.monotonic()-start<t:flush();time.sleep(.02)
 root=tk.Tk();err=[];root.report_callback_exception=lambda t,v,tb:err.append(str(v));a=m.App(root);root.geometry('1326x722+10+10');flush()
 check('Start, vier Diagramme, H-alpha',a.p==m.Params() and len(a.fig.axes)==4 and abs(a.current[2]-656.47)<.1);shot('QM11_Start_1366x768.png')
+for i in range(len(m.PRESETS)):
+ a.presetbox.current(i);a.presetbox.event_generate('<<ComboboxSelected>>');flush()
+ lo,hi,mo,ei=m.PRESET_VALUES[i];check('Beispiel '+str(i+1),(a.p.lower,a.p.upper,a.p.mode)==(lo,hi,mo) and bool(a.guide.get()))
+a.reset_button.invoke();flush()
 ent('upper','5');check('Oberes n direkt',a.p.upper==5)
 ent('lower','3');check('Unteres n direkt',a.p.lower==3)
 p=a.p;ent('lower','6');check('Ungültige Reihenfolge abgelehnt',a.p==p)
