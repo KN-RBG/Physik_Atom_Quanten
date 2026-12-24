@@ -15,7 +15,7 @@ WIEN=H*C/(K*X_L);NU_FACTOR=K*X_N/H
 NAVY="#16384d";INK="#253946";BLUE="#246da3";RED="#c83d42";GREEN="#21815e";GOLD="#bb751b";GRAY="#6e8492"
 LIGHT="#f1f6fa";BG="#e8eff4";GRID="#d9e3eb"
 DEFAULT={"T":3000.,"T2":5800.}
-SPEC=(("T","Temperatur","T","K",300,10000,50),("T2","Vergleich","T₂","K",300,10000,50))
+SPEC=(("T","Temperatur (blau)","T₁","K",300,10000,50),("T2","Temperatur (rot)","T₂","K",300,10000,50))
 MODES=("Wellenlänge","Frequenz")
 def fmt(v,n=3):
     if not math.isfinite(float(v)):return "–"
@@ -73,25 +73,27 @@ class App:
         self.canvas=FigureCanvasTkAgg(self.fig,master=body);self.canvas.get_tk_widget().grid(row=0,column=1,sticky="nsew",padx=(6,0))
         self.canvas.get_tk_widget().bind("<Configure>",lambda e:root.after_idle(self.resize),add="+")
         self.p=dict(DEFAULT);self.pending=None;self.syncing=False
-        self.mode=tk.StringVar(value=MODES[0]);self.compare=tk.BooleanVar(value=True);self.rj=tk.BooleanVar(value=True);self.wien=tk.BooleanVar(value=False);self.log=tk.BooleanVar(value=False)
+        self.mode=tk.StringVar(value=MODES[0]);self.compare=tk.BooleanVar(value=True);self.rj=tk.BooleanVar(value=True);self.wien=tk.BooleanVar(value=False);self.log=tk.BooleanVar(value=True);self.target=tk.StringVar(value="T₁ (blau)")
         self.msg=tk.StringVar(value="");self.values={};self.fields={};self.sliders={};self.entries={}
         ttk.Label(self.left,text="Spektraldarstellung",font=("DejaVu Sans",10,"bold")).pack(anchor="w")
         self.mode_box=ttk.Combobox(self.left,textvariable=self.mode,values=MODES,state="readonly");self.mode_box.pack(fill="x");self.mode_box.bind("<<ComboboxSelected>>",lambda e:self.request_draw())
         for spec in SPEC:self.add_row(*spec)
-        self.compare_btn=ttk.Checkbutton(self.left,text="Zweite Planck-Kurve (T₂)",variable=self.compare,command=self.option);self.compare_btn.pack(anchor="w",pady=(4,0))
-        self.rj_btn=ttk.Checkbutton(self.left,text="Rayleigh-Jeans-Gesetz",variable=self.rj,command=self.request_draw);self.rj_btn.pack(anchor="w")
-        self.wien_btn=ttk.Checkbutton(self.left,text="Wiensche Näherung",variable=self.wien,command=self.request_draw);self.wien_btn.pack(anchor="w")
+        self.compare_btn=ttk.Checkbutton(self.left,text="Zweite Temperatur einblenden",variable=self.compare,command=self.option);self.compare_btn.pack(anchor="w",pady=(4,0))
+        self.rj_btn=ttk.Checkbutton(self.left,text="Rayleigh-Jeans (für T₁)",variable=self.rj,command=self.request_draw);self.rj_btn.pack(anchor="w")
+        self.wien_btn=ttk.Checkbutton(self.left,text="Wiensche Näherung (für T₁)",variable=self.wien,command=self.request_draw);self.wien_btn.pack(anchor="w")
         self.log_btn=ttk.Checkbutton(self.left,text="Logarithmische Achsen",variable=self.log,command=self.request_draw);self.log_btn.pack(anchor="w")
         ttk.Label(self.left,text="Temperatur-Beispiele",font=("DejaVu Sans",10,"bold")).pack(anchor="w",pady=(6,1))
         self.presets={}
+        self.target_box=ttk.Combobox(self.left,textvariable=self.target,values=("T₁ (blau)","T₂ (rot)"),state="readonly");self.target_box.pack(fill="x")
+        self.target_box.bind("<<ComboboxSelected>>",lambda e:self.request_draw())
         for pair in [(("Raum",300),("Glühend",1200)),(("Glühlampe",2700),("Sonne",5772))]:
             row=ttk.Frame(self.left);row.pack(fill="x",pady=1)
             for label,v in pair:
-                b=ttk.Button(row,text=label,command=lambda T=v:self.change("T",T),width=12);b.pack(side="left",expand=True,fill="x",padx=1);self.presets[label]=b
+                b=ttk.Button(row,text=label,command=lambda T=v:self.change(self.target_key(),T),width=12);b.pack(side="left",expand=True,fill="x",padx=1);self.presets[label]=b
         self.reset_btn=ttk.Button(self.left,text="Startwerte",command=self.reset,style="Primary.TButton");self.reset_btn.pack(fill="x",pady=(6,0))
         ttk.Label(self.left,textvariable=self.msg,foreground=RED,wraplength=246,font=("DejaVu Sans",9)).pack(anchor="w")
         self.read=tk.StringVar();ttk.Label(self.left,textvariable=self.read,wraplength=246,justify="left",foreground=INK,font=("DejaVu Sans",9)).pack(anchor="w",pady=(8,2))
-        ttk.Label(self.left,text="Hohlraum im Temperaturgleichgewicht: kleine Öffnung als idealer schwarzer Strahler.",wraplength=246,justify="left",foreground=GRAY,font=("DejaVu Sans",9)).pack(anchor="w")
+        self.fig.canvas.mpl_connect("button_press_event",self.pick_temperature)
         self.option();self.draw()
     def resize(self):
         w=self.canvas.get_tk_widget();ww,hh=w.winfo_width(),w.winfo_height()
@@ -118,12 +120,19 @@ class App:
         self.syncing=True;self.values[k].set(v);self.fields[k].set(fmt(v));self.syncing=False
     def change(self,k,v):
         self.msg.set("");self.p[k]=v;self.sync(k,v);self.request_draw()
+    def target_key(self):
+        return "T2" if self.compare.get() and self.target.get()=="T₂ (rot)" else "T"
+    def pick_temperature(self,event):
+        if event.inaxes in (self.wax,self.sax) and event.xdata is not None and event.button==1:
+            self.change(self.target_key(),min(10000,max(300,round(event.xdata/50)*50)))
     def option(self):
-        s="normal" if self.compare.get() else "disabled";self.sliders["T2"].configure(state=s);self.entries["T2"].configure(state=s);self.request_draw()
+        s="normal" if self.compare.get() else "disabled";self.sliders["T2"].configure(state=s);self.entries["T2"].configure(state=s)
+        if not self.compare.get():self.target.set("T₁ (blau)")
+        self.target_box.configure(state="readonly" if self.compare.get() else "disabled");self.request_draw()
     def reset(self):
         self.p=dict(DEFAULT)
         for k,v in self.p.items():self.sync(k,v)
-        self.mode.set(MODES[0]);self.compare.set(True);self.rj.set(True);self.wien.set(False);self.log.set(False);self.msg.set("");self.option()
+        self.mode.set(MODES[0]);self.compare.set(True);self.rj.set(True);self.wien.set(False);self.log.set(True);self.target.set("T₁ (blau)");self.msg.set("");self.option()
     def request_draw(self):
         if self.pending is None:self.pending=self.root.after_idle(self.draw)
     def common(self,ax,xlabel=None,ylabel=None):
@@ -149,30 +158,36 @@ class App:
         ax=self.specax;self.common(ax,r"$\lambda\,/\,\mathrm{\mu m}$" if mode==0 else r"$\nu\,/\,\mathrm{THz}$",
             rf"${symbol}\,/\,(10^{{{exp}}}\,{unit})$")
         if log:
-            ax.set_xscale("log");ax.set_yscale("log");ax.xaxis.set_major_formatter(FuncFormatter(lambda v,p:fmt(v,3)));ax.yaxis.set_major_formatter(FuncFormatter(lambda v,p:"$"+sci(v,2)+"$"))
+            ax.set_xscale("log");ax.set_yscale("log");ax.xaxis.set_major_formatter(FuncFormatter(lambda v,p:"$"+sci(v,2)+"$"));ax.yaxis.set_major_formatter(FuncFormatter(lambda v,p:"$"+sci(v,2)+"$"))
+        if not log:ax.yaxis.set_major_formatter(FuncFormatter(lambda v,p:"$"+sci(v,2)+"$"))
         ax.axvspan(*vis,facecolor="#dbeec8",alpha=.6,label="Sichtbar (380–780 nm)")
         for t,p,c in zip(temps,peaks,[BLUE,RED]):
             ax.plot(q,spectral(q,t,mode)/scale,c=c,lw=2,label=f"Planck · {fmt(t,0)} K");ax.scatter([p],[spectral(p,t,mode)/scale],c=c,s=32,zorder=4)
-        if self.rj.get():ax.plot(q,spectral(q,T,mode,"Rayleigh-Jeans")/scale,c=GOLD,ls="--",lw=1.7,label="Rayleigh-Jeans · T")
-        if self.wien.get():ax.plot(q,spectral(q,T,mode,"Wien")/scale,c=GREEN,ls=":",lw=1.7,label="Wien-Näherung · T")
-        ax.set_xlim(lo,hi);ax.set_ylim(ymax/scale*1e-7 if log else 0,ymax/scale*(100 if log else 1.15))
-        ax.set_title("Spektrale Strahldichte · "+("Frequenzdichte" if mode else "Wellenlängendichte")+("\nRayleigh-Jeans: Divergenz zu großen Frequenzen" if self.rj.get() else ""),color=INK,fontsize=10)
-        ax.legend(loc="upper right",fontsize=8,ncol=2 if self.canvas.get_tk_widget().winfo_width()>750 else 1)
+        if self.rj.get():ax.plot(q,spectral(q,T,mode,"Rayleigh-Jeans")/scale,c=GOLD,ls="--",lw=1.7,label="Rayleigh-Jeans · T₁")
+        if self.wien.get():ax.plot(q,spectral(q,T,mode,"Wien")/scale,c=GREEN,ls=":",lw=1.7,label="Wien-Näherung · T₁")
+        # Include the maximum of every displayed curve, in both modes. Log axes keep
+        # Planck visible while showing the enormous classical UV divergence.
+        upper=max(float(np.max(line.get_ydata())) for line in ax.lines)
+        # Keep even the coolest comparison peak on the logarithmic axes.
+        low=min(float(spectral(p,t,mode))/scale for p,t in zip(peaks,temps))*1e-3
+        ax.set_xlim(lo,hi);ax.set_ylim(low if log else 0,upper*(1.55 if log else 1.15))
+        ax.set_title("Spektrale Strahldichte · "+("Frequenzdichte" if mode else "Wellenlängendichte")+("\nRayleigh-Jeans divergiert im UV, Planck fällt dort gegen null" if self.rj.get() else ""),color=INK,fontsize=10)
+        ax.legend(loc="upper left" if mode else "upper right",fontsize=8,ncol=2 if self.canvas.get_tk_widget().winfo_width()>750 else 1)
         tx=np.linspace(300,10000,450)
         ax=self.wax;self.common(ax,r"$T\,/\,\mathrm{K}$",r"$\lambda_\mathrm{max}\,/\,\mathrm{\mu m}$" if mode==0 else r"$\nu_\mathrm{max}\,/\,\mathrm{THz}$")
-        ax.plot(tx,peak(tx,mode),c=GREEN,lw=2);ax.scatter(temps,peaks,c=[BLUE,RED][:len(temps)],zorder=4)
-        ax.set_title("Maximum der gewählten Spektraldichte",fontsize=10,color=INK)
+        ax.plot(tx,peak(tx,mode),c=GREEN,lw=2);ax.scatter(temps,peaks,c=[BLUE,RED][:len(temps)],zorder=4,clip_on=False)
+        ax.set_title("Maximum · Temperaturwahl",fontsize=10,color=INK)
         ax.set_xlim(300,10000);ax.set_ylim(0,peak(300,mode)*1.1 if mode==0 else peak(10000,mode)*1.1)
         ax=self.sax;self.common(ax,r"$T\,/\,\mathrm{K}$",r"$M\,/\,(10^6\,\mathrm{W\,m^{-2}})$")
-        ax.plot(tx,exitance(tx)/1e6,c=GREEN,lw=2);ax.scatter(temps,exitance(np.array(temps))/1e6,c=[BLUE,RED][:len(temps)],zorder=4);ax.set_title(r"Stefan-Boltzmann: $M=\sigma T^4$",color=INK)
+        ax.plot(tx,exitance(tx)/1e6,c=GREEN,lw=2);ax.scatter(temps,exitance(np.array(temps))/1e6,c=[BLUE,RED][:len(temps)],zorder=4,clip_on=False);ax.set_title(r"Stefan-Boltzmann: $M=\sigma T^4$",color=INK)
         ax.set(xlim=(300,10000),ylim=(0,exitance(10000)/1e6*1.1))
         def scitext(v):
             if v<=0:return "0"
             e=math.floor(math.log10(v));return fmt(v,3) if -2<=e<4 else fmt(v/10**e,2)+" · 10"+str(e).translate(str.maketrans("0123456789-","⁰¹²³⁴⁵⁶⁷⁸⁹⁻"))
         self.read.set(("λ-Maximum: "+fmt(peak(T,0))+" µm\nν-Maximum: "+fmt(peak(T,1))+" THz\n"
             "Gesamte Ausstrahlung: "+scitext(float(exitance(T)))+" W/m²\nSichtbarer Anteil: "+scitext(visible_fraction(T)*100)+" %"
-            +("\nAusstrahlung M₂/M₁: Faktor "+fmt((T2/T)**4,2) if compare else "")
-            +"\nMaxima von Bλ und Bν sind verschieden."))
+            +("\nM₂/M₁ = "+scitext((T2/T)**4)+";  λ₂/λ₁ = "+fmt(T/T2,3) if compare else "")
+            +"\nTemperaturwahl per Klick unten oder Beispiel oben.\nT verdoppeln → M × 16, λ-Maximum halbiert."))
         self.canvas.draw_idle()
 if __name__=="__main__":
     import tkinter as tk

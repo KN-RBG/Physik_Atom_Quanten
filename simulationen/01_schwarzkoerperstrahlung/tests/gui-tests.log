@@ -1,4 +1,9 @@
 PASS controls visible 1000
+PASS log RJ complete
+PASS linear RJ complete
+PASS compare preset target
+PASS comparison graph click
+PASS primary graph click
 PASS decimal T
 PASS T2
 PASS invalid
@@ -13,6 +18,11 @@ PASS room preset
 PASS sun preset
 PASS full reset
 PASS controls visible 1336
+PASS log RJ complete
+PASS linear RJ complete
+PASS compare preset target
+PASS comparison graph click
+PASS primary graph click
 PASS decimal T
 PASS T2
 PASS invalid
@@ -27,6 +37,11 @@ PASS room preset
 PASS sun preset
 PASS full reset
 PASS controls visible 1600
+PASS log RJ complete
+PASS linear RJ complete
+PASS compare preset target
+PASS comparison graph click
+PASS primary graph click
 PASS decimal T
 PASS T2
 PASS invalid
@@ -40,5 +55,9 @@ PASS log scale
 PASS room preset
 PASS sun preset
 PASS full reset
+PASS extreme maxima Wellenlänge
+PASS extreme RJ Wellenlänge
+PASS extreme maxima Frequenz
+PASS extreme RJ Frequenz
 PASS no Tk callback errors []
-43/43 PASS
+62/62 PASS
