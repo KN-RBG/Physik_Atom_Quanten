@@ -35,5 +35,26 @@ PASS Screenshot QM18_one_1600x900
 PASS Screenshot QM18_cat_1600x900
 PASS Screenshot QM18_two_1600x900
 PASS Screenshot QM18_Klassisch_Korreliert_1600x900
+PASS Lernbeispiel 1
+PASS Superposition
+PASS Screenshot QM18_Lernbeispiel_1
+PASS Lernbeispiel 2
+PASS Gemisch
+PASS Screenshot QM18_Lernbeispiel_2
+PASS Lernbeispiel 3
+PASS H auf 0
+PASS H zweimal
+PASS Screenshot QM18_Lernbeispiel_3
+PASS Lernbeispiel 4
+PASS relative Phase
+PASS Lernbeispiel 5
+PASS Bell-Vergleich
+PASS Screenshot QM18_Lernbeispiel_5
+PASS Lernbeispiel 6
+PASS klassischer Vergleich
+PASS Screenshot QM18_Lernbeispiel_6
+PASS Lernbeispiel 7
+PASS Katze
+PASS Lernbeispiel 8
 PASS keine Callback-Ausnahmen
-38 passed
+59 passed

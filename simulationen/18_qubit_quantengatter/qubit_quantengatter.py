@@ -128,6 +128,16 @@ def bell():
     for U in [gate_matrix("H",0,True),CNOT]:rho,v=evolve(rho,v,U)
     return rho,v
 def correlated():return np.diag([.5,0,0,.5]).astype(complex),None
+LESSONS=(
+    ("1 · Superposition und Messbasis", "one",90,0,False,"Z"),
+    ("2 · Gemisch statt Superposition","one",90,0,True,"Z"),
+    ("3 · Hadamard zweimal (H → H)","one",0,0,False,"Z"),
+    ("4 · Relative Phase mit Z-Gatter","one",90,0,False,"X"),
+    ("5 · Verschränktes Paar","bell",0,0,False,"Z"),
+    ("6 · Klassisch korreliertes Paar","corr",0,0,True,"Z"),
+    ("7 · Katze als Symbol","cat",90,0,False,"Z"),
+    ("Freie Erkundung","free",90,0,False,"Z"),
+)
 SPECS=[("theta",r"$\theta$ / °",0,180,1,90),("phi",r"$\varphi$ / °",0,360,1,0),("gamma",r"$\gamma$ / °",0,360,1,0),("rate","Messungen / s",1,100,1,20)]
 class App:
     def __init__(self,root):
@@ -140,8 +150,10 @@ class App:
         sty.configure("TLabelframe.Label",font=(UI_FONT,12,"bold"),foreground=NAVY,background=BG);sty.configure("Sub.TLabel",font=(UI_FONT,10),foreground=MUTED)
         ttk.Label(root,text="18 – Qubit und Quantengatter",font=(UI_FONT,19,"bold"),foreground=NAVY).pack(anchor="w",padx=12,pady=(5,0))
         self.sub=tk.StringVar();ttk.Label(root,textvariable=self.sub,style="Sub.TLabel").pack(anchor="w",padx=12,pady=(0,5))
-        self.status=tk.StringVar();ttk.Label(root,textvariable=self.status,style="Sub.TLabel").pack(side="bottom",fill="x",padx=10,pady=2)
+        self.status=tk.StringVar();self.status_label=ttk.Label(root,textvariable=self.status,foreground=NAVY,justify="left",wraplength=950);self.status_label.pack(fill="x",padx=12,pady=(0,5))
+        root.bind("<Configure>",lambda e:self.status_label.configure(wraplength=max(640,e.width-20)) if e.widget is root else None,add="+")
         body=ttk.Frame(root);body.pack(fill="both",expand=True,padx=7,pady=2);left=ttk.Frame(body,width=340);left.pack(side="left",fill="y",padx=(0,7));left.pack_propagate(False)
+        learn=ttk.Frame(left);learn.pack(fill="x",pady=(0,2));self.lesson=tk.StringVar(value=LESSONS[0][0]);self.lesson_box=ttk.Combobox(learn,textvariable=self.lesson,values=[x[0] for x in LESSONS],state="readonly");self.lesson_box.pack(fill="x");self.lesson_box.bind("<<ComboboxSelected>>",lambda e:self.choose_lesson())
         m=ttk.LabelFrame(left,text="System",padding=3);m.pack(fill="x");self.mode=tk.StringVar(value="one");self.rad={}
         for k,t in [("one","1 Qubit"),("cat","Katze (Symbol)"),("two","2 Qubits")]:
             w=ttk.Radiobutton(m,text=t,variable=self.mode,value=k,command=self.change_mode);w.pack(side="left",expand=True);self.rad[k]=w
@@ -149,7 +161,7 @@ class App:
         self.p={z[0]:z[-1] for z in SPECS};self.vars={};self.scales={};self.entries={};self.spec={z[0]:z for z in SPECS};self.busy=True
         for i,z in enumerate(SPECS[:3]):self.row(par,i,z)
         self.mix=tk.BooleanVar(value=False);self.mixcheck=ttk.Checkbutton(par,text="Klassisches Gemisch statt Superposition",variable=self.mix,command=self.reprepare);self.mixcheck.grid(row=3,column=0,columnspan=3,sticky="w")
-        MathLabel(par,text=r"$\gamma$: globale Phase, Messwerte unverändert",size=9).grid(row=4,column=0,columnspan=3,sticky="w")
+        MathLabel(par,text=r"$\theta$: Gewicht · $\varphi$: rel. Phase · $\gamma$: global",size=9).grid(row=4,column=0,columnspan=3,sticky="w")
         gates=ttk.LabelFrame(left,text="Quantengatter – Schritt für Schritt",padding=3);gates.pack(fill="x")
         target=ttk.Frame(gates);target.pack(fill="x");self.target=tk.IntVar(value=0);self.targets={}
         for i,t in [(0,"Qubit 1"),(1,"Qubit 2")]:
@@ -158,20 +170,40 @@ class App:
         for i,k in enumerate(["X","Z","H","S","CNOT"]):
             w=ttk.Button(gbar,text=k,width=1,command=lambda k=k:self.apply(k));w.grid(row=0,column=i,sticky="ew",padx=1);gbar.columnconfigure(i,weight=1,uniform="g");self.gbuttons[k]=w
         pbar=ttk.Frame(gates);pbar.pack(fill="x");self.presets={}
-        for i,(tag,t,cmd) in enumerate([("initial","Präparation",self.reprepare),("bell","Bell-Zustand",self.set_bell),("mix","Klass. Paar",self.set_corr)]):
+        for i,(tag,t,cmd) in enumerate([("initial","Präparieren",self.reprepare),("bell","Bell-Zustand",self.set_bell),("mix","Klass. Paar",self.set_corr)]):
             w=ttk.Button(pbar,text=t,width=1,command=cmd);w.grid(row=0,column=i,sticky="ew",padx=1,pady=2);pbar.columnconfigure(i,weight=1,uniform="p");self.presets[tag]=w
-        meas=ttk.LabelFrame(left,text="Messung (je neu präpariert)",padding=3);meas.pack(fill="x")
+        meas=ttk.LabelFrame(left,text="Messung: identische Kopien",padding=3);meas.pack(fill="x")
         row=ttk.Frame(meas);row.pack(fill="x");self.basis=tk.StringVar(value="Z");self.br={}
         for k,t in [("Z","Z-Basis"),("X","X-Basis")]:
             w=ttk.Radiobutton(row,text=t,variable=self.basis,value=k,command=self.clear_counts);w.pack(side="left",expand=True);self.br[k]=w
         bbar=ttk.Frame(meas);bbar.pack(fill="x");self.buttons={}
-        for i,(tag,t,cmd) in enumerate([("play","Start",self.play),("one","+1",lambda:self.sample(1)),("many","+100",lambda:self.sample(100)),("clear","Zähler null",self.clear_counts),("project","Projizieren",self.project_once),("reset","Startwerte",self.reset)]):
+        for i,(tag,t,cmd) in enumerate([("play","Start",self.play),("one","1 Messung",lambda:self.sample(1)),("many","100 Mess.",lambda:self.sample(100)),("clear","Zähler null",self.clear_counts),("project","Kollaps",self.project_once),("reset","Startwerte",self.reset)]):
             w=ttk.Button(bbar,text=t,width=1,command=cmd);w.grid(row=i//3,column=i%3,sticky="ew",padx=1,pady=1);bbar.columnconfigure(i%3,weight=1,uniform="b");self.buttons[tag]=w
         rate=ttk.Frame(meas);rate.pack(fill="x");rate.columnconfigure(1,weight=1);self.row(rate,0,SPECS[-1])
         self.read=tk.StringVar();MathLabel(meas,textvariable=self.read,size=9).pack(anchor="w")
         self.fig=Figure(figsize=(8,6),dpi=100,facecolor="white");self.fig.subplots_adjust(left=.12,right=.97,top=.93,bottom=.115,wspace=.31,hspace=.46)
         gs=self.fig.add_gridspec(2,2);self.ax0=self.fig.add_subplot(gs[0,0]);self.ax1=self.fig.add_subplot(gs[0,1]);self.ax2=self.fig.add_subplot(gs[1,0]);self.ax3=self.fig.add_subplot(gs[1,1]);self.canvas=FigureCanvasTkAgg(self.fig,master=body);self.canvas.get_tk_widget().pack(fill="both",expand=True)
         self.rng=np.random.default_rng();self.running=False;self.job=None;self.acc=0.;self.busy=False;self.steps=[];self.last_result=None;self.sync();self.change_mode();root.protocol("WM_DELETE_WINDOW",self.close)
+    def choose_lesson(self):
+        _,mode,theta,phi,mix,basis=next(x for x in LESSONS if x[0]==self.lesson.get())
+        if mode=="free":self.guide();return
+        self.stop();self.p.update(theta=theta,phi=phi,gamma=0);self.mix.set(mix);self.basis.set(basis);self.mode.set("two" if mode in ("bell","corr") else mode);self.sync();self.change_mode()
+        if mode=="bell":self.set_bell()
+        if mode=="corr":self.set_corr()
+        self.guide()
+    def guide(self,prefix=""):
+        l=self.lesson.get();idx=next((i for i,x in enumerate(LESSONS) if x[0]==l),0)
+        tips=[
+            "Klicke 100 Mess. in Z (0/1 zufällig), dann X (+/−): |+⟩ ergibt dort sicher +. Vergleiche Lernschritt 2.",
+            "Z- und X-Basis vergleichen: ein 50:50-Gemisch bleibt in beiden zufällig, obwohl es in Z wie |+⟩ aussieht.",
+            "Start in |0⟩. Klicke H: in Z 50:50, in X sicher +. Klicke erneut H: zurück zu |0⟩.",
+            "Klicke Z: |+⟩ wird |−⟩, X-Messung liefert nun sicher −. Die globale Phase γ ändert keine Häufigkeiten.",
+            "Bell-Paar: in Z nur 00/11 und in X nur ++/−−. Vergleiche mit Lernschritt 6; Qubit 1 allein ist zufällig.",
+            "Klassisch korreliert: in Z nur 00/11, in X alle vier Ergebnisse. Keine Verschränkung.",
+            "A und B symbolisieren zwei Alternativen. Gemisch und Superposition lassen sich in der X-Basis unterscheiden.",
+            ("Bell-Zustand und klassisches Paar vergleichen: Z/X-Vorhersagen oben rechts, Qubit 1 allein links." if self.two else "Gemisch und Superposition in der X-Basis vergleichen." if self.mode.get()=="cat" else "Wähle die Präparation, wende Gatter an und vergleiche die Vorhersage mit 100 Messungen.")
+        ]
+        self.status.set((prefix+"  " if prefix else "")+("Lernidee "+str(idx+1)+": " if idx<7 else "Freie Erkundung: ")+tips[idx])
     @property
     def two(self):return self.mode.get()=="two"
     def row(self,parent,i,z):
@@ -197,27 +229,32 @@ class App:
         self.p[k]=v;self.sync()
         if k!="rate":self.reprepare()
     def change_mode(self):
+        expected=next((x[1] for x in LESSONS if x[0]==self.lesson.get()),"free")
+        if expected in ("bell","corr"):expected="two"
+        if expected!=self.mode.get() and expected!="free":self.lesson.set(LESSONS[-1][0])
         self.target.set(0)
         for w in [self.targets[1],self.gbuttons["CNOT"],self.presets["bell"],self.presets["mix"]]:w.state(["!disabled"] if self.two else ["disabled"])
-        self.sub.set("Kursstufe JG1/JG2 · Schrödingers Katze nur symbolisch: zwei Basiszustände A und B, keine reale Versuchsdarstellung" if self.mode.get()=="cat" else "Kursstufe JG1/JG2 · Superposition, klassische Mischung, Quantenlogik und Born-Regel")
+        self.sub.set("Kursstufe JG1/JG2 · Schrödingers Katze nur symbolisch: zwei Basiszustände A und B, keine reale Versuchsdarstellung" if self.mode.get()=="cat" else "Kursstufe JG1/JG2 · Ein Qubit: Messung in Z ergibt 0/1, in X +/−. Wähle oben ein Lernbeispiel.")
         self.reprepare()
     def reprepare(self):
-        self.stop();self.status.set("");self.rho,self.v=prepare(self.p["theta"],self.p["phi"],self.p["gamma"],self.mix.get(),self.two);self.steps=["Präparation"];self.reset_counts();self.render()
+        self.stop();self.rho,self.v=prepare(self.p["theta"],self.p["phi"],self.p["gamma"],self.mix.get(),self.two);self.steps=["Präparation"];self.reset_counts();self.render();self.guide()
     def set_bell(self):
         if not self.two:return
-        self.stop();self.status.set("");self.rho,self.v=bell();self.steps=["|00⟩","H (Q1)","CNOT"];self.reset_counts();self.render()
+        self.stop();self.lesson.set(LESSONS[4][0]);self.rho,self.v=bell();self.steps=["|00⟩","H (Q1)","CNOT"];self.reset_counts();self.render();self.guide("Bell-Zustand geladen.")
     def set_corr(self):
         if not self.two:return
-        self.stop();self.status.set("");self.rho,self.v=correlated();self.steps=["Gemisch: 00/11"];self.reset_counts();self.render()
+        self.stop();self.lesson.set(LESSONS[5][0]);self.rho,self.v=correlated();self.steps=["Gemisch: 00/11"];self.reset_counts();self.render();self.guide("Klassisch korreliertes Paar geladen.")
     def apply(self,k):
         if k=="CNOT" and not self.two:return
         self.stop();U=gate_matrix(k,self.target.get(),self.two);self.rho,self.v=evolve(self.rho,self.v,U);self.steps.append(k+(" (Q1)" if self.target.get()==0 else " (Q2)") if self.two and k!="CNOT" else k);self.reset_counts();self.render()
+        action={"X":"X: vertauscht 0 und 1.","Z":"Z: ändert das Vorzeichen von |1⟩.","H":"H: wechselt zwischen Z- und X-Basiszuständen.","S":"S: dreht die relative Phase um 90°.","CNOT":"CNOT: Qubit 2 wird bei Qubit 1 = 1 umgekehrt."}
+        self.guide(action[k])
     def reset_counts(self):self.counts=np.zeros(len(self.rho),int);self.last_result=None;self.acc=0.
-    def clear_counts(self):self.stop();self.reset_counts();self.render()
+    def clear_counts(self):self.stop();self.reset_counts();self.render();self.guide("Messbasis: "+("Z (0/1)." if self.basis.get()=="Z" else "X (+/−)."))
     def sample(self,n):
         probs=probabilities(self.rho,self.basis.get());z=self.rng.choice(len(probs),size=n,p=probs);self.counts+=np.bincount(z,minlength=len(probs));self.last_result=int(z[-1]);self.render_hist()
     def project_once(self):
-        self.stop();prob=probabilities(self.rho,self.basis.get());k=int(self.rng.choice(len(prob),p=prob));label=self.labels(self.basis.get())[k];self.rho,self.v=project_measurement(self.rho,self.basis.get(),k);self.steps.append("Proj. "+label);self.reset_counts();self.status.set("Einzelmessung: Zustand auf Ergebnis "+label+" projiziert.");self.render()
+        self.stop();prob=probabilities(self.rho,self.basis.get());k=int(self.rng.choice(len(prob),p=prob));label=self.labels(self.basis.get())[k];self.rho,self.v=project_measurement(self.rho,self.basis.get(),k);self.steps.append("Proj. "+label);self.reset_counts();self.guide("Kollaps: Zustand jetzt auf "+label+" projiziert. Präparieren stellt Ausgangszustand wieder her.");self.render()
     def stop(self):
         self.running=False
         if self.job is not None:self.root.after_cancel(self.job);self.job=None
@@ -232,7 +269,7 @@ class App:
         if n:self.sample(n)
         self.root.update_idletasks();self.job=self.root.after(70,self.tick)
     def reset(self):
-        self.stop();self.p={z[0]:z[-1] for z in SPECS};self.mode.set("one");self.basis.set("Z");self.mix.set(False);self.sync();self.change_mode()
+        self.stop();self.p={z[0]:z[-1] for z in SPECS};self.mode.set("one");self.lesson.set(LESSONS[0][0]);self.basis.set("Z");self.mix.set(False);self.sync();self.change_mode()
     def close(self):self.stop();self.root.destroy()
     def labels(self,basis):
         if self.two:return ["00","01","10","11"] if basis=="Z" else ["++","+−","−+","−−"]
@@ -241,7 +278,7 @@ class App:
         a.clear();a.set_title(title,fontsize=11,color=NAVY,pad=7);a.set_xlabel(xlab,fontsize=10);a.set_ylabel(ylab,fontsize=10);a.tick_params(labelsize=9)
         a.yaxis.set_major_locator(MaxNLocator(5));a.yaxis.set_major_formatter(FuncFormatter(lambda x,pos:fmt(x,2)));a.grid(axis="y",color=GRID,linewidth=.7);a.set_axisbelow(True)
     def render(self):
-        rho=self.rho;vec=bloch(rho);a=self.ax0;a.clear();a.set_title("Blochkugel – "+("Qubit 1 (reduziert)" if self.two else "Zustandsvektor"),fontsize=10,color=NAVY,pad=5);a.set_aspect("equal");a.set_xlim(-1.28,1.28);a.set_ylim(-1.24,1.24);a.axis("off")
+        rho=self.rho;vec=bloch(rho);a=self.ax0;a.clear();a.set_title("Blochkugel – "+("Qubit 1 allein" if self.two else "Zustand"),fontsize=10,color=NAVY,pad=5);a.set_aspect("equal");a.set_xlim(-1.28,1.28);a.set_ylim(-1.39,1.24);a.axis("off")
         # Orthographic projection after fixed viewing rotation, sphere remains circular.
         az=math.radians(35);el=math.radians(20)
         R=np.array([[-math.sin(az),math.cos(az),0],[-math.sin(el)*math.cos(az),-math.sin(el)*math.sin(az),math.cos(el)]])
@@ -249,10 +286,12 @@ class App:
         tt=np.linspace(0,2*np.pi,181);a.plot(np.cos(tt),np.sin(tt),c=MUTED,lw=1)
         for i in [0,1,2]:
             circle=np.zeros((3,len(tt)));jj=[j for j in range(3) if j!=i];circle[jj[0]]=np.cos(tt);circle[jj[1]]=np.sin(tt);a.plot(*proj(circle),c=GRID,lw=.8,ls="--")
-            end=proj(np.eye(3)[i]);a.annotate("",xy=end,xytext=-end,arrowprops={"arrowstyle":"->","color":MUTED,"lw":.8});a.text(*(end*1.14),["x","y","z"][i],fontsize=10,fontstyle="italic",ha="center")
+            end=proj(np.eye(3)[i]);a.annotate("",xy=end,xytext=-end,arrowprops={"arrowstyle":"->","color":MUTED,"lw":.8});a.text(*(end*1.14),["+","y","0"][i],fontsize=10,fontstyle="italic",ha="center")
         end=proj(vec);a.annotate("",xy=end,xytext=(0,0),arrowprops={"arrowstyle":"-|>","color":BLUE,"lw":2.5});a.scatter(*end,c=BLUE,s=28,zorder=4)
-        a.text(0,-1.16,r"$|\vec r|$ = "+fmt(np.linalg.norm(vec),3),ha="center",fontsize=9)
-        a=self.ax1;self.axes(a,"Born-Wahrscheinlichkeiten","Basiszustand","Wahrscheinlichkeit / %")
+        a.text(*(proj([0,0,-1])*1.19),"1",fontsize=10,color=MUTED,ha="center")
+        a.text(*(proj([-1,0,0])*1.14),"−",fontsize=10,color=MUTED,ha="center")
+        a.text(0,-1.29,r"$|\vec r|$ = "+fmt(np.linalg.norm(vec),3)+(" (rein)" if np.linalg.norm(vec)>1-1e-8 else " (gemischt)"),ha="center",fontsize=9)
+        a=self.ax1;self.axes(a,"Vorhersage: beide Messbasen","Basiszustand","Wahrscheinlichkeit / %")
         z=100*probabilities(rho,"Z");x=100*probabilities(rho,"X");j=np.arange(len(z));a.bar(j-.18,z,width=.35,color=BLUE,label="Z-Basis");a.bar(j+.18,x,width=.35,color=ORANGE,label="X-Basis")
         a.set_xticks(j,[f"{l} / {m}" for l,m in zip(self.labels("Z"),self.labels("X"))]);a.set_ylim(0,113);a.legend(loc="upper right",fontsize=8)
         a=self.ax2;a.clear();a.set_title("Zustand und Schritte",fontsize=10,color=NAVY,pad=5);a.axis("off")
@@ -268,7 +307,7 @@ class App:
         if len(recent)>3:a.text(.02,.07," → ".join(recent[3:]),transform=a.transAxes,fontsize=9,color=NAVY)
         self.render_hist()
     def render_hist(self):
-        a=self.ax3;self.axes(a,"Messstatistik","Ergebnis ("+self.basis.get()+"-Basis)","Relative Häufigkeit / %")
+        a=self.ax3;self.axes(a,"Messstatistik: identische Kopien","Ergebnis ("+self.basis.get()+"-Basis)","Relative Häufigkeit / %")
         p=100*probabilities(self.rho,self.basis.get());N=int(self.counts.sum());h=100*self.counts/N if N else np.zeros(len(p));j=np.arange(len(p));a.bar(j-.18,p,width=.35,color="#b8c6d1",label="Theorie");bars=a.bar(j+.18,h,width=.35,color=GREEN,label="Messungen")
         if self.last_result is not None:bars[self.last_result].set_color(RED)
         a.set_xticks(j,self.labels(self.basis.get()));a.set_ylim(0,113);a.legend(loc="upper right",fontsize=8)

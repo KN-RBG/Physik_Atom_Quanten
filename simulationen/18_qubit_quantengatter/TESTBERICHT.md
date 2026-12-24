@@ -7,3 +7,9 @@
 Fachlich überprüft: normierte komplexe Zustände statt zweier gleichzeitig klassischer Bits, rein vs. gemischt, globale vs. relative Phase, unitäre Gatter, Born-Regel, lokale Reduktion und projektive Messung. Katzenbeispiel rein symbolisch. Keine native Windows-/Schul-PC-Prüfung, keine Tests realer Quantenhardware, keine HTML-Prüfung oder Veröffentlichung.
 
 **Nächster Schritt:** Persönliche Prüfung und Python-Freigabe.
+
+## Nach Überarbeitung vom 24.12.2026
+
+- 928/928 unabhängige Modellprüfungen erneut bestanden (Modellkern unverändert).
+- 59/59 aktuelle reale Tk-GUI-Prüfgruppen bestanden: sieben geführte Lernbeispiele, zusätzlich freie Erkundung; unabhängige Überprüfung der Sollwerte zu Z-/X-Messung, Gemisch, H², Z-Phasenwechsel, Verschränkung und klassischer Korrelation.
+- Screenshots in drei PC-Fenstergrößen, zusätzlich unterschiedliche Lernbeispiele. Visuelle Nachkorrekturen: Hinweise unmittelbar oben statt am unteren Rand, kompakte Schaltflächen, separate Wahrscheinlichkeitsvorhersage und Messstatistik, eindeutige Bloch-Pole und lokale Reduktion. Nativer Windows-Test weiterhin offen.
