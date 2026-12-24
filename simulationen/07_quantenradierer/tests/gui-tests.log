@@ -1,4 +1,6 @@
 PASS controls visible 1000
+PASS Michelson geometry
+PASS circular theoretical screen
 PASS entry a1
 PASS entry a2
 PASS entry theta
@@ -13,11 +15,14 @@ PASS orthogonal reset
 PASS postselection preserves ensemble
 PASS complementary selection
 PASS analyzer off
+PASS P3 reinsert selects transmitted channel
 PASS play
 PASS pause
 PASS clear
 PASS full reset
 PASS controls visible 1336
+PASS Michelson geometry
+PASS circular theoretical screen
 PASS entry a1
 PASS entry a2
 PASS entry theta
@@ -32,11 +37,14 @@ PASS orthogonal reset
 PASS postselection preserves ensemble
 PASS complementary selection
 PASS analyzer off
+PASS P3 reinsert selects transmitted channel
 PASS play
 PASS pause
 PASS clear
 PASS full reset
 PASS controls visible 1600
+PASS Michelson geometry
+PASS circular theoretical screen
 PASS entry a1
 PASS entry a2
 PASS entry theta
@@ -51,9 +59,10 @@ PASS orthogonal reset
 PASS postselection preserves ensemble
 PASS complementary selection
 PASS analyzer off
+PASS P3 reinsert selects transmitted channel
 PASS play
 PASS pause
 PASS clear
 PASS full reset
 PASS no Tk callback errors []
-58/58 PASS
+67/67 PASS

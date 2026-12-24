@@ -3,10 +3,11 @@ test_eraser (__main__.Test.test_eraser) ... ok
 test_jones (__main__.Test.test_jones) ... ok
 test_no_signalling (__main__.Test.test_no_signalling) ... ok
 test_normalization (__main__.Test.test_normalization) ... ok
+test_ring_mapping (__main__.Test.test_ring_mapping) ... ok
 test_samples (__main__.Test.test_samples) ... ok
 test_visibility (__main__.Test.test_visibility) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.368s
+Ran 8 tests in 0.351s
 
 OK

@@ -17,6 +17,8 @@ def enter(k,value):
 for w,h in [(1000,690),(1336,738),(1600,900)]:
  root.geometry(f"{w}x{h}+0+0");flush();a.reset();flush()
  check(a.reset_btn.winfo_rooty()+a.reset_btn.winfo_height()<=root.winfo_rooty()+h,"controls visible "+str(w))
+ check("Michelson" in a.sketch.get_title(),"Michelson geometry")
+ check(len(a.screen.images)==1 and len(a.screen.patches)==1,"circular theoretical screen")
  shot(f"QM07_Start_{w}")
  for k,v in [("a1","15,5"),("a2",60),("theta",30),("phase",-45)]:
   enter(k,v);check(a.p[k]==float(str(v).replace(",",".")),"entry "+k)
@@ -30,6 +32,8 @@ for w,h in [(1000,690),(1336,738),(1600,900)]:
  a.add(1200);flush();a.mode_box.current(1);a.mode_box.event_generate("<<ComboboxSelected>>");flush();check(len(a.events)==1200 and a.mode.get()==MODES[1],"postselection preserves ensemble");shot(f"QM07_Plus_{w}")
  a.mode_box.current(2);a.mode_box.event_generate("<<ComboboxSelected>>");flush();check(len(a.events)==1200 and a.mode.get()==MODES[2],"complementary selection");shot(f"QM07_Minus_{w}")
  a.analyzer_btn.invoke();flush();check(a.mode.get()==MODES[0] and str(a.entries["theta"].cget("state"))=="disabled","analyzer off")
+ a.analyzer_btn.invoke();flush();check(a.mode.get()==MODES[1],"P3 reinsert selects transmitted channel")
+ a.analyzer_btn.invoke();flush()
  a.play.invoke();time.sleep(.2);flush();check(a.running and len(a.events)>0,"play")
  a.play.invoke();v=len(a.events);time.sleep(.12);flush();check(not a.running and len(a.events)==v,"pause")
  a.clear_btn.invoke();flush();check(len(a.events)==0,"clear")

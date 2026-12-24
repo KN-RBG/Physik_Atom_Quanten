@@ -36,4 +36,19 @@ class Test(unittest.TestCase):
   rng=np.random.default_rng(413);x,y,c=sample_events(rng,150000,0,90,45,0)
   self.assertLess(abs(np.mean(c==0)-.5),.005);self.assertLess(abs(np.mean(np.cos(2*np.pi*x))),.01)
   self.assertLess(abs(np.mean(np.cos(2*np.pi*x[c==0]))-.5),.01);self.assertLess(abs(np.mean(np.cos(2*np.pi*x[c==1]))+.5),.01)
+ def test_ring_mapping(self):
+  x=np.linspace(XMIN,XMAX,601);az=np.linspace(0,1,601)
+  ux,uy=ring_coordinates(x,az)
+  np.testing.assert_allclose(ring_to_phase(ux*ux+uy*uy),x,atol=5e-15)
+  # Area fraction r^2 is uniform for a flat unconditional distribution,
+  # and angular coordinate does not enter the radial intensity.
+  rng=np.random.default_rng(413);u,a,c=sample_events(rng,150000,0,90,45,0)
+  sx,sy=ring_coordinates(u,a)
+  self.assertLess(abs(np.mean(sx*sx+sy*sy)-.5),.004)
+  self.assertLess(abs(np.mean(sx)),.004)
+  mask=np.linspace(0,1,501)
+  total,plus,minus=densities(ring_to_phase(mask),0,90,45,0)
+  np.testing.assert_allclose(total,plus+minus,atol=2e-15)
+  self.assertLess(np.max(total)-np.min(total),1e-14)
+  self.assertGreater(np.max(plus)-np.min(plus),.16)
 if __name__=="__main__":unittest.main(verbosity=2)

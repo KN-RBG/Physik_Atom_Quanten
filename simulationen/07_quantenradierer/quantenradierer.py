@@ -7,7 +7,7 @@ import numpy as np
 import matplotlib
 from matplotlib.figure import Figure
 from matplotlib.ticker import FuncFormatter,MaxNLocator
-from matplotlib.patches import Rectangle,Circle
+from matplotlib.patches import Rectangle,Circle,Polygon
 matplotlib.rcParams.update({"font.family":"DejaVu Sans","mathtext.fontset":"dejavusans","font.size":10,
                             "axes.titlesize":11,"axes.labelsize":10,"figure.dpi":100})
 NAVY="#16384d";INK="#253946";BLUE="#246da3";RED="#c83d42";GREEN="#21815e";GOLD="#bb751b";GRAY="#6e8492"
@@ -15,9 +15,19 @@ LIGHT="#f1f6fa";BG="#e8eff4";GRID="#d9e3eb"
 DEFAULT={"a1":0.,"a2":90.,"theta":45.,"phase":0.,"speed":1.}
 SPEC=(("a1","Markierung 1","α₁","°",0,180,1),("a2","Markierung 2","α₂","°",0,180,1),
       ("theta","Analysewinkel","θ","°",0,180,1),("phase","Relative Phase","φ","°",-180,180,5),("speed","Tempo","","×",.25,4,.25))
-MODES=("Alle Treffer","Kanal + (durchgelassen)","Kanal − (orthogonal)")
+MODES=("Alle Treffer (vor P₃)","P₃-Durchlass (Kanal +)","Orthogonaler Kanal −")
 XMIN=-3.;XMAX=3.;NBINS=600;MAX_EVENTS=50000
 X=XMIN+(np.arange(NBINS)+.5)*(XMAX-XMIN)/NBINS
+RING_GRID=np.linspace(-1,1,321)
+RING_RADIUS2=RING_GRID[:,None]**2+RING_GRID[None,:]**2
+def ring_to_phase(r2):
+    """Dimensionless ring phase coordinate x linear in area, not radius."""
+    return XMIN+(XMAX-XMIN)*np.asarray(r2)
+def ring_coordinates(x,y):
+    radius=np.sqrt(np.clip((np.asarray(x)-XMIN)/(XMAX-XMIN),0,1))
+    phi=2*np.pi*np.asarray(y)
+    return radius*np.cos(phi),radius*np.sin(phi)
+
 def fmt(v,n=3):
     if not math.isfinite(float(v)):return "–"
     if abs(v)<5e-14:v=0.
@@ -59,7 +69,7 @@ class App:
         tk.Label(head,text="07 – Welcher-Weg-Information und Quantenradierer",bg=NAVY,fg="white",font=("DejaVu Sans",15,"bold")).pack(anchor="w")
         tk.Label(head,text="Kursstufe JG1/JG2 · Quantenphysik · Polarisationsmarkierung und Selektion",bg=NAVY,fg="#d2e3ef",font=("DejaVu Sans",9)).pack(anchor="w")
         body=ttk.Frame(root,padding=6);body.pack(fill="both",expand=True);body.grid_rowconfigure(0,weight=1);body.grid_columnconfigure(1,weight=1)
-        self.left=ttk.Frame(body,padding=4,width=260);self.left.grid(row=0,column=0,sticky="nsew");self.left.pack_propagate(False)
+        self.left=ttk.Frame(body,padding=4,width=294);self.left.grid(row=0,column=0,sticky="nsew");self.left.pack_propagate(False)
         self.fig=Figure(figsize=(8,6),facecolor="white",layout="constrained")
         gs=self.fig.add_gridspec(2,2,height_ratios=[1,1]);self.sketch=self.fig.add_subplot(gs[0,0]);self.profiles=self.fig.add_subplot(gs[0,1]);self.screen=self.fig.add_subplot(gs[1,0]);self.hist=self.fig.add_subplot(gs[1,1])
         self.canvas=FigureCanvasTkAgg(self.fig,master=body);self.canvas.get_tk_widget().grid(row=0,column=1,sticky="nsew",padx=(6,0))
@@ -67,9 +77,9 @@ class App:
         self.p=dict(DEFAULT);self.pending=None;self.syncing=False;self.running=False;self.rng=np.random.default_rng();self.events=np.empty((0,3))
         self.mode=tk.StringVar(value=MODES[0]);self.analyzer=tk.BooleanVar(value=True);self.msg=tk.StringVar(value="")
         self.values={};self.fields={};self.sliders={};self.entries={}
-        ttk.Label(self.left,text="Polarisationsmarkierung",font=("DejaVu Sans",10,"bold")).pack(anchor="w")
+        ttk.Label(self.left,text="Michelson-Interferometer",font=("DejaVu Sans",10,"bold")).pack(anchor="w")
         for spec in SPEC:self.add_row(*spec)
-        self.analyzer_btn=ttk.Checkbutton(self.left,text="Polarisationsanalyse (Radierer)",variable=self.analyzer,command=self.option);self.analyzer_btn.pack(anchor="w",pady=(4,0))
+        self.analyzer_btn=ttk.Checkbutton(self.left,text="P₃-Analyse (Quantenradierer)",variable=self.analyzer,command=self.option);self.analyzer_btn.pack(anchor="w",pady=(4,0))
         self.mode_box=ttk.Combobox(self.left,textvariable=self.mode,values=MODES,state="readonly");self.mode_box.pack(fill="x");self.mode_box.bind("<<ComboboxSelected>>",lambda e:self.request_draw())
         self.presets={}
         for pair in [(("Parallel",(0,0,45)),("Orthogonal",(0,90,45))),(("Teils markiert",(0,45,45)),("Analyse 135°",(0,90,135)))]:
@@ -83,8 +93,8 @@ class App:
         self.play=ttk.Button(row,text="Start",command=self.toggle,width=8,style="Primary.TButton");self.play.pack(side="left",expand=True,fill="x",padx=1)
         self.clear_btn=ttk.Button(row,text="Treffer löschen",command=self.clear,width=13);self.clear_btn.pack(side="left",expand=True,fill="x",padx=1)
         self.reset_btn=ttk.Button(self.left,text="Startwerte",command=self.reset);self.reset_btn.pack(fill="x",pady=(3,0))
-        ttk.Label(self.left,textvariable=self.msg,foreground=RED,wraplength=246,font=("DejaVu Sans",9)).pack(anchor="w")
-        self.read=tk.StringVar();ttk.Label(self.left,textvariable=self.read,wraplength=246,justify="left",foreground=INK,font=("DejaVu Sans",9)).pack(anchor="w",pady=(4,0))
+        ttk.Label(self.left,textvariable=self.msg,foreground=RED,wraplength=280,font=("DejaVu Sans",9)).pack(anchor="w")
+        self.read=tk.StringVar();ttk.Label(self.left,textvariable=self.read,wraplength=280,justify="left",foreground=INK,font=("DejaVu Sans",9)).pack(anchor="w",pady=(4,0))
         self.option();self.draw();root.after(90,self.timer);root.protocol("WM_DELETE_WINDOW",root.destroy)
     def resize(self):
         w=self.canvas.get_tk_widget();ww,hh=w.winfo_width(),w.winfo_height()
@@ -120,6 +130,8 @@ class App:
         # Analyzer changes alter selection labels only, not unconditional distribution;
         # new cohort avoids mixing settings.
         self.clear()
+        if self.analyzer.get() and not getattr(self,"_previous_analyzer",True):self.mode.set(MODES[1])
+        self._previous_analyzer=self.analyzer.get()
     def preset(self,p):
         for k,v in zip(("a1","a2","theta"),p):self.p[k]=v;self.sync(k,v)
         self.analyzer.set(True);self.option()
@@ -130,7 +142,7 @@ class App:
     def reset(self):
         self.p=dict(DEFAULT)
         for k,v in self.p.items():self.sync(k,v)
-        self.mode.set(MODES[0]);self.analyzer.set(True);self.msg.set("");self.option()
+        self.mode.set(MODES[0]);self.analyzer.set(True);self.msg.set("");self.option();self.mode.set(MODES[0])
     def add(self,n):
         n=min(n,MAX_EVENTS-len(self.events))
         if n>0:
@@ -160,40 +172,71 @@ class App:
     def draw(self,immediate=False):
         self.pending=None;a1,a2,theta,phase=(self.p[k] for k in ("a1","a2","theta","phase"))
         Pp,Pm=channel_prob(a1,a2,theta);v,vp,vm,D=visibility(a1,a2,theta);mode=MODES.index(self.mode.get())
-        # Schematic two coherent alternatives and marker Jones vectors, not trajectories.
-        ax=self.sketch;self.common(ax);ax.set_axis_off();ax.set(xlim=(0,8),ylim=(0,5));ax.set_aspect("equal",adjustable="box")
-        def seg(x,y,c,ls="-"):ax.plot(x,y,c=c,lw=2,ls=ls)
-        ax.add_patch(Circle((.7,2.5),.18,fc=GOLD,ec=INK));ax.text(.7,1.95,"Quelle",ha="center",fontsize=9)
-        seg([.9,1.6],[2.5,2.5],INK);ax.add_patch(Rectangle((1.45,2.35),.3,.3,fc="#e4eef5",ec=INK,angle=0))
-        seg([1.6,2.1,4.8,5.5],[2.5,4,4,2.5],BLUE);seg([1.6,2.1,4.8,5.5],[2.5,1,1,2.5],RED)
-        def marker(x,y,angle,c,label):
-            ax.add_patch(Circle((x,y),.35,fc="white",ec=c,lw=1.5,zorder=3));q=math.radians(angle);dx=.27*math.cos(q);dy=.27*math.sin(q)
-            ax.plot([x-dx,x+dx],[y-dy,y+dy],c=c,lw=2,zorder=4);ax.text(x,y+.51,label,ha="center",fontsize=9,color=c)
-        marker(3.4,4,a1,BLUE,rf"$\alpha_1={mt(a1)}^\circ$");marker(3.4,1,a2,RED,rf"$\alpha_2={mt(a2)}^\circ$")
-        ax.text(1.7,4.42,"Weg 1",fontsize=8,color=BLUE);ax.text(1.7,.45,"Weg 2",fontsize=8,color=RED)
-        seg([5.5,7.3],[2.5,2.5],INK);ax.add_patch(Rectangle((7.3,1.3),.15,2.4,fc="#dae3eb",ec=INK));ax.text(7.4,3.98,"Schirm",ha="center",fontsize=9)
-        if self.analyzer.get():marker(6.35,2.5,theta,GREEN,rf"$\theta={mt(theta)}^\circ$")
-        ax.set_title("Zwei Alternativen · idealisierte Markierung",fontsize=10,color=INK)
+        # Michelson topology as in the script: source polarised at 45°, beam
+        # splitter, two orthogonal reflected alternatives, P1/P2, P3, screen.
+        # Offsets only disambiguate outward and return segments.
+        ax=self.sketch;self.common(ax);ax.set_axis_off();ax.set(xlim=(0,8.2),ylim=(0,6));ax.set_aspect("equal",adjustable="box")
+        def path(points,c):
+            for (x1,y1),(x2,y2) in zip(points,points[1:]):
+                ax.annotate("",xy=(x2,y2),xytext=(x1,y1),arrowprops=dict(arrowstyle="-|>",color=c,lw=1.5,shrinkA=0,shrinkB=0),zorder=1)
+        def marker(x,y,angle,c,label,dx=0,dy=.48):
+            ax.add_patch(Circle((x,y),.25,fc="white",ec=c,lw=1.4,zorder=3));q=math.radians(angle);xx=.20*math.cos(q);yy=.20*math.sin(q)
+            ax.plot([x-xx,x+xx],[y-yy,y+yy],c=c,lw=1.8,zorder=4)
+            ax.text(x+dx,y+dy,label,ha="center",va="center",fontsize=8,color=c)
+        bx,by=3.45,3.55
+        ax.add_patch(Rectangle((.24,by-.22),.65,.44,fc="#e4eef5",ec=INK,lw=1));ax.text(.58,by+.47,"Laser",ha="center",fontsize=8)
+        path([(.89,by),(bx-.3,by)],INK)
+        marker(1.75,by,45,GRAY,r"$P_0=45^\circ$")
+        # beam splitter diagonal, return paths sketched alongside forward paths
+        ax.add_patch(Polygon([(bx-.30,by-.30),(bx-.21,by-.39),(bx+.39,by+.21),(bx+.30,by+.30)],closed=True,fc="#a9d8e6",ec=INK,lw=1,zorder=4))
+        ax.text(bx-.24,by-.42,"Strahlteiler",ha="right",va="top",fontsize=8)
+        path([(bx-.08,by+.08),(bx-.08,5.25)],BLUE);path([(bx+.13,5.25),(bx+.13,by+.13)],BLUE)
+        path([(bx+.08,by+.14),(7.35,by+.14)],RED);path([(7.35,by-.10),(bx+.08,by-.10)],RED)
+        ax.add_patch(Rectangle((bx-.55,5.25),1.10,.13,fc="#a9d8e6",ec=INK,zorder=4));ax.text(bx,5.63,"Spiegel 1",ha="center",fontsize=8)
+        ax.add_patch(Rectangle((7.35,by-.55),.13,1.10,fc="#a9d8e6",ec=INK,zorder=4));ax.text(7.10,by+.88,"Spiegel 2",ha="center",fontsize=8)
+        marker(bx+.03,4.52,a1,BLUE,rf"$P_1: {mt(a1)}^\circ$",dx=.85,dy=.05)
+        marker(5.58,by+.02,a2,RED,rf"$P_2: {mt(a2)}^\circ$")
+        ax.text(bx-.45,4.6,"Weg 1",ha="right",color=BLUE,fontsize=8)
+        ax.text(5.3,by-.43,"Weg 2",ha="center",color=RED,fontsize=8)
+        path([(bx,by-.30),(bx,1.20)],INK)
+        if self.analyzer.get() and mode:
+            marker(bx,2.1,theta if mode==1 else (theta+90)%180,GREEN,rf"$P_3: {mt(theta if mode==1 else (theta+90)%180)}^\circ$",dx=1.15,dy=0)
+        else:
+            ax.text(bx+.44,2.1,r"$P_3$ außerhalb des Schirmwegs",fontsize=8,color=GRAY)
+        ax.add_patch(Rectangle((bx-.64,.96),1.28,.15,fc="#dae3eb",ec=INK));ax.text(bx,.70,"Schirm",ha="center",fontsize=8)
+        ax.text(.15,.28,"P₁/P₂: ideale Markierung ohne Absorption",fontsize=8,color=GRAY)
+        ax.text(.15,.03,"Pfeile: mögliche Wege, keine Photonenbahnen",fontsize=7.5,color=GRAY)
+        ax.set_title("Michelson-Interferometer",fontsize=10,color=INK)
         # joint distributions; normalized to same ensemble, never independently peak-normalized.
         xx=np.linspace(XMIN,XMAX,601);tot,plus,minus=densities(xx,a1,a2,theta,phase)
-        ax=self.profiles;self.common(ax,r"$x$ / Streifenperioden",r"Dichte (pro Periode)")
+        ax=self.profiles;self.common(ax,r"$u$ / Ringperioden",r"Dichte (pro Periode)")
         ax.plot(xx,tot,c=INK,lw=2,label="Alle Treffer")
         if self.analyzer.get():
             ax.plot(xx,plus,c=BLUE,lw=1.6,label="Kanal + (gemeinsam)");ax.plot(xx,minus,c=RED,lw=1.6,ls="--",label="Kanal − (gemeinsam)")
         ax.set(xlim=(XMIN,XMAX),ylim=(0,.37));ax.set_title("Verteilungen vor Selektion",fontsize=10,color=INK);ax.legend(loc="upper right",fontsize=8)
-        ax=self.screen;self.common(ax,r"$x$ / Streifenperioden")
+        ax=self.screen;self.common(ax);ax.set_axis_off();ax.set_aspect("equal",adjustable="box")
         ev=self.events if mode==0 else self.events[self.events[:,2]==mode-1]
-        # latest 3500 points only; counts and histogram retain whole cohort
-        sub=ev[-3500:];colors=np.where(sub[:,2]==0,BLUE,RED) if self.analyzer.get() and mode!=0 else INK
-        if len(sub):ax.scatter(sub[:,0],sub[:,1],s=7,c=colors,alpha=.55,linewidths=0)
-        ax.set_yticks([]);ax.set(xlim=(XMIN,XMAX),ylim=(0,1));ax.set_title(f"Schirmtreffer: {len(ev)} von {len(self.events)}",fontsize=10,color=INK)
-        ax=self.hist;self.common(ax,r"$x$ / Streifenperioden","Bedingte Wahrscheinlichkeitsdichte")
+        # Uniform sampling in u corresponds to uniform screen area,
+        # since u=-3+6 (r/R)^2. The same events appear in the radial histogram.
+        rt,rp,rm=densities(ring_to_phase(RING_RADIUS2),a1,a2,theta,phase)
+        ring_density=(rt,rp,rm)[mode]
+        intensity=np.where(RING_RADIUS2<=1,ring_density, np.nan)
+        ax.imshow(intensity,extent=(-1,1,-1,1),origin="lower",cmap="Oranges",vmin=0,vmax=1/3,interpolation="nearest")
+        ax.add_patch(Circle((0,0),1,fill=False,ec=GRAY,lw=.8))
+        sub=ev[-3500:]
+        if len(sub):
+            sx,sy=ring_coordinates(sub[:,0],sub[:,1]);ax.scatter(sx,sy,s=4,c=INK,alpha=.72,linewidths=0)
+        ax.set(xlim=(-1.05,1.05),ylim=(-1.18,1.05))
+        label=("vor P₃","P₃-Durchlass","Kanal −")[mode]
+        ax.set_title(f"Schirm: {label} · {len(ev)}/{len(self.events)} Treffer",fontsize=9,color=INK)
+        ax.text(0,-1.03,"Farbe: theoretische Intensität · Punkte: Treffer",ha="center",va="top",fontsize=7.5,color=GRAY)
+        ax=self.hist;self.common(ax,r"$u$ / Ringperioden","Bedingte Wahrscheinlichkeitsdichte")
         selected=tot if mode==0 else plus/Pp if mode==1 and Pp>1e-14 else minus/Pm if mode==2 and Pm>1e-14 else np.zeros_like(xx)
         if len(ev):ax.hist(ev[:,0],bins=np.linspace(XMIN,XMAX,61),density=True,color=GREEN,alpha=.35,label="Trefferstatistik")
         ax.plot(xx,selected,c=GREEN,lw=2,label="Sollverteilung")
-        ax.set(xlim=(XMIN,XMAX),ylim=(0,max(.38,ax.get_ylim()[1])));ax.set_title("Ausgewählte Treffer · normiert",fontsize=10,color=INK);ax.legend(loc="upper right",fontsize=8)
+        ax.set(xlim=(XMIN,XMAX),ylim=(0,max(.38,ax.get_ylim()[1])));ax.set_title("Radiale Trefferverteilung · normiert",fontsize=10,color=INK);ax.legend(loc="upper right",fontsize=8)
         if mode and ((Pp if mode==1 else Pm)<1e-14):ax.text(.5,.5,"Kanal ohne Treffer",ha="center",transform=ax.transAxes,color=RED)
-        self.read.set(f"Sichtbarkeit ohne Auswahl: {fmt(v*100,1)} %\nWegunterscheidbarkeit: {fmt(D*100,1)} %"+(f"\nKanal +: {fmt(Pp*100,1)} %, V = {fmt(vp*100,1)} %\nKanal −: {fmt(Pm*100,1)} %, V = {fmt(vm*100,1)} %" if self.analyzer.get() else "")+"\nSumme bleibt ohne Auswahl unverändert.")
+        self.read.set(f"Sichtbarkeit ohne Auswahl: {fmt(v*100,1)} %\nWegunterscheidbarkeit: {fmt(D*100,1)} %"+(f"\nKanal +: {fmt(Pp*100,1)} %, V = {fmt(vp*100,1)} %\nKanal −: {fmt(Pm*100,1)} %, V = {fmt(vm*100,1)} %" if self.analyzer.get() else "")+"\nP₃-Durchlass: gefiltertes Licht.\nDie Summe bleibt unverändert.")
         if immediate:self.canvas.draw()
         else:self.canvas.draw_idle()
 if __name__=="__main__":
