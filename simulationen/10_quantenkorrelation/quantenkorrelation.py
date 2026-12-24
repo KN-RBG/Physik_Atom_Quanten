@@ -71,7 +71,14 @@ class App:
   for a in self.ax:a.clear();a.set_facecolor('white');a.xaxis.set_major_formatter(FuncFormatter(tick));a.yaxis.set_major_formatter(FuncFormatter(tick))
  def hint(self,txt):self.ttk.Label(self.controls,text=txt,wraplength=255,justify='left').pack(fill='x',pady=5)
 TITLE='10 – Korrelation, Verschränkung und Bell'
-MODES=('Unabhängige Münzen','Vorab korrelierte Münzen','Verschränkt |Φ+⟩','CHSH: lokale Strategie','CHSH: Quantenmodell')
+MODES=('1 · Unabhängige Münzen','2 · Gleiche Münzen (vorab)','3 · Verschränkte Photonen','4 · Bell: lokales Beispiel','5 · Bell: Quantenmodell')
+GUIDES=(
+'1. Start: Zwei unabhängige Münzen. + und − sind die zwei möglichen Ergebnisse. Alle vier Paare sind gleich häufig. E ≈ 0: kein Zusammenhang. Wähle danach Schritt 2.',
+'2. Beide erhalten vorab dieselbe zufällige Münzseite. Nur ++ und −−: perfekte Korrelation E = 1. Jede Station allein sieht 50 % +. Ist das schon Verschränkung? Nein! Vergleiche Schritt 3.',
+'3. Photonenpaar im Zustand Φ+. Stelle A = 0° und B = 0°, 45°, 90° ein. Gleiche, unkorrelierte und entgegengesetzte Ergebnisse. Lokal bleiben je 50 %. Bell-Test: Schritt 4 und 5 vergleichen.',
+'4. Jede Station wählt ihre Einstellung unabhängig. Lokales Beispiel: beide Antworten vorab gleich festgelegt. Vier E-Werte, |S| = 2. Die lokale Grenze 2 gilt für alle lokalen Vorabstrategien im Mittel.',
+'5. Dieselben vier Winkelkombinationen; beide Stationen wählen sie unabhängig. Verschränkung ergibt |S| = 2√2 ≈ 2,828 > 2. Stichproben schwanken; lokal weiter 50 %, kein Signal.'
+)
 ANGLES=np.array([0,45,22.5,67.5])
 SIGN=np.array([1,-1,1,1]) # E00-E01+E10+E11 with angles above
 
@@ -93,20 +100,33 @@ def correlation(counts):
 class Simulation(App):
  def build(self):
   self.mode=0;self.mode_var=self.tk.StringVar(value=MODES[0]);self.mode_box=self.ttk.Combobox(self.controls,textvariable=self.mode_var,values=MODES,state='readonly');self.mode_box.pack(fill='x');self.mode_box.bind('<<ComboboxSelected>>',self.mode_changed)
-  self.row('a','Analysator A',r'\alpha','°',0,180,.5,0);self.row('b','Analysator B',r'\beta','°',0,180,.5,22.5);self.row('n','Messpaare','N','',20,5000,20,1000);self.buttons();self.new=self.ttk.Button(self.controls,text='Neue Zufallsstichprobe',command=self.new_sample);self.new.pack(fill='x');self.rng=np.random.default_rng();self.sample();self.mode_ui();self.hint('CHSH: je Paar unabhängige Zufallswahl der Einstellungen. Lokales Modell: gemeinsames vorab festgelegtes Zufallszeichen, eine Beispielstrategie. Quantenmodell: gemeinsame Wahrscheinlichkeiten, keine festen versteckten Wege. Lokal theoretisch 50 %; kein Signal. +/−: zwei Ausgänge bzw. Münzseiten.')
+  self.row('a','Analysator A',r'\alpha','°',0,180,.5,0);self.row('b','Analysator B',r'\beta','°',0,180,.5,22.5)
+  preset=self.ttk.Frame(self.controls);preset.pack(fill='x');self.angle_buttons=[]
+  for t,x in [('gleich',0),('45°',45),('90°',90)]:
+   w=self.ttk.Button(preset,text=t,width=1,command=lambda x=x:self.set_angles(x));w.pack(side='left',expand=True,fill='x');self.angle_buttons.append(w)
+  self.row('n','Messpaare','N','',20,5000,20,1000);self.buttons();self.new=self.ttk.Button(self.controls,text='Neue Zufallsstichprobe',command=self.new_sample);self.new.pack(fill='x')
+  self.guide=self.tk.StringVar();self.ttk.Label(self.controls,textvariable=self.guide,wraplength=255,justify='left').pack(fill='x',pady=4)
+  nav=self.ttk.Frame(self.controls);nav.pack(fill='x');self.prev=self.ttk.Button(nav,text='‹ Schritt',command=lambda:self.set_mode(self.mode-1));self.prev.pack(side='left',fill='x',expand=True);self.next=self.ttk.Button(nav,text='Schritt ›',command=lambda:self.set_mode(self.mode+1));self.next.pack(side='right',fill='x',expand=True)
+  self.rng=np.random.default_rng();self.sample();self.mode_ui()
+ def set_mode(self,mode):
+  self.mode_var.set(MODES[min(4,max(0,mode))]);self.mode_changed()
+ def set_angles(self,x):
+  self.change('a',0);self.change('b',x)
  def sample(self):self.out,self.groups=simulate(self.rng,int(self.p['n']),self.mode,self.p['a'],self.p['b'])
  def new_sample(self):self.progress=1;self.sample();self.request()
  def mode_ui(self):
   for k in ('a','b'):
    st='normal' if self.mode==2 else 'disabled';self.entries[k].configure(state=st);self.sliders[k].configure(state=st)
+  for w in self.angle_buttons:w.configure(state='normal' if self.mode==2 else 'disabled')
+  self.prev.configure(state='normal' if self.mode>0 else 'disabled');self.next.configure(state='normal' if self.mode<4 else 'disabled');self.guide.set(GUIDES[self.mode])
  def mode_changed(self,e=None):self.mode=MODES.index(self.mode_var.get());self.mode_ui();self.new_sample()
  def edited(self,k):
   if k!='speed' and hasattr(self,'rng'):self.new_sample()
  def on_reset(self):self.mode=0;self.mode_var.set(MODES[0]);self.mode_ui();self.sample()
  def draw(self):
   self.clear();a,b,c,d=self.ax;N=int(len(self.out)*self.progress);o=self.out[:N];g=self.groups[:N];counts=np.bincount(o,minlength=4);p=counts/max(1,N)
-  a.axis('off');a.set_xlim(0,1);a.set_ylim(0,1);a.set_aspect('equal',adjustable='box');a.set_title('Zwei getrennte Messstationen')
-  a.add_patch(Circle((.5,.7),.056,color=GOLD));a.text(.5,.82,'Quelle',ha='center');a.annotate('',(.19,.7),(.43,.7),arrowprops={'arrowstyle':'->','color':BLUE});a.annotate('',(.81,.7),(.57,.7),arrowprops={'arrowstyle':'->','color':BLUE});a.text(.19,.52,'A',ha='center');a.text(.81,.52,'B',ha='center')
+  a.axis('off');a.set_xlim(0,1);a.set_ylim(0,1);a.set_aspect('equal',adjustable='box');a.set_title('Zwei getrennte Messstationen A und B')
+  a.add_patch(Circle((.5,.7),.056,color=GOLD));a.text(.5,.82,'Paarquelle' if self.mode>=2 else 'Münzpaar',ha='center');a.annotate('',(.19,.7),(.43,.7),arrowprops={'arrowstyle':'->','color':BLUE});a.annotate('',(.81,.7),(.57,.7),arrowprops={'arrowstyle':'->','color':BLUE});a.text(.19,.52,'A',ha='center');a.text(.81,.52,'B',ha='center')
   if self.mode>=2:
    x,y=(self.p['a'],self.p['b']) if self.mode==2 else (ANGLES[g[-1]//2],ANGLES[2+g[-1]%2]) if N else (0,22.5)
    for pos,val in zip((.19,.81),(x,y)):
@@ -114,11 +134,16 @@ class Simulation(App):
   a.text(.5,.18,'Letztes Paar: '+(('+' if o[-1]//2==0 else '−')+' / '+('+' if o[-1]%2==0 else '−') if N else '–'),ha='center',fontsize=12);a.text(.5,.06,f'Gemessen: {N} von {len(self.out)}',ha='center')
   expect=np.array([.25]*4) if self.mode==0 else np.array([.5,0,0,.5]) if self.mode in (1,3) else probabilities(self.p['a'],self.p['b']) if self.mode==2 else np.mean([probabilities(x,y) for x in ANGLES[:2] for y in ANGLES[2:]],axis=0)
   xx=np.arange(4);b.bar(xx-.17,p,.34,color=BLUE,label='Stichprobe');b.bar(xx+.17,expect,.34,color=GOLD,label='Sollwert');b.set_xticks(xx,['++','+−','−+','−−']);b.set_ylim(0,.62);b.set_ylabel('Relative Häufigkeit');b.legend(fontsize=8);b.set_title('Gemeinsame Ergebnisse')
-  marginal=[p[0]+p[1],p[0]+p[2]];c.bar([0,1],marginal,color=[BLUE,GREEN]);c.axhline(.5,color=GOLD,ls='--',label='Sollwert 0,5');c.set_xticks([0,1],['A: +','B: +']);c.set_ylim(0,1);c.set_title('Lokale Marginalen');c.set_ylabel('Relative Häufigkeit');c.legend(fontsize=8)
+  marginal=[p[0]+p[1],p[0]+p[2]];c.bar([0,1],marginal,color=[BLUE,GREEN]);c.axhline(.5,color=GOLD,ls='--',label='Sollwert 0,5');c.set_xticks([0,1],['A: +','B: +']);c.set_ylim(0,1);c.set_title('Stationen einzeln: Anteil +');c.set_ylabel('Relative Häufigkeit');c.legend(fontsize=8)
   if self.mode>=3:
-   cnt=np.zeros((4,4),int);np.add.at(cnt,(g,o),1);ee=correlation(cnt);theory=np.ones(4) if self.mode==3 else np.cos(np.deg2rad(2*(ANGLES[np.arange(4)//2]-ANGLES[2+np.arange(4)%2])));S=np.sum(ee*SIGN);d.bar(xx-.17,np.nan_to_num(ee),.34,color=BLUE,label='Stichprobe');d.bar(xx+.17,theory,.34,color=GOLD,label='Soll');d.set_xticks(xx,['00\n0°/22,5°','01\n0°/67,5°','10\n45°/22,5°','11\n45°/67,5°'],fontsize=8);d.legend(fontsize=8,loc='lower right');d.set_ylim(-1.1,1.1);d.set_ylabel(r'$E_{ij}$');d.set_title(r'$S=E_{00}-E_{01}+E_{10}+E_{11}$');d.text(.5,.03,r'$|S|$ = '+(fmt(abs(S)) if np.isfinite(S) else '–')+'; Soll '+fmt(abs(np.dot(theory,SIGN)))+'\nLokale Grenze: 2',ha='center',va='bottom',transform=d.transAxes,bbox=dict(facecolor='white',alpha=.95))
+   cnt=np.zeros((4,4),int);np.add.at(cnt,(g,o),1);ee=correlation(cnt);theory=np.ones(4) if self.mode==3 else np.cos(np.deg2rad(2*(ANGLES[np.arange(4)//2]-ANGLES[2+np.arange(4)%2])));S=np.sum(ee*SIGN);d.bar(xx-.17,np.nan_to_num(ee),.34,color=BLUE,label='Stichprobe');d.bar(xx+.17,theory,.34,color=GOLD,label='Soll');d.set_xticks(xx,['00\n0°/22,5°','01\n0°/67,5°','10\n45°/22,5°','11\n45°/67,5°'],fontsize=8);d.legend(fontsize=8,loc='lower right');d.set_ylim(-1.1,1.1);d.set_ylabel(r'$E_{ij}$');d.set_title(r'$S=E_{00}-E_{01}+E_{10}+E_{11}$'+'\n'+r'$|S|$ = '+(fmt(abs(S)) if np.isfinite(S) else '–')+'; Soll '+fmt(abs(np.dot(theory,SIGN)))+'; Grenze 2',fontsize=10)
   else:
-   d.set_title('Korrelation und Winkel');z=np.linspace(0,180,361);y=np.cos(np.deg2rad(2*z)) if self.mode==2 else np.full_like(z,0 if self.mode==0 else 1);d.plot(z,y,color=GOLD,label='Soll');v=correlation(counts);d.scatter([abs(self.p['a']-self.p['b']) if self.mode==2 else 0],[v],color=BLUE,label='Stichprobe');d.set_ylim(-1.1,1.1);d.set_xlabel(r'$|\alpha-\beta|$ / °' if self.mode==2 else 'Winkel ohne Einfluss / °');d.set_ylabel(r'$E$');d.legend(fontsize=8);d.grid(alpha=.3)
+   d.set_title('Korrelation der Ergebnisse');v=correlation(counts)
+   if self.mode==2:
+    z=np.linspace(0,180,361);d.plot(z,np.cos(np.deg2rad(2*z)),color=GOLD,label='Verschränkt: Soll');d.plot(z,np.ones_like(z),color='#788b9e',ls='--',label='Münzen aus Schritt 2');d.scatter([abs(self.p['a']-self.p['b'])],[v],color=BLUE,label='Stichprobe');d.set_xlabel(r'$|\alpha-\beta|$ / °');d.set_ylabel(r'$E$')
+   else:
+    d.bar([-.18],[v if np.isfinite(v) else 0],.34,color=BLUE,label='Stichprobe');d.bar([.18],[0 if self.mode==0 else 1],.34,color=GOLD,label='Soll');d.text(-.18,min(.86,max(-.86,v+.06)) if np.isfinite(v) else .06,fmt(v) if np.isfinite(v) else '–',ha='center',fontsize=9);d.text(.18,.06 if self.mode==0 else .85,fmt(0 if self.mode==0 else 1),ha='center',fontsize=9);d.set_xlim(-.65,.65);d.set_xticks([0],['Münzpaare']);d.set_ylabel(r'$E=P_{\mathrm{gleich}}-P_{\mathrm{ungleich}}$')
+   d.set_ylim(-1.1,1.1);d.legend(fontsize=8,loc='upper center' if self.mode==2 else 'lower right');d.grid(axis='y',alpha=.3)
   self.canvas.draw()
 if __name__=='__main__':
  import tkinter as tk
