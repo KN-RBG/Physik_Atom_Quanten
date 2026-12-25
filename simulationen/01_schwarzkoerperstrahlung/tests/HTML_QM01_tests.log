@@ -1,0 +1,71 @@
+PASS standalone 1024x768_DPR1
+PASS 240 spectral comparisons
+PASS 6 temperature model comparisons
+PASS independent Stefan and Wien scaling
+PASS layout 1024x768_DPR1
+PASS decimal T1
+PASS invalid rejected
+PASS clamp
+PASS both peaks included and RJ not clipped
+PASS frequency/linear/RJ/Wien
+PASS preset second temperature
+PASS click max graph
+PASS click exitance graph
+PASS comparison disable
+PASS preset first
+PASS slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1024x768_DPR1 reset
+PASS standalone 1366x768_DPR1
+PASS layout 1366x768_DPR1
+PASS decimal T1
+PASS invalid rejected
+PASS clamp
+PASS both peaks included and RJ not clipped
+PASS frequency/linear/RJ/Wien
+PASS preset second temperature
+PASS click max graph
+PASS click exitance graph
+PASS comparison disable
+PASS preset first
+PASS slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1366x768_DPR1 reset
+PASS standalone 1920x1080_DPR1
+PASS layout 1920x1080_DPR1
+PASS decimal T1
+PASS invalid rejected
+PASS clamp
+PASS both peaks included and RJ not clipped
+PASS frequency/linear/RJ/Wien
+PASS preset second temperature
+PASS click max graph
+PASS click exitance graph
+PASS comparison disable
+PASS preset first
+PASS slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1920x1080_DPR1 reset
+PASS standalone 1366x768_DPR1.5
+PASS layout 1366x768_DPR1.5
+PASS decimal T1
+PASS invalid rejected
+PASS clamp
+PASS both peaks included and RJ not clipped
+PASS frequency/linear/RJ/Wien
+PASS preset second temperature
+PASS click max graph
+PASS click exitance graph
+PASS comparison disable
+PASS preset first
+PASS slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1366x768_DPR1.5 reset
+PASS no external request
+PASS no runtime exception
+[]
+69/69 PASS
