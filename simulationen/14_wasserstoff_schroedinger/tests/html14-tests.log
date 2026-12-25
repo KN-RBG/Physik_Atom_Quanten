@@ -1,0 +1,96 @@
+/home/agent/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-w6fvazei because there was an issue with the default path (/home/agent/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Chromium 158.0.8127.0
+PASS offline
+PASS FD eigenlevel 0/1 independent tridiag energy=3.135e-13, shape=1.321e-14, Python shape=6.661e-16
+PASS analytic shape 0/1
+PASS Z² scaling 0/1/2
+PASS Z² scaling 0/1/3
+PASS FD eigenlevel 0/2 independent tridiag energy=3.215e-13, shape=3.335e-13, Python shape=5.551e-16
+PASS analytic shape 0/2
+PASS Z² scaling 0/2/2
+PASS Z² scaling 0/2/3
+PASS FD eigenlevel 0/3 independent tridiag energy=4.147e-13, shape=2.185e-12, Python shape=8.882e-16
+PASS Z² scaling 0/3/2
+PASS Z² scaling 0/3/3
+PASS FD eigenlevel 0/4 independent tridiag energy=6.076e-13, shape=3.866e-12, Python shape=5.551e-17
+PASS Z² scaling 0/4/2
+PASS Z² scaling 0/4/3
+PASS FD eigenlevel 0/5 independent tridiag energy=2.477e-13, shape=3.81e-12, Python shape=5.551e-17
+PASS Z² scaling 0/5/2
+PASS Z² scaling 0/5/3
+PASS FD eigenlevel 1/2 independent tridiag energy=1.683e-13, shape=1.018e-13, Python shape=1.11e-16
+PASS analytic shape 1/2
+PASS Z² scaling 1/2/2
+PASS Z² scaling 1/2/3
+PASS FD eigenlevel 1/3 independent tridiag energy=7.003e-13, shape=2.366e-12, Python shape=1.11e-15
+PASS Z² scaling 1/3/2
+PASS Z² scaling 1/3/3
+PASS FD eigenlevel 1/4 independent tridiag energy=5.625e-13, shape=1.138e-12, Python shape=3.331e-16
+PASS Z² scaling 1/4/2
+PASS Z² scaling 1/4/3
+PASS FD eigenlevel 1/5 independent tridiag energy=3.175e-14, shape=2.449e-12, Python shape=1.665e-16
+PASS Z² scaling 1/5/2
+PASS Z² scaling 1/5/3
+PASS FD eigenlevel 2/3 independent tridiag energy=1.239e-13, shape=5.047e-13, Python shape=2.22e-16
+PASS Z² scaling 2/3/2
+PASS Z² scaling 2/3/3
+PASS FD eigenlevel 2/4 independent tridiag energy=6.564e-14, shape=1.377e-12, Python shape=1.274e-14
+PASS Z² scaling 2/4/2
+PASS Z² scaling 2/4/3
+PASS FD eigenlevel 2/5 independent tridiag energy=7.935e-13, shape=9.216e-12, Python shape=6.939e-18
+PASS Z² scaling 2/5/2
+PASS Z² scaling 2/5/3
+PASS FD eigenlevel 3/4 independent tridiag energy=2.109e-13, shape=3.58e-12, Python shape=6.661e-16
+PASS Z² scaling 3/4/2
+PASS Z² scaling 3/4/3
+PASS FD eigenlevel 3/5 independent tridiag energy=1.937e-14, shape=6.438e-13, Python shape=2.22e-16
+PASS Z² scaling 3/5/2
+PASS Z² scaling 3/5/3
+PASS 2nd order convergence 3.9962561403144083
+PASS finite non eigenvalue 0/-1.02
+PASS finite non eigenvalue 0/-0.6
+PASS finite non eigenvalue 0/-0.15
+PASS finite non eigenvalue 0/-0.04
+PASS finite non eigenvalue 0/-0.026
+PASS finite non eigenvalue 1/-1.02
+PASS finite non eigenvalue 1/-0.6
+PASS finite non eigenvalue 1/-0.15
+PASS finite non eigenvalue 1/-0.04
+PASS finite non eigenvalue 1/-0.026
+PASS finite non eigenvalue 2/-1.02
+PASS finite non eigenvalue 2/-0.6
+PASS finite non eigenvalue 2/-0.15
+PASS finite non eigenvalue 2/-0.04
+PASS finite non eigenvalue 2/-0.026
+PASS finite non eigenvalue 3/-1.02
+PASS finite non eigenvalue 3/-0.6
+PASS finite non eigenvalue 3/-0.15
+PASS finite non eigenvalue 3/-0.04
+PASS finite non eigenvalue 3/-0.026
+PASS trial not normalized
+PASS adopt eigen 1s
+PASS Bohr approximate not falsely normalized
+PASS Z scaling
+PASS l-dependent n minimum
+PASS 5f eigenfunction
+PASS raw toggle
+PASS fine decimal
+PASS invalid rejected
+PASS view changed
+PASS reset all
+PASS layout Trial 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Eigen 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Roh 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Trial 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Eigen 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Roh 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Trial 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Eigen 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Roh 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Trial 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Eigen 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Roh 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS no JS exceptions / remote requests
+ERRORS [] REMOTE []
+RESULT 91/91
