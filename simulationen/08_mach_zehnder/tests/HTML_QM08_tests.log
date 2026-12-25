@@ -1,0 +1,105 @@
+PASS standalone 1024x768_DPR1
+PASS 2888 independent amplitude matches
+PASS 2888 probability matches
+PASS independent analytic formulas and normalization
+PASS all witness conditions
+PASS independent deterministic 100000-sample check
+PASS layout 1024x768_DPR1
+PASS dark port calibrated
+PASS single A event
+PASS 100 additional A events
+PASS phase setting clears counts
+PASS B event
+PASS invalid rejected
+PASS out of range rejected
+PASS calibration
+PASS one-block witness probabilities
+PASS 100 outcomes
+PASS both blocks
+PASS all absorption
+PASS no 2nd splitter
+PASS no absorption
+PASS clear zeros
+PASS series
+PASS rate does not stop/reset
+PASS pause stable
+PASS phase slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1024x768_DPR1 reset
+PASS standalone 1366x768_DPR1
+PASS layout 1366x768_DPR1
+PASS dark port calibrated
+PASS single A event
+PASS 100 additional A events
+PASS phase setting clears counts
+PASS B event
+PASS invalid rejected
+PASS out of range rejected
+PASS calibration
+PASS one-block witness probabilities
+PASS 100 outcomes
+PASS both blocks
+PASS all absorption
+PASS no 2nd splitter
+PASS no absorption
+PASS clear zeros
+PASS series
+PASS rate does not stop/reset
+PASS pause stable
+PASS phase slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1366x768_DPR1 reset
+PASS standalone 1920x1080_DPR1
+PASS layout 1920x1080_DPR1
+PASS dark port calibrated
+PASS single A event
+PASS 100 additional A events
+PASS phase setting clears counts
+PASS B event
+PASS invalid rejected
+PASS out of range rejected
+PASS calibration
+PASS one-block witness probabilities
+PASS 100 outcomes
+PASS both blocks
+PASS all absorption
+PASS no 2nd splitter
+PASS no absorption
+PASS clear zeros
+PASS series
+PASS rate does not stop/reset
+PASS pause stable
+PASS phase slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1920x1080_DPR1 reset
+PASS standalone 1366x768_DPR1.5
+PASS layout 1366x768_DPR1.5
+PASS dark port calibrated
+PASS single A event
+PASS 100 additional A events
+PASS phase setting clears counts
+PASS B event
+PASS invalid rejected
+PASS out of range rejected
+PASS calibration
+PASS one-block witness probabilities
+PASS 100 outcomes
+PASS both blocks
+PASS all absorption
+PASS no 2nd splitter
+PASS no absorption
+PASS clear zeros
+PASS series
+PASS rate does not stop/reset
+PASS pause stable
+PASS phase slider
+PASS full reset
+PASS DPR canvas
+PASS layout 1366x768_DPR1.5 reset
+PASS no external request
+PASS no runtime exception
+[]
+103/103 PASS
