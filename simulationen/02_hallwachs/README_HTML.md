@@ -1,4 +1,4 @@
-# QM02 – Hallwachs-Versuch · HTML-Testversion
+# QM02 – Hallwachs-Versuch · HTML-Version
 
 Die Datei `simulation.html` lokal im Browser öffnen; kein Netz, keine Zusatzbibliotheken. Übernimmt das freigegebene Python-Modell.
 
@@ -9,4 +9,4 @@ Die Datei `simulation.html` lokal im Browser öffnen; kein Netz, keine Zusatzbib
 
 Die negative Platte wird bei ausreichend energiereichen Photonen entladen; eine neutrale Platte kann schwach positiv werden, die positive Platte bleibt bei ausreichend positivem Potential unverändert. Monoton begrenztes Modell mit konstanter Rate bei negativer Platte und exponentieller Annäherung an das Gegenpotential. Kapazität, Zeitmaß und Photonenzahl sind didaktische Modellwerte, nicht als reale Versuchs- oder UV-Geräteanleitung gedacht.
 
-Persönliche HTML-Prüfung offen, keine offizielle Portalveröffentlichung.
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/02_hallwachs/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).

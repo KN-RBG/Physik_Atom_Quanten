@@ -1,6 +1,6 @@
 # QM17 – Laser als Quantensystem (JG1/JG2)
 
-**Python-Prototyp zur persönlichen Prüfung, nicht veröffentlicht.**
+**Persönlich freigegebene Python-Version.**
 
 `python laser_quantenmodell.py` mit NumPy, Matplotlib, Pillow und Tkinter starten. Keine Netzwerkverbindung erforderlich.
 
@@ -14,3 +14,5 @@ Das Programm behandelt lediglich das grundlegende quantenphysikalische Prinzip i
 Numerisch: lineares, konservatives Drei-Zustands-Übergangsmodell; Positivität und Summenerhaltung durch Uniformisierung der Markov-Übergangsmatrix. Modellzeit ist dimensionslos, Tempo lediglich Wiedergabesteuerung. Keine realen Laserraten.
 
 Tests: `python laser_quantenmodell.py --test` und unabhängiger Referenzvergleich `python tests/test_reference.py` (zusätzlich SciPy).
+
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).

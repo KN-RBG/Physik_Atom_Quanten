@@ -1,4 +1,6 @@
 # 09 – Orts-Impuls-Unbestimmtheit
 
-Python-Testversion: python unbestimmtheitsrelation.py (Tkinter, NumPy, Matplotlib).
+Persönlich freigegebene Python-Version: python unbestimmtheitsrelation.py (Tkinter, NumPy, Matplotlib).
 Gaußpaket mit einstellbarer Ortsbreite, Zentralimpuls und quadratischer Phase. Die analytische und numerische Fourier-Transformation zeigen dieselbe Zustandspräparation. Gauß: ΔxΔp=ħ/2 bei χ=0, sonst ħ√(1+χ²)/2. Ideal rechteckiger Einzelspalt: eine idealisierte Öffnung der Breite b mit gleichmäßiger Wahrscheinlichkeitsdichte innerhalb und abruptem Übergang auf null an den Blendenkanten. Die Simulation zeigt die Öffnung und beide Blendenbereiche im Ortsdiagramm, mit angepasstem Zoom. Daraus folgt eine sinc²-Impulsdichte, Δx=b/√12, erste Nullstellen im Abstand 2πħ/b von p₀. Die Impulsstandardabweichung divergiert; Nullstellenbreite ist ausdrücklich nicht Δp. Die Breitenanimation variiert Präparation, keine physikalische Zeit. Real- und Imaginärteil sowie Betrag, analytische Dichte, optionale FFT und Breitenmarkierungen. Regler, direkte Zahleneingaben, Reset. Keine reine Messstörungs-Deutung.
+
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/09_unbestimmtheitsrelation/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).

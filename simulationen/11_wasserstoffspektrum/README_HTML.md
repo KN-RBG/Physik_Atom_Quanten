@@ -1,2 +1,4 @@
-# QM11 – Wasserstoffspektrum und Bohrs Atommodell (HTML-Testversion)
+# QM11 – Wasserstoffspektrum und Bohrs Atommodell (HTML-Version)
 Eigenständig offline lauffähige Browserfassung der freigegebenen Python-Datei `wasserstoffspektrum.py` (SHA256 00782774f85d5f9e782f8769c7facef44ad22fbdd6aaeea0f75620235be88955). Sieben Lernbeispiele, Niveaus 1–10, Emission, Photonenabsorption mit Resonanz und Stoßanregung mit Mindestenergie. Zahleneingaben/Regler, Resonanz- bzw. Mindestenergietaste, diskrete Übergangsanimation mit Start/Weiter/Pause/Anfang/Startwerte und Wiederholung; Serienwahl, Zoom der Energieniveaus, Anklicken von Spektrallinien. Wasserstoff-Rydbergkonstante mit reduzierter Masse, Vakuumwellenlängen; keine Intensitätsberechnung, Feinstruktur oder realen Bahnen. HTML-Diagramme lokal mit Canvas; keine externe Abhängigkeit.
+
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/11_wasserstoffspektrum/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).

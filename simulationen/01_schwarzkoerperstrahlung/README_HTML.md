@@ -1,4 +1,4 @@
-# QM01 – HTML-Testversion: Hohlraumstrahlung und Planck
+# QM01 – HTML-Version: Hohlraumstrahlung und Planck
 
 Die eigenständig lauffähige Datei `simulation.html` lokal im Browser öffnen; keine Installation, Internetverbindung oder externen Bibliotheken nötig. Sie übernimmt den persönlich freigegebenen Python-Stand vom 24.12.2026.
 
@@ -9,4 +9,4 @@ Die eigenständig lauffähige Datei `simulation.html` lokal im Browser öffnen; 
 
 Modell: thermischer Gleichgewichtszustand idealer schwarzer Körper; keine realen Emissionsgrade oder Gerätemodellierung. Linear können Planck-Kurven gegenüber der UV-Divergenz klein aussehen; log macht große Unterschiede erkennbar.
 
-Die Datei dient zur persönlichen HTML-Prüfung; noch keine offizielle Veröffentlichung im Portal.
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/01_schwarzkoerperstrahlung/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).

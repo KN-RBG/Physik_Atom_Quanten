@@ -1,2 +1,4 @@
-# QM17 – Laser als Quantensystem (HTML-Testversion)
+# QM17 – Laser als Quantensystem (HTML-Version)
 Eigenständig offline lauffähige Browserfassung der freigegebenen Python-Datei `laser_quantenmodell.py` (SHA256 2548e1774258633e75f014d3190df85619e5d894ea131cc1605146f1fcfc0000). Reines dimensionsloses Drei-Niveau-Lehrmodell mit normierten Populationen: Pumpe, symmetrischer Stimulus, Relaxation und spontane Emission. Positivitätserhaltende Uniformisierung wie im Python-Prototyp, zeitlich fortschreitendes Diagramm, Pumpe-aus, Tempo, Start/Pause/Anfang und vollständige Startwerte. Drei schematische Einzelvorgänge (Absorption, spontane/stimulierte Emission) mit qualitativem Phasenvergleich, unabhängig von aktueller Population. Keine realen Gerätewerte, Feldstärken, Leistungen, Laserparameter oder Anwendungen. Alle Browserressourcen lokal.
+
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/17_laser_quantenmodell/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).

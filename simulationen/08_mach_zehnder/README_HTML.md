@@ -1,4 +1,4 @@
-# QM08 – Mach-Zehnder-Interferometer / wechselwirkungsfreie Messung · HTML-Testversion
+# QM08 – Mach-Zehnder-Interferometer / wechselwirkungsfreie Messung · HTML-Version
 
 Die Datei `simulation.html` lokal im Browser öffnen; komplett offline und ohne externe Bibliotheken.
 
@@ -7,4 +7,6 @@ Die Datei `simulation.html` lokal im Browser öffnen; komplett offline und ohne 
 - Einzelne Photonen, 100er-Serien, kontinuierliche Serie/Pause, Statistik löschen und Startwerte. Theoretische Wahrscheinlichkeiten und gemessene relative Häufigkeiten mit letzter Ereignisanzeige. Einstellungen außer Photonenrate setzen alte Statistik zurück.
 - Beide Wege sind kohärente Amplitudenkanäle, keine festgelegten Flugbahnen. Abstrakter idealer Absorber, keine realen Nachweisgeräte oder Geräteanleitung.
 
-Physik: ideale 50:50-Strahlteiler, kohärente Phasenverschiebung und Born-Regel im zweidimensionalen Pfadraum. Browser-eigener reproduzierbar initialisierter Zufallszahlengenerator erzeugt dieselben Modellwahrscheinlichkeiten, aber keine bitidentische Python-Zufallsfolge. Persönliche HTML-Freigabe offen.
+Physik: ideale 50:50-Strahlteiler, kohärente Phasenverschiebung und Born-Regel im zweidimensionalen Pfadraum. Browser-eigener reproduzierbar initialisierter Zufallszahlengenerator erzeugt dieselben Modellwahrscheinlichkeiten, aber keine bitidentische Python-Zufallsfolge.
+
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/08_mach_zehnder/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).

@@ -1,2 +1,4 @@
-# QM05 – Elektronenbeugung und de Broglie (HTML-Testversion)
+# QM05 – Elektronenbeugung und de Broglie (HTML-Version)
 Eigenständig offline lauffähige Browserfassung der freigegebenen Python-Datei `elektronenbeugung.py` (SHA256 d522ce7d10320a0ea327f7a8ccb753e8a25edd97884287935e2611b59462d2ef). Spannungs- und Geometrieregler mit direkter Eingabe, relativistische/nichtrelativistische Wellenlänge, Kugelschirmprojektion/ebener Schirm, beide Graphit-Netzebenenabstände. Im Schirm klicken oder Messwert eingeben; Radius/Durchmesser umrechnen, Modellring übernehmen; Spannungsdiagramme anklicken. Die Simulation ist statisch, ohne erfundene Zeitentwicklung. Keine realen Geräte-Einstellungen, Intensitäten oder Apparatekonstruktion. Startwerte setzen sämtliche Bedienelemente zurück. Die Webfassung verwendet lokale Canvas-Diagramme anstelle von Matplotlib, ohne externe Ressourcen.
+
+Persönliche Veröffentlichungsfreigabe und offizielle Veröffentlichung am 25.12.2026. [HTML im Browser öffnen](https://kn-rbg.github.io/Physik_Atom_Quanten/simulationen/05_elektronenbeugung/simulation.html) · [Zentrales Simulationsportal](https://kn-rbg.github.io/Physik_Simulationen/).
