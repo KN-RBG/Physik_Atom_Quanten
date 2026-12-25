@@ -1,0 +1,432 @@
+/home/agent/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-1c3z1bnp because there was an issue with the default path (/home/agent/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Chromium 158.0.8127.0
+PASS offline
+PASS uniformization 0/0/[1, 0, 0]/0: 0
+PASS uniformization 0/0/[1, 0, 0]/0.05: 0
+PASS uniformization 0/0/[1, 0, 0]/0.3: 0
+PASS uniformization 0/0/[1, 0, 0]/2: 0
+PASS uniformization 0/0/[1, 0, 0]/10: 0
+PASS uniformization 0/0/[1, 0, 0]/20: 0
+PASS uniformization 0/0/[0, 1, 0]/0: 0
+PASS uniformization 0/0/[0, 1, 0]/0.05: 1.73e-18
+PASS uniformization 0/0/[0, 1, 0]/0.3: 1.39e-17
+PASS uniformization 0/0/[0, 1, 0]/2: 0
+PASS uniformization 0/0/[0, 1, 0]/10: 1.11e-16
+PASS uniformization 0/0/[0, 1, 0]/20: 8.67e-19
+PASS uniformization 0/0/[0, 0, 1]/0: 0
+PASS uniformization 0/0/[0, 0, 1]/0.05: 2.78e-17
+PASS uniformization 0/0/[0, 0, 1]/0.3: 5.55e-17
+PASS uniformization 0/0/[0, 0, 1]/2: 1.11e-16
+PASS uniformization 0/0/[0, 0, 1]/10: 4.16e-17
+PASS uniformization 0/0/[0, 0, 1]/20: 6.94e-18
+PASS uniformization 0/0/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0/0/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 0/0/[0.2, 0.3, 0.5]/0.3: 5.55e-17
+PASS uniformization 0/0/[0.2, 0.3, 0.5]/2: 5.42e-20
+PASS uniformization 0/0/[0.2, 0.3, 0.5]/10: 1.11e-16
+PASS uniformization 0/0/[0.2, 0.3, 0.5]/20: 1.11e-16
+PASS uniformization 0/0.15/[1, 0, 0]/0: 0
+PASS uniformization 0/0.15/[1, 0, 0]/0.05: 1.11e-16
+PASS uniformization 0/0.15/[1, 0, 0]/0.3: 2.08e-17
+PASS uniformization 0/0.15/[1, 0, 0]/2: 1.39e-16
+PASS uniformization 0/0.15/[1, 0, 0]/10: 4.44e-16
+PASS uniformization 0/0.15/[1, 0, 0]/20: 5.55e-16
+PASS uniformization 0/0.15/[0, 1, 0]/0: 0
+PASS uniformization 0/0.15/[0, 1, 0]/0.05: 3.47e-18
+PASS uniformization 0/0.15/[0, 1, 0]/0.3: 0
+PASS uniformization 0/0.15/[0, 1, 0]/2: 1.67e-16
+PASS uniformization 0/0.15/[0, 1, 0]/10: 2.22e-16
+PASS uniformization 0/0.15/[0, 1, 0]/20: 5e-16
+PASS uniformization 0/0.15/[0, 0, 1]/0: 0
+PASS uniformization 0/0.15/[0, 0, 1]/0.05: 2.17e-19
+PASS uniformization 0/0.15/[0, 0, 1]/0.3: 1.11e-16
+PASS uniformization 0/0.15/[0, 0, 1]/2: 5.55e-17
+PASS uniformization 0/0.15/[0, 0, 1]/10: 1.11e-16
+PASS uniformization 0/0.15/[0, 0, 1]/20: 3.33e-16
+PASS uniformization 0/0.15/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0/0.15/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 0/0.15/[0.2, 0.3, 0.5]/0.3: 5.55e-17
+PASS uniformization 0/0.15/[0.2, 0.3, 0.5]/2: 1.11e-16
+PASS uniformization 0/0.15/[0.2, 0.3, 0.5]/10: 3.88e-31
+PASS uniformization 0/0.15/[0.2, 0.3, 0.5]/20: 4.44e-16
+PASS uniformization 0/1/[1, 0, 0]/0: 0
+PASS uniformization 0/1/[1, 0, 0]/0.05: 1.39e-17
+PASS uniformization 0/1/[1, 0, 0]/0.3: 2.78e-17
+PASS uniformization 0/1/[1, 0, 0]/2: 1.11e-16
+PASS uniformization 0/1/[1, 0, 0]/10: 8.88e-16
+PASS uniformization 0/1/[1, 0, 0]/20: 1.72e-15
+PASS uniformization 0/1/[0, 1, 0]/0: 0
+PASS uniformization 0/1/[0, 1, 0]/0.05: 1.39e-17
+PASS uniformization 0/1/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 0/1/[0, 1, 0]/2: 1.11e-16
+PASS uniformization 0/1/[0, 1, 0]/10: 9.99e-16
+PASS uniformization 0/1/[0, 1, 0]/20: 1.89e-15
+PASS uniformization 0/1/[0, 0, 1]/0: 0
+PASS uniformization 0/1/[0, 0, 1]/0.05: 2.6e-18
+PASS uniformization 0/1/[0, 0, 1]/0.3: 1.11e-16
+PASS uniformization 0/1/[0, 0, 1]/2: 3.33e-16
+PASS uniformization 0/1/[0, 0, 1]/10: 4.44e-16
+PASS uniformization 0/1/[0, 0, 1]/20: 9.99e-16
+PASS uniformization 0/1/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0/1/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 0/1/[0.2, 0.3, 0.5]/0.3: 2.22e-16
+PASS uniformization 0/1/[0.2, 0.3, 0.5]/2: 1.67e-16
+PASS uniformization 0/1/[0.2, 0.3, 0.5]/10: 6.11e-16
+PASS uniformization 0/1/[0.2, 0.3, 0.5]/20: 1.44e-15
+PASS uniformization 0/2/[1, 0, 0]/0: 0
+PASS uniformization 0/2/[1, 0, 0]/0.05: 0
+PASS uniformization 0/2/[1, 0, 0]/0.3: 5.55e-17
+PASS uniformization 0/2/[1, 0, 0]/2: 2.22e-16
+PASS uniformization 0/2/[1, 0, 0]/10: 5.55e-16
+PASS uniformization 0/2/[1, 0, 0]/20: 8.33e-16
+PASS uniformization 0/2/[0, 1, 0]/0: 0
+PASS uniformization 0/2/[0, 1, 0]/0.05: 5.55e-17
+PASS uniformization 0/2/[0, 1, 0]/0.3: 5.55e-17
+PASS uniformization 0/2/[0, 1, 0]/2: 3.33e-16
+PASS uniformization 0/2/[0, 1, 0]/10: 6.11e-16
+PASS uniformization 0/2/[0, 1, 0]/20: 9.44e-16
+PASS uniformization 0/2/[0, 0, 1]/0: 0
+PASS uniformization 0/2/[0, 0, 1]/0.05: 5.55e-17
+PASS uniformization 0/2/[0, 0, 1]/0.3: 2.22e-16
+PASS uniformization 0/2/[0, 0, 1]/2: 1.67e-16
+PASS uniformization 0/2/[0, 0, 1]/10: 6.11e-16
+PASS uniformization 0/2/[0, 0, 1]/20: 8.33e-16
+PASS uniformization 0/2/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0/2/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 0/2/[0.2, 0.3, 0.5]/0.3: 1.11e-16
+PASS uniformization 0/2/[0.2, 0.3, 0.5]/2: 1.67e-16
+PASS uniformization 0/2/[0.2, 0.3, 0.5]/10: 5e-16
+PASS uniformization 0/2/[0.2, 0.3, 0.5]/20: 8.88e-16
+PASS uniformization 0.6/0/[1, 0, 0]/0: 0
+PASS uniformization 0.6/0/[1, 0, 0]/0.05: 1.04e-17
+PASS uniformization 0.6/0/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 0.6/0/[1, 0, 0]/2: 1.11e-16
+PASS uniformization 0.6/0/[1, 0, 0]/10: 3.33e-16
+PASS uniformization 0.6/0/[1, 0, 0]/20: 4.44e-16
+PASS uniformization 0.6/0/[0, 1, 0]/0: 0
+PASS uniformization 0.6/0/[0, 1, 0]/0.05: 1.11e-16
+PASS uniformization 0.6/0/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 0.6/0/[0, 1, 0]/2: 2.22e-16
+PASS uniformization 0.6/0/[0, 1, 0]/10: 1.11e-16
+PASS uniformization 0.6/0/[0, 1, 0]/20: 3.33e-16
+PASS uniformization 0.6/0/[0, 0, 1]/0: 0
+PASS uniformization 0.6/0/[0, 0, 1]/0.05: 2.78e-17
+PASS uniformization 0.6/0/[0, 0, 1]/0.3: 1.11e-16
+PASS uniformization 0.6/0/[0, 0, 1]/2: 8.33e-17
+PASS uniformization 0.6/0/[0, 0, 1]/10: 1.11e-16
+PASS uniformization 0.6/0/[0, 0, 1]/20: 3.33e-16
+PASS uniformization 0.6/0/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0.6/0/[0.2, 0.3, 0.5]/0.05: 1.11e-16
+PASS uniformization 0.6/0/[0.2, 0.3, 0.5]/0.3: 2.22e-16
+PASS uniformization 0.6/0/[0.2, 0.3, 0.5]/2: 2.22e-16
+PASS uniformization 0.6/0/[0.2, 0.3, 0.5]/10: 1.11e-16
+PASS uniformization 0.6/0/[0.2, 0.3, 0.5]/20: 3.33e-16
+PASS uniformization 0.6/0.15/[1, 0, 0]/0: 0
+PASS uniformization 0.6/0.15/[1, 0, 0]/0.05: 1.11e-16
+PASS uniformization 0.6/0.15/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 0.6/0.15/[1, 0, 0]/2: 3.33e-16
+PASS uniformization 0.6/0.15/[1, 0, 0]/10: 3.89e-16
+PASS uniformization 0.6/0.15/[1, 0, 0]/20: 5.55e-16
+PASS uniformization 0.6/0.15/[0, 1, 0]/0: 0
+PASS uniformization 0.6/0.15/[0, 1, 0]/0.05: 1.11e-16
+PASS uniformization 0.6/0.15/[0, 1, 0]/0.3: 2.78e-17
+PASS uniformization 0.6/0.15/[0, 1, 0]/2: 2.78e-16
+PASS uniformization 0.6/0.15/[0, 1, 0]/10: 2.22e-16
+PASS uniformization 0.6/0.15/[0, 1, 0]/20: 3.33e-16
+PASS uniformization 0.6/0.15/[0, 0, 1]/0: 0
+PASS uniformization 0.6/0.15/[0, 0, 1]/0.05: 5.55e-17
+PASS uniformization 0.6/0.15/[0, 0, 1]/0.3: 2.22e-16
+PASS uniformization 0.6/0.15/[0, 0, 1]/2: 2.22e-16
+PASS uniformization 0.6/0.15/[0, 0, 1]/10: 2.22e-16
+PASS uniformization 0.6/0.15/[0, 0, 1]/20: 4.44e-16
+PASS uniformization 0.6/0.15/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0.6/0.15/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 0.6/0.15/[0.2, 0.3, 0.5]/0.3: 5.55e-17
+PASS uniformization 0.6/0.15/[0.2, 0.3, 0.5]/2: 4.44e-16
+PASS uniformization 0.6/0.15/[0.2, 0.3, 0.5]/10: 2.22e-16
+PASS uniformization 0.6/0.15/[0.2, 0.3, 0.5]/20: 3.89e-16
+PASS uniformization 0.6/1/[1, 0, 0]/0: 0
+PASS uniformization 0.6/1/[1, 0, 0]/0.05: 6.94e-18
+PASS uniformization 0.6/1/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 0.6/1/[1, 0, 0]/2: 3.33e-16
+PASS uniformization 0.6/1/[1, 0, 0]/10: 7.22e-16
+PASS uniformization 0.6/1/[1, 0, 0]/20: 1.22e-15
+PASS uniformization 0.6/1/[0, 1, 0]/0: 0
+PASS uniformization 0.6/1/[0, 1, 0]/0.05: 1.11e-16
+PASS uniformization 0.6/1/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 0.6/1/[0, 1, 0]/2: 2.22e-16
+PASS uniformization 0.6/1/[0, 1, 0]/10: 5.55e-16
+PASS uniformization 0.6/1/[0, 1, 0]/20: 1.05e-15
+PASS uniformization 0.6/1/[0, 0, 1]/0: 0
+PASS uniformization 0.6/1/[0, 0, 1]/0.05: 2.78e-17
+PASS uniformization 0.6/1/[0, 0, 1]/0.3: 3.33e-16
+PASS uniformization 0.6/1/[0, 0, 1]/2: 2.22e-16
+PASS uniformization 0.6/1/[0, 0, 1]/10: 5.55e-16
+PASS uniformization 0.6/1/[0, 0, 1]/20: 1.22e-15
+PASS uniformization 0.6/1/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0.6/1/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 0.6/1/[0.2, 0.3, 0.5]/0.3: 1.11e-16
+PASS uniformization 0.6/1/[0.2, 0.3, 0.5]/2: 1.11e-16
+PASS uniformization 0.6/1/[0.2, 0.3, 0.5]/10: 6.11e-16
+PASS uniformization 0.6/1/[0.2, 0.3, 0.5]/20: 1.11e-15
+PASS uniformization 0.6/2/[1, 0, 0]/0: 0
+PASS uniformization 0.6/2/[1, 0, 0]/0.05: 1.39e-17
+PASS uniformization 0.6/2/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 0.6/2/[1, 0, 0]/2: 1.11e-16
+PASS uniformization 0.6/2/[1, 0, 0]/10: 1.55e-15
+PASS uniformization 0.6/2/[1, 0, 0]/20: 3e-15
+PASS uniformization 0.6/2/[0, 1, 0]/0: 0
+PASS uniformization 0.6/2/[0, 1, 0]/0.05: 2.78e-17
+PASS uniformization 0.6/2/[0, 1, 0]/0.3: 2.22e-16
+PASS uniformization 0.6/2/[0, 1, 0]/2: 1.11e-16
+PASS uniformization 0.6/2/[0, 1, 0]/10: 1.55e-15
+PASS uniformization 0.6/2/[0, 1, 0]/20: 3e-15
+PASS uniformization 0.6/2/[0, 0, 1]/0: 0
+PASS uniformization 0.6/2/[0, 0, 1]/0.05: 8.33e-17
+PASS uniformization 0.6/2/[0, 0, 1]/0.3: 1.11e-16
+PASS uniformization 0.6/2/[0, 0, 1]/2: 3.33e-16
+PASS uniformization 0.6/2/[0, 0, 1]/10: 1.67e-15
+PASS uniformization 0.6/2/[0, 0, 1]/20: 3.11e-15
+PASS uniformization 0.6/2/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 0.6/2/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 0.6/2/[0.2, 0.3, 0.5]/0.3: 2.22e-16
+PASS uniformization 0.6/2/[0.2, 0.3, 0.5]/2: 2.22e-16
+PASS uniformization 0.6/2/[0.2, 0.3, 0.5]/10: 1.55e-15
+PASS uniformization 0.6/2/[0.2, 0.3, 0.5]/20: 3.11e-15
+PASS uniformization 1.2/0/[1, 0, 0]/0: 0
+PASS uniformization 1.2/0/[1, 0, 0]/0.05: 1.11e-16
+PASS uniformization 1.2/0/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 1.2/0/[1, 0, 0]/2: 2.78e-17
+PASS uniformization 1.2/0/[1, 0, 0]/10: 5.55e-16
+PASS uniformization 1.2/0/[1, 0, 0]/20: 7.77e-16
+PASS uniformization 1.2/0/[0, 1, 0]/0: 0
+PASS uniformization 1.2/0/[0, 1, 0]/0.05: 1.11e-16
+PASS uniformization 1.2/0/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 1.2/0/[0, 1, 0]/2: 2.22e-16
+PASS uniformization 1.2/0/[0, 1, 0]/10: 4.44e-16
+PASS uniformization 1.2/0/[0, 1, 0]/20: 6.66e-16
+PASS uniformization 1.2/0/[0, 0, 1]/0: 0
+PASS uniformization 1.2/0/[0, 0, 1]/0.05: 2.17e-19
+PASS uniformization 1.2/0/[0, 0, 1]/0.3: 1.67e-16
+PASS uniformization 1.2/0/[0, 0, 1]/2: 8.33e-17
+PASS uniformization 1.2/0/[0, 0, 1]/10: 6.66e-16
+PASS uniformization 1.2/0/[0, 0, 1]/20: 8.88e-16
+PASS uniformization 1.2/0/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 1.2/0/[0.2, 0.3, 0.5]/0.05: 8.33e-17
+PASS uniformization 1.2/0/[0.2, 0.3, 0.5]/0.3: 1.11e-16
+PASS uniformization 1.2/0/[0.2, 0.3, 0.5]/2: 5.55e-17
+PASS uniformization 1.2/0/[0.2, 0.3, 0.5]/10: 5.55e-16
+PASS uniformization 1.2/0/[0.2, 0.3, 0.5]/20: 6.66e-16
+PASS uniformization 1.2/0.15/[1, 0, 0]/0: 0
+PASS uniformization 1.2/0.15/[1, 0, 0]/0.05: 1.11e-16
+PASS uniformization 1.2/0.15/[1, 0, 0]/0.3: 8.33e-17
+PASS uniformization 1.2/0.15/[1, 0, 0]/2: 3.33e-16
+PASS uniformization 1.2/0.15/[1, 0, 0]/10: 3.33e-16
+PASS uniformization 1.2/0.15/[1, 0, 0]/20: 7.77e-16
+PASS uniformization 1.2/0.15/[0, 1, 0]/0: 0
+PASS uniformization 1.2/0.15/[0, 1, 0]/0.05: 6.94e-18
+PASS uniformization 1.2/0.15/[0, 1, 0]/0.3: 1.73e-18
+PASS uniformization 1.2/0.15/[0, 1, 0]/2: 1.11e-16
+PASS uniformization 1.2/0.15/[0, 1, 0]/10: 5.55e-16
+PASS uniformization 1.2/0.15/[0, 1, 0]/20: 8.88e-16
+PASS uniformization 1.2/0.15/[0, 0, 1]/0: 0
+PASS uniformization 1.2/0.15/[0, 0, 1]/0.05: 1.11e-16
+PASS uniformization 1.2/0.15/[0, 0, 1]/0.3: 1.11e-16
+PASS uniformization 1.2/0.15/[0, 0, 1]/2: 4.44e-16
+PASS uniformization 1.2/0.15/[0, 0, 1]/10: 4.44e-16
+PASS uniformization 1.2/0.15/[0, 0, 1]/20: 8.88e-16
+PASS uniformization 1.2/0.15/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 1.2/0.15/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 1.2/0.15/[0.2, 0.3, 0.5]/0.3: 1.11e-16
+PASS uniformization 1.2/0.15/[0.2, 0.3, 0.5]/2: 3.33e-16
+PASS uniformization 1.2/0.15/[0.2, 0.3, 0.5]/10: 4.44e-16
+PASS uniformization 1.2/0.15/[0.2, 0.3, 0.5]/20: 8.88e-16
+PASS uniformization 1.2/1/[1, 0, 0]/0: 0
+PASS uniformization 1.2/1/[1, 0, 0]/0.05: 2.08e-17
+PASS uniformization 1.2/1/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 1.2/1/[1, 0, 0]/2: 4.44e-16
+PASS uniformization 1.2/1/[1, 0, 0]/10: 1.22e-15
+PASS uniformization 1.2/1/[1, 0, 0]/20: 2.55e-15
+PASS uniformization 1.2/1/[0, 1, 0]/0: 0
+PASS uniformization 1.2/1/[0, 1, 0]/0.05: 6.94e-18
+PASS uniformization 1.2/1/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 1.2/1/[0, 1, 0]/2: 1.11e-16
+PASS uniformization 1.2/1/[0, 1, 0]/10: 1.22e-15
+PASS uniformization 1.2/1/[0, 1, 0]/20: 2.33e-15
+PASS uniformization 1.2/1/[0, 0, 1]/0: 0
+PASS uniformization 1.2/1/[0, 0, 1]/0.05: 2.78e-17
+PASS uniformization 1.2/1/[0, 0, 1]/0.3: 1.11e-16
+PASS uniformization 1.2/1/[0, 0, 1]/2: 5e-16
+PASS uniformization 1.2/1/[0, 0, 1]/10: 1.22e-15
+PASS uniformization 1.2/1/[0, 0, 1]/20: 2.44e-15
+PASS uniformization 1.2/1/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 1.2/1/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 1.2/1/[0.2, 0.3, 0.5]/0.3: 1.39e-16
+PASS uniformization 1.2/1/[0.2, 0.3, 0.5]/2: 3.89e-16
+PASS uniformization 1.2/1/[0.2, 0.3, 0.5]/10: 1.33e-15
+PASS uniformization 1.2/1/[0.2, 0.3, 0.5]/20: 2.44e-15
+PASS uniformization 1.2/2/[1, 0, 0]/0: 0
+PASS uniformization 1.2/2/[1, 0, 0]/0.05: 4.16e-17
+PASS uniformization 1.2/2/[1, 0, 0]/0.3: 1.67e-16
+PASS uniformization 1.2/2/[1, 0, 0]/2: 3.33e-16
+PASS uniformization 1.2/2/[1, 0, 0]/10: 3.33e-16
+PASS uniformization 1.2/2/[1, 0, 0]/20: 6.66e-16
+PASS uniformization 1.2/2/[0, 1, 0]/0: 0
+PASS uniformization 1.2/2/[0, 1, 0]/0.05: 1.11e-16
+PASS uniformization 1.2/2/[0, 1, 0]/0.3: 2.22e-16
+PASS uniformization 1.2/2/[0, 1, 0]/2: 2.22e-16
+PASS uniformization 1.2/2/[0, 1, 0]/10: 3.89e-16
+PASS uniformization 1.2/2/[0, 1, 0]/20: 7.77e-16
+PASS uniformization 1.2/2/[0, 0, 1]/0: 0
+PASS uniformization 1.2/2/[0, 0, 1]/0.05: 8.33e-17
+PASS uniformization 1.2/2/[0, 0, 1]/0.3: 2.22e-16
+PASS uniformization 1.2/2/[0, 0, 1]/2: 2.22e-16
+PASS uniformization 1.2/2/[0, 0, 1]/10: 1.11e-16
+PASS uniformization 1.2/2/[0, 0, 1]/20: 3.33e-16
+PASS uniformization 1.2/2/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 1.2/2/[0.2, 0.3, 0.5]/0.05: 1.11e-16
+PASS uniformization 1.2/2/[0.2, 0.3, 0.5]/0.3: 1.11e-16
+PASS uniformization 1.2/2/[0.2, 0.3, 0.5]/2: 1.11e-16
+PASS uniformization 1.2/2/[0.2, 0.3, 0.5]/10: 2.22e-16
+PASS uniformization 1.2/2/[0.2, 0.3, 0.5]/20: 6.66e-16
+PASS uniformization 2/0/[1, 0, 0]/0: 0
+PASS uniformization 2/0/[1, 0, 0]/0.05: 1.39e-17
+PASS uniformization 2/0/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 2/0/[1, 0, 0]/2: 3.33e-16
+PASS uniformization 2/0/[1, 0, 0]/10: 3.33e-16
+PASS uniformization 2/0/[1, 0, 0]/20: 1.22e-15
+PASS uniformization 2/0/[0, 1, 0]/0: 0
+PASS uniformization 2/0/[0, 1, 0]/0.05: 1.73e-18
+PASS uniformization 2/0/[0, 1, 0]/0.3: 1.39e-17
+PASS uniformization 2/0/[0, 1, 0]/2: 2.22e-16
+PASS uniformization 2/0/[0, 1, 0]/10: 7.77e-16
+PASS uniformization 2/0/[0, 1, 0]/20: 1.44e-15
+PASS uniformization 2/0/[0, 0, 1]/0: 0
+PASS uniformization 2/0/[0, 0, 1]/0.05: 2.78e-17
+PASS uniformization 2/0/[0, 0, 1]/0.3: 5.55e-17
+PASS uniformization 2/0/[0, 0, 1]/2: 7.77e-16
+PASS uniformization 2/0/[0, 0, 1]/10: 9.99e-16
+PASS uniformization 2/0/[0, 0, 1]/20: 1.78e-15
+PASS uniformization 2/0/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 2/0/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 2/0/[0.2, 0.3, 0.5]/0.3: 2.22e-16
+PASS uniformization 2/0/[0.2, 0.3, 0.5]/2: 5.55e-16
+PASS uniformization 2/0/[0.2, 0.3, 0.5]/10: 8.88e-16
+PASS uniformization 2/0/[0.2, 0.3, 0.5]/20: 1.55e-15
+PASS uniformization 2/0.15/[1, 0, 0]/0: 0
+PASS uniformization 2/0.15/[1, 0, 0]/0.05: 0
+PASS uniformization 2/0.15/[1, 0, 0]/0.3: 1.11e-16
+PASS uniformization 2/0.15/[1, 0, 0]/2: 2.22e-16
+PASS uniformization 2/0.15/[1, 0, 0]/10: 1.11e-16
+PASS uniformization 2/0.15/[1, 0, 0]/20: 3.33e-16
+PASS uniformization 2/0.15/[0, 1, 0]/0: 0
+PASS uniformization 2/0.15/[0, 1, 0]/0.05: 3.47e-18
+PASS uniformization 2/0.15/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 2/0.15/[0, 1, 0]/2: 5.55e-17
+PASS uniformization 2/0.15/[0, 1, 0]/10: 5.55e-16
+PASS uniformization 2/0.15/[0, 1, 0]/20: 8.88e-16
+PASS uniformization 2/0.15/[0, 0, 1]/0: 0
+PASS uniformization 2/0.15/[0, 0, 1]/0.05: 2.78e-17
+PASS uniformization 2/0.15/[0, 0, 1]/0.3: 5.55e-16
+PASS uniformization 2/0.15/[0, 0, 1]/2: 2.78e-17
+PASS uniformization 2/0.15/[0, 0, 1]/10: 1.11e-16
+PASS uniformization 2/0.15/[0, 0, 1]/20: 5.55e-16
+PASS uniformization 2/0.15/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 2/0.15/[0.2, 0.3, 0.5]/0.05: 2.78e-17
+PASS uniformization 2/0.15/[0.2, 0.3, 0.5]/0.3: 3.33e-16
+PASS uniformization 2/0.15/[0.2, 0.3, 0.5]/2: 1.11e-16
+PASS uniformization 2/0.15/[0.2, 0.3, 0.5]/10: 2.22e-16
+PASS uniformization 2/0.15/[0.2, 0.3, 0.5]/20: 5.55e-16
+PASS uniformization 2/1/[1, 0, 0]/0: 0
+PASS uniformization 2/1/[1, 0, 0]/0.05: 0
+PASS uniformization 2/1/[1, 0, 0]/0.3: 5.55e-17
+PASS uniformization 2/1/[1, 0, 0]/2: 1.11e-16
+PASS uniformization 2/1/[1, 0, 0]/10: 6.66e-16
+PASS uniformization 2/1/[1, 0, 0]/20: 1.11e-15
+PASS uniformization 2/1/[0, 1, 0]/0: 0
+PASS uniformization 2/1/[0, 1, 0]/0.05: 2.08e-17
+PASS uniformization 2/1/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 2/1/[0, 1, 0]/2: 1.11e-16
+PASS uniformization 2/1/[0, 1, 0]/10: 6.66e-16
+PASS uniformization 2/1/[0, 1, 0]/20: 1.22e-15
+PASS uniformization 2/1/[0, 0, 1]/0: 0
+PASS uniformization 2/1/[0, 0, 1]/0.05: 8.67e-19
+PASS uniformization 2/1/[0, 0, 1]/0.3: 1.11e-16
+PASS uniformization 2/1/[0, 0, 1]/2: 1.11e-16
+PASS uniformization 2/1/[0, 0, 1]/10: 7.77e-16
+PASS uniformization 2/1/[0, 0, 1]/20: 1.33e-15
+PASS uniformization 2/1/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 2/1/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 2/1/[0.2, 0.3, 0.5]/0.3: 1.11e-16
+PASS uniformization 2/1/[0.2, 0.3, 0.5]/2: 1.11e-16
+PASS uniformization 2/1/[0.2, 0.3, 0.5]/10: 6.66e-16
+PASS uniformization 2/1/[0.2, 0.3, 0.5]/20: 1.33e-15
+PASS uniformization 2/2/[1, 0, 0]/0: 0
+PASS uniformization 2/2/[1, 0, 0]/0.05: 0
+PASS uniformization 2/2/[1, 0, 0]/0.3: 2.78e-16
+PASS uniformization 2/2/[1, 0, 0]/2: 5.55e-16
+PASS uniformization 2/2/[1, 0, 0]/10: 1.33e-15
+PASS uniformization 2/2/[1, 0, 0]/20: 2.66e-15
+PASS uniformization 2/2/[0, 1, 0]/0: 0
+PASS uniformization 2/2/[0, 1, 0]/0.05: 1.11e-16
+PASS uniformization 2/2/[0, 1, 0]/0.3: 1.11e-16
+PASS uniformization 2/2/[0, 1, 0]/2: 1.11e-15
+PASS uniformization 2/2/[0, 1, 0]/10: 1.44e-15
+PASS uniformization 2/2/[0, 1, 0]/20: 2.78e-15
+PASS uniformization 2/2/[0, 0, 1]/0: 0
+PASS uniformization 2/2/[0, 0, 1]/0.05: 1.11e-16
+PASS uniformization 2/2/[0, 0, 1]/0.3: 5.55e-17
+PASS uniformization 2/2/[0, 0, 1]/2: 8.88e-16
+PASS uniformization 2/2/[0, 0, 1]/10: 1.22e-15
+PASS uniformization 2/2/[0, 0, 1]/20: 2.55e-15
+PASS uniformization 2/2/[0.2, 0.3, 0.5]/0: 0
+PASS uniformization 2/2/[0.2, 0.3, 0.5]/0.05: 5.55e-17
+PASS uniformization 2/2/[0.2, 0.3, 0.5]/0.3: 1.11e-16
+PASS uniformization 2/2/[0.2, 0.3, 0.5]/2: 8.88e-16
+PASS uniformization 2/2/[0.2, 0.3, 0.5]/10: 1.33e-15
+PASS uniformization 2/2/[0.2, 0.3, 0.5]/20: 2.66e-15
+max independent deviation 3.1086244689504383e-15
+PASS schematic waves (0, 0)
+PASS schematic waves (0, 0.13)
+PASS schematic waves (0, 0.5)
+PASS schematic waves (0, 1.3)
+PASS schematic waves (0, 2.7)
+PASS schematic waves (1, 0)
+PASS schematic waves (1, 0.13)
+PASS schematic waves (1, 0.5)
+PASS schematic waves (1, 1.3)
+PASS schematic waves (1, 2.7)
+PASS schematic waves (2, 0)
+PASS schematic waves (2, 0.13)
+PASS schematic waves (2, 0.5)
+PASS schematic waves (2, 1.3)
+PASS schematic waves (2, 2.7)
+PASS default population
+PASS entries decimal
+PASS tempo decimal
+PASS native slider
+PASS invalid rejected
+PASS start actual time & growth
+PASS pause stable
+PASS pump off preserves paused state and history
+PASS single process 0
+PASS single process 1
+PASS single process 2
+PASS rewind retains parameters
+PASS reset all
+PASS layout Absorption 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Spontan 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Stimuliert 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Absorption 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Spontan 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Stimuliert 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Absorption 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Spontan 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Stimuliert 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Absorption 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Spontan 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Stimuliert 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS no JS exceptions / remote requests
+ERRORS [] REMOTE []
+RESULT 426/426
