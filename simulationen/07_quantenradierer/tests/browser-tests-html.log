@@ -1,0 +1,59 @@
+PASS offline direct and defaults
+PASS 480 independent Jones cases x 121 position values, Python parity max 2.22e-16
+PASS channel probability and visibility, complementarity all cases
+PASS 601 radial inverse rings
+PASS 150000 deterministic sample, channels and complementary Fourier coefficients
+PASS filter axis + label + position P0 45
+PASS filter axis + label + position P3 45
+PASS filter axis + label + position P1 0
+PASS filter axis + label + position P2 0
+PASS filter axis + label + position P3 0
+PASS filter axis + label + position P1 45
+PASS filter axis + label + position P2 45
+PASS filter axis + label + position P3 45
+PASS filter axis + label + position P1 90
+PASS filter axis + label + position P2 90
+PASS filter axis + label + position P3 90
+PASS filter axis + label + position P1 135
+PASS filter axis + label + position P2 135
+PASS filter axis + label + position P3 135
+PASS filter axis + label + position P1 180
+PASS filter axis + label + position P2 180
+PASS filter axis + label + position P3 180
+PASS filter axis + label + position P1 27.5
+PASS filter axis + label + position P2 113.5
+PASS filter axis + label + position P3 67.5
+PASS invalid entry
+PASS orthogonal preset
+PASS 101 hits
+PASS filter axis + label + position P3 45
+PASS filter axis + label + position P3 135
+PASS same cohort, complementary selection
+PASS filter axis + label + position P3 45
+PASS edit clears cohort
+PASS removed analyzer
+PASS reinsert chooses channel +
+PASS filter axis + label + position P3 135
+PASS animation and pause
+PASS clear
+PASS reset
+PASS no document overflow (1024, 768, 1)
+PASS DPR/backing scale
+PASS resize, repeated redraw / analyzer
+PASS no document overflow (1366, 768, 1)
+PASS DPR/backing scale
+PASS resize, repeated redraw / analyzer
+PASS no document overflow (1920, 1080, 1)
+PASS DPR/backing scale
+PASS resize, repeated redraw / analyzer
+PASS no document overflow (1366, 768, 1.25)
+PASS DPR/backing scale
+PASS resize, repeated redraw / analyzer
+PASS no document overflow (1366, 768, 1.5)
+PASS DPR/backing scale
+PASS resize, repeated redraw / analyzer
+PASS no document overflow (1366, 768, 2)
+PASS DPR/backing scale
+PASS resize, repeated redraw / analyzer
+PASS no runtime errors or external resources
+58/58 Prüfgruppen bestanden
