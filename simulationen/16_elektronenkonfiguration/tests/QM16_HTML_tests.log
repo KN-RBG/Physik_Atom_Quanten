@@ -1,0 +1,114 @@
+PASS open 1024x768_DPR1
+PASS 36 Python configurations
+PASS 36 independent configurations
+PASS 288 Python occupancies
+PASS 288 independent Hund/Pauli
+PASS 3025 Python E1 comparisons
+PASS 3025 independent E1 / energies
+PASS invalid case
+PASS mode elements
+PASS layout 1024x768_DPR1
+PASS DPR 1024x768_DPR1
+PASS Chrom
+PASS Kupfer
+PASS direct comma
+PASS empty start
+PASS animation progresses
+PASS mode hydrogen
+PASS mode stops animation, separate Z
+PASS allowed emission
+PASS layout 1024x768_DPR1 H
+PASS DPR 1024x768_DPR1 H
+PASS dependent clamp
+PASS forbidden
+PASS bounded m
+PASS mode elements
+PASS element retained
+PASS mode hydrogen
+PASS hydrogen retained
+PASS reset not mode
+PASS H animation pause
+PASS invalid rejected
+PASS mode elements
+PASS slider Mg
+PASS open 1366x768_DPR1
+PASS mode elements
+PASS layout 1366x768_DPR1
+PASS DPR 1366x768_DPR1
+PASS Chrom
+PASS Kupfer
+PASS direct comma
+PASS empty start
+PASS animation progresses
+PASS mode hydrogen
+PASS mode stops animation, separate Z
+PASS allowed emission
+PASS layout 1366x768_DPR1 H
+PASS DPR 1366x768_DPR1 H
+PASS dependent clamp
+PASS forbidden
+PASS bounded m
+PASS mode elements
+PASS element retained
+PASS mode hydrogen
+PASS hydrogen retained
+PASS reset not mode
+PASS H animation pause
+PASS invalid rejected
+PASS mode elements
+PASS slider Mg
+PASS open 1920x1080_DPR1
+PASS mode elements
+PASS layout 1920x1080_DPR1
+PASS DPR 1920x1080_DPR1
+PASS Chrom
+PASS Kupfer
+PASS direct comma
+PASS empty start
+PASS animation progresses
+PASS mode hydrogen
+PASS mode stops animation, separate Z
+PASS allowed emission
+PASS layout 1920x1080_DPR1 H
+PASS DPR 1920x1080_DPR1 H
+PASS dependent clamp
+PASS forbidden
+PASS bounded m
+PASS mode elements
+PASS element retained
+PASS mode hydrogen
+PASS hydrogen retained
+PASS reset not mode
+PASS H animation pause
+PASS invalid rejected
+PASS mode elements
+PASS slider Mg
+PASS open 1366x768_DPR2
+PASS mode elements
+PASS layout 1366x768_DPR2
+PASS DPR 1366x768_DPR2
+PASS Chrom
+PASS Kupfer
+PASS direct comma
+PASS empty start
+PASS animation progresses
+PASS mode hydrogen
+PASS mode stops animation, separate Z
+PASS allowed emission
+PASS layout 1366x768_DPR2 H
+PASS DPR 1366x768_DPR2 H
+PASS dependent clamp
+PASS forbidden
+PASS bounded m
+PASS mode elements
+PASS element retained
+PASS mode hydrogen
+PASS hydrogen retained
+PASS reset not mode
+PASS H animation pause
+PASS invalid rejected
+PASS mode elements
+PASS slider Mg
+PASS no JS errors
+PASS offline no network calls
+113/113 PASS

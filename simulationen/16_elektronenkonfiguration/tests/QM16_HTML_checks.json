@@ -1,0 +1,458 @@
+{
+  "checks": [
+    [
+      "open 1024x768_DPR1",
+      true
+    ],
+    [
+      "36 Python configurations",
+      true
+    ],
+    [
+      "36 independent configurations",
+      true
+    ],
+    [
+      "288 Python occupancies",
+      true
+    ],
+    [
+      "288 independent Hund/Pauli",
+      true
+    ],
+    [
+      "3025 Python E1 comparisons",
+      true
+    ],
+    [
+      "3025 independent E1 / energies",
+      true
+    ],
+    [
+      "invalid case",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "layout 1024x768_DPR1",
+      true
+    ],
+    [
+      "DPR 1024x768_DPR1",
+      true
+    ],
+    [
+      "Chrom",
+      true
+    ],
+    [
+      "Kupfer",
+      true
+    ],
+    [
+      "direct comma",
+      true
+    ],
+    [
+      "empty start",
+      true
+    ],
+    [
+      "animation progresses",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "mode stops animation, separate Z",
+      true
+    ],
+    [
+      "allowed emission",
+      true
+    ],
+    [
+      "layout 1024x768_DPR1 H",
+      true
+    ],
+    [
+      "DPR 1024x768_DPR1 H",
+      true
+    ],
+    [
+      "dependent clamp",
+      true
+    ],
+    [
+      "forbidden",
+      true
+    ],
+    [
+      "bounded m",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "element retained",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "hydrogen retained",
+      true
+    ],
+    [
+      "reset not mode",
+      true
+    ],
+    [
+      "H animation pause",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "slider Mg",
+      true
+    ],
+    [
+      "open 1366x768_DPR1",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "layout 1366x768_DPR1",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR1",
+      true
+    ],
+    [
+      "Chrom",
+      true
+    ],
+    [
+      "Kupfer",
+      true
+    ],
+    [
+      "direct comma",
+      true
+    ],
+    [
+      "empty start",
+      true
+    ],
+    [
+      "animation progresses",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "mode stops animation, separate Z",
+      true
+    ],
+    [
+      "allowed emission",
+      true
+    ],
+    [
+      "layout 1366x768_DPR1 H",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR1 H",
+      true
+    ],
+    [
+      "dependent clamp",
+      true
+    ],
+    [
+      "forbidden",
+      true
+    ],
+    [
+      "bounded m",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "element retained",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "hydrogen retained",
+      true
+    ],
+    [
+      "reset not mode",
+      true
+    ],
+    [
+      "H animation pause",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "slider Mg",
+      true
+    ],
+    [
+      "open 1920x1080_DPR1",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "layout 1920x1080_DPR1",
+      true
+    ],
+    [
+      "DPR 1920x1080_DPR1",
+      true
+    ],
+    [
+      "Chrom",
+      true
+    ],
+    [
+      "Kupfer",
+      true
+    ],
+    [
+      "direct comma",
+      true
+    ],
+    [
+      "empty start",
+      true
+    ],
+    [
+      "animation progresses",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "mode stops animation, separate Z",
+      true
+    ],
+    [
+      "allowed emission",
+      true
+    ],
+    [
+      "layout 1920x1080_DPR1 H",
+      true
+    ],
+    [
+      "DPR 1920x1080_DPR1 H",
+      true
+    ],
+    [
+      "dependent clamp",
+      true
+    ],
+    [
+      "forbidden",
+      true
+    ],
+    [
+      "bounded m",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "element retained",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "hydrogen retained",
+      true
+    ],
+    [
+      "reset not mode",
+      true
+    ],
+    [
+      "H animation pause",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "slider Mg",
+      true
+    ],
+    [
+      "open 1366x768_DPR2",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "layout 1366x768_DPR2",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR2",
+      true
+    ],
+    [
+      "Chrom",
+      true
+    ],
+    [
+      "Kupfer",
+      true
+    ],
+    [
+      "direct comma",
+      true
+    ],
+    [
+      "empty start",
+      true
+    ],
+    [
+      "animation progresses",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "mode stops animation, separate Z",
+      true
+    ],
+    [
+      "allowed emission",
+      true
+    ],
+    [
+      "layout 1366x768_DPR2 H",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR2 H",
+      true
+    ],
+    [
+      "dependent clamp",
+      true
+    ],
+    [
+      "forbidden",
+      true
+    ],
+    [
+      "bounded m",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "element retained",
+      true
+    ],
+    [
+      "mode hydrogen",
+      true
+    ],
+    [
+      "hydrogen retained",
+      true
+    ],
+    [
+      "reset not mode",
+      true
+    ],
+    [
+      "H animation pause",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "mode elements",
+      true
+    ],
+    [
+      "slider Mg",
+      true
+    ],
+    [
+      "no JS errors",
+      true
+    ],
+    [
+      "offline no network calls",
+      true
+    ]
+  ],
+  "errors": [],
+  "external": []
+}
