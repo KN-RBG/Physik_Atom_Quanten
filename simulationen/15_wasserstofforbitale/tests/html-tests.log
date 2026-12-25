@@ -1,0 +1,102 @@
+OK Offline default
+parity cases 1200 max Python delta 6.376843497690743e-15 independent delta 7.216449660063518e-15
+OK Python and independent SciPy equations
+OK Radial normalization and moment 1,0
+OK 5000 sample geometry, radial & angular moments 1,0,0,False
+OK 5000 sample geometry, radial & angular moments 1,0,0,True
+OK Radial normalization and moment 2,0
+OK 5000 sample geometry, radial & angular moments 2,0,0,False
+OK 5000 sample geometry, radial & angular moments 2,0,0,True
+OK Radial normalization and moment 2,1
+OK 5000 sample geometry, radial & angular moments 2,1,-1,False
+OK 5000 sample geometry, radial & angular moments 2,1,-1,True
+OK 5000 sample geometry, radial & angular moments 2,1,0,False
+OK 5000 sample geometry, radial & angular moments 2,1,0,True
+OK 5000 sample geometry, radial & angular moments 2,1,1,False
+OK 5000 sample geometry, radial & angular moments 2,1,1,True
+OK Radial normalization and moment 3,0
+OK 5000 sample geometry, radial & angular moments 3,0,0,False
+OK 5000 sample geometry, radial & angular moments 3,0,0,True
+OK Radial normalization and moment 3,1
+OK 5000 sample geometry, radial & angular moments 3,1,-1,False
+OK 5000 sample geometry, radial & angular moments 3,1,-1,True
+OK 5000 sample geometry, radial & angular moments 3,1,0,False
+OK 5000 sample geometry, radial & angular moments 3,1,0,True
+OK 5000 sample geometry, radial & angular moments 3,1,1,False
+OK 5000 sample geometry, radial & angular moments 3,1,1,True
+OK Radial normalization and moment 3,2
+OK 5000 sample geometry, radial & angular moments 3,2,-2,False
+OK 5000 sample geometry, radial & angular moments 3,2,-2,True
+OK 5000 sample geometry, radial & angular moments 3,2,-1,False
+OK 5000 sample geometry, radial & angular moments 3,2,-1,True
+OK 5000 sample geometry, radial & angular moments 3,2,0,False
+OK 5000 sample geometry, radial & angular moments 3,2,0,True
+OK 5000 sample geometry, radial & angular moments 3,2,1,False
+OK 5000 sample geometry, radial & angular moments 3,2,1,True
+OK 5000 sample geometry, radial & angular moments 3,2,2,False
+OK 5000 sample geometry, radial & angular moments 3,2,2,True
+OK Radial normalization and moment 4,0
+OK 5000 sample geometry, radial & angular moments 4,0,0,False
+OK 5000 sample geometry, radial & angular moments 4,0,0,True
+OK Radial normalization and moment 4,1
+OK 5000 sample geometry, radial & angular moments 4,1,-1,False
+OK 5000 sample geometry, radial & angular moments 4,1,-1,True
+OK 5000 sample geometry, radial & angular moments 4,1,0,False
+OK 5000 sample geometry, radial & angular moments 4,1,0,True
+OK 5000 sample geometry, radial & angular moments 4,1,1,False
+OK 5000 sample geometry, radial & angular moments 4,1,1,True
+OK Radial normalization and moment 4,2
+OK 5000 sample geometry, radial & angular moments 4,2,-2,False
+OK 5000 sample geometry, radial & angular moments 4,2,-2,True
+OK 5000 sample geometry, radial & angular moments 4,2,-1,False
+OK 5000 sample geometry, radial & angular moments 4,2,-1,True
+OK 5000 sample geometry, radial & angular moments 4,2,0,False
+OK 5000 sample geometry, radial & angular moments 4,2,0,True
+OK 5000 sample geometry, radial & angular moments 4,2,1,False
+OK 5000 sample geometry, radial & angular moments 4,2,1,True
+OK 5000 sample geometry, radial & angular moments 4,2,2,False
+OK 5000 sample geometry, radial & angular moments 4,2,2,True
+OK Radial normalization and moment 4,3
+OK 5000 sample geometry, radial & angular moments 4,3,-3,False
+OK 5000 sample geometry, radial & angular moments 4,3,-3,True
+OK 5000 sample geometry, radial & angular moments 4,3,-2,False
+OK 5000 sample geometry, radial & angular moments 4,3,-2,True
+OK 5000 sample geometry, radial & angular moments 4,3,-1,False
+OK 5000 sample geometry, radial & angular moments 4,3,-1,True
+OK 5000 sample geometry, radial & angular moments 4,3,0,False
+OK 5000 sample geometry, radial & angular moments 4,3,0,True
+OK 5000 sample geometry, radial & angular moments 4,3,1,False
+OK 5000 sample geometry, radial & angular moments 4,3,1,True
+OK 5000 sample geometry, radial & angular moments 4,3,2,False
+OK 5000 sample geometry, radial & angular moments 4,3,2,True
+OK 5000 sample geometry, radial & angular moments 4,3,3,False
+OK 5000 sample geometry, radial & angular moments 4,3,3,True
+OK Known values and nodes
+OK Quantum numbers dependent
+OK Clamp l and m
+OK Complex and xy
+OK Signed view
+OK Offset direct
+OK Zoom direct
+OK Reject NaN
+OK Reject range
+OK Slider synchronized
+OK Hits switch active controls
+OK Count
+OK New sample seed
+OK yz projection stable seed
+OK Full reset
+OK Layout 1024x768 DPR1
+OK Layout 1024x768 DPR1.25
+OK Layout 1024x768 DPR1.5
+OK Layout 1024x768 DPR2
+OK Layout 1366x768 DPR1
+OK Layout 1366x768 DPR1.25
+OK Layout 1366x768 DPR1.5
+OK Layout 1366x768 DPR2
+OK Layout 1920x1080 DPR1
+OK Layout 1920x1080 DPR1.25
+OK Layout 1920x1080 DPR1.5
+OK Layout 1920x1080 DPR2
+OK No JS errors or HTTP requests
+100 Prüfgruppen bestanden
