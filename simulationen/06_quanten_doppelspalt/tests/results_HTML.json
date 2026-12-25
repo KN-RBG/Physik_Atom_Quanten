@@ -1,0 +1,1747 @@
+[
+  {
+    "name": "Freigegebener Python-SHA",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Offline-Start",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe lam",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe d",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe b1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe b2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe L",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "NaN abgelehnt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler d",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler b1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler b2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler rate",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Objekt classical",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "classical left",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "classical right",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "classical both",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Wegmarkierung nur quantenmechanisch classical",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kurven unabhängig und Stichprobe erhalten classical",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Objekt photon",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "photon left",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "photon right",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "photon both",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Wegmarkierung nur quantenmechanisch photon",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Markierung setzt Statistik zurück photon",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kurven unabhängig und Stichprobe erhalten photon",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Objekt electron",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "electron left",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "electron right",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "electron both",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Wegmarkierung nur quantenmechanisch electron",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Markierung setzt Statistik zurück electron",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kurven unabhängig und Stichprobe erhalten electron",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Animation Treffer und Pause",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Pause hält Anzahl",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kompletter Reset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/0/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/0/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/0/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/0/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/0/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/0/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/0/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/0/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/0/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/0/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/0/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/0/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/1/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/1/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/1/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/1/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/1/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/1/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/1/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/1/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/1/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/1/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/1/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/1/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/2/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/2/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/2/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/2/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/2/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/2/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/2/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/2/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/2/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/2/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/2/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/2/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/3/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/3/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/3/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/3/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/3/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/3/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/3/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/3/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/3/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/3/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/3/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/3/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/4/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/4/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/4/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/4/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/4/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/4/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/4/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/4/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/4/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/4/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/4/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/4/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/5/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/5/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/5/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/5/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/5/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/5/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/5/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/5/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/5/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/5/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/5/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/5/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/6/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/6/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/6/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/6/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/6/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/6/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/6/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/6/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/6/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/6/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/6/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/6/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/7/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/7/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/7/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/7/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/7/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/7/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/7/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/7/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/7/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/7/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität classical/7/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte classical/7/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/0/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/0/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/0/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/0/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/0/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/0/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/0/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/0/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/0/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/0/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/0/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/0/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/1/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/1/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/1/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/1/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/1/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/1/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/1/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/1/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/1/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/1/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/1/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/1/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/2/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/2/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/2/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/2/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/2/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/2/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/2/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/2/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/2/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/2/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/2/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/2/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/3/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/3/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/3/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/3/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/3/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/3/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/3/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/3/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/3/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/3/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/3/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/3/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/4/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/4/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/4/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/4/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/4/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/4/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/4/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/4/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/4/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/4/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/4/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/4/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/5/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/5/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/5/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/5/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/5/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/5/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/5/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/5/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/5/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/5/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/5/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/5/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/6/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/6/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/6/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/6/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/6/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/6/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/6/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/6/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/6/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/6/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/6/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/6/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/7/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/7/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/7/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/7/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/7/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/7/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/7/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/7/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/7/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/7/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität photon/7/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte photon/7/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/0/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/0/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/0/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/0/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/0/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/0/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/0/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/0/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/0/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/0/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/0/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/0/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Inverse CDF endliche Treffer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/1/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/1/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/1/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/1/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/1/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/1/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/1/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/1/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/1/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/1/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/1/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/1/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/2/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/2/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/2/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/2/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/2/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/2/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/2/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/2/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/2/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/2/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/2/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/2/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/3/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/3/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/3/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/3/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/3/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/3/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/3/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/3/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/3/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/3/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/3/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/3/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/4/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/4/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/4/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/4/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/4/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/4/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/4/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/4/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/4/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/4/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/4/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/4/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/5/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/5/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/5/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/5/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/5/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/5/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/5/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/5/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/5/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/5/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/5/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/5/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/6/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/6/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/6/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/6/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/6/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/6/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/6/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/6/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/6/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/6/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/6/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/6/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/7/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/7/left/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/7/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/7/left/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/7/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/7/right/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/7/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/7/right/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/7/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/7/both/False",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität electron/7/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige Dichte electron/7/both/True",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout/DPR 1024x768/1",
+    "passed": true,
+    "detail": "{'sw': 1024, 'sh': 768, 'cs': [[357.828125, 283.09375, 358, 283], [357.828125, 300.84375, 358, 301], [737.53125, 283.890625, 738, 284]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/1.25",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 280.359375, 633, 350], [506.328125, 298.109375, 633, 373], [1034.53125, 281.140625, 1293, 351]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/1.5",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 280.359375, 759, 421], [506.328125, 298.109375, 759, 447], [1034.53125, 281.140625, 1552, 422]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/2",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 280.359375, 1013, 561], [506.328125, 298.109375, 1013, 596], [1034.53125, 281.140625, 2069, 562]]}"
+  },
+  {
+    "name": "Layout/DPR 1920x1080/1",
+    "passed": true,
+    "detail": "{'sw': 1920, 'sh': 1080, 'cs': [[716.25, 422.640625, 716, 423], [716.25, 442.546875, 716, 443], [1460, 423.453125, 1460, 423]]}"
+  },
+  {
+    "name": "Resize ohne Zustandsverlust",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Keine JS-Fehler",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "Keine externen Ressourcen",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html06/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html06/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html06/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html06/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html06/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html06/simulation.html']"
+  }
+]
