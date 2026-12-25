@@ -8,6 +8,6 @@ test_samples (__main__.Test.test_samples) ... ok
 test_visibility (__main__.Test.test_visibility) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.351s
+Ran 8 tests in 0.330s
 
 OK

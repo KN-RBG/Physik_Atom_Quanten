@@ -64,5 +64,283 @@ PASS play
 PASS pause
 PASS clear
 PASS full reset
+PASS visible axis P0
+PASS orientation P0 45
+PASS local center P0
+PASS degree display P0
+PASS label fits P0
+PASS no label on disc P0
+PASS visible axis P1
+PASS orientation P1 0
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS visible axis P2
+PASS orientation P2 90
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS visible axis P3
+PASS orientation P3 45
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS slider a1 0
+PASS visible axis P1
+PASS orientation P1 0
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS slider a2 0
+PASS visible axis P2
+PASS orientation P2 0
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS slider theta 0
+PASS visible axis P3
+PASS orientation P3 0
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P0
+PASS orientation P0 45
+PASS local center P0
+PASS degree display P0
+PASS label fits P0
+PASS no label on disc P0
+PASS slider a1 45
+PASS visible axis P1
+PASS orientation P1 45
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS slider a2 45
+PASS visible axis P2
+PASS orientation P2 45
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS slider theta 45
+PASS visible axis P3
+PASS orientation P3 45
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P0
+PASS orientation P0 45
+PASS local center P0
+PASS degree display P0
+PASS label fits P0
+PASS no label on disc P0
+PASS slider a1 90
+PASS visible axis P1
+PASS orientation P1 90
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS slider a2 90
+PASS visible axis P2
+PASS orientation P2 90
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS slider theta 90
+PASS visible axis P3
+PASS orientation P3 90
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P0
+PASS orientation P0 45
+PASS local center P0
+PASS degree display P0
+PASS label fits P0
+PASS no label on disc P0
+PASS slider a1 135
+PASS visible axis P1
+PASS orientation P1 135
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS slider a2 135
+PASS visible axis P2
+PASS orientation P2 135
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS slider theta 135
+PASS visible axis P3
+PASS orientation P3 135
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P0
+PASS orientation P0 45
+PASS local center P0
+PASS degree display P0
+PASS label fits P0
+PASS no label on disc P0
+PASS slider a1 180
+PASS visible axis P1
+PASS orientation P1 180
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS slider a2 180
+PASS visible axis P2
+PASS orientation P2 180
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS slider theta 180
+PASS visible axis P3
+PASS orientation P3 180
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P0
+PASS orientation P0 45
+PASS local center P0
+PASS degree display P0
+PASS label fits P0
+PASS no label on disc P0
+PASS decimal input a1
+PASS visible axis P1
+PASS orientation P1 27.5
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS decimal input a2
+PASS visible axis P2
+PASS orientation P2 113.5
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS decimal input theta
+PASS visible axis P3
+PASS orientation P3 67.5
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P3
+PASS orientation P3 67.5
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P3
+PASS orientation P3 157.5
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS orthogonal label includes analyzer setting
+PASS visible axis P3
+PASS orientation P3 90
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P3
+PASS orientation P3 135
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P3
+PASS orientation P3 0
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P3
+PASS orientation P3 45
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS P3 removed and disabled
+PASS visible axis P3
+PASS orientation P3 135
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
+PASS visible axis P0
+PASS orientation P0 45
+PASS local center P0
+PASS degree display P0
+PASS label fits P0
+PASS no label on disc P0
+PASS visible axis P1
+PASS orientation P1 0
+PASS local center P1
+PASS degree display P1
+PASS label fits P1
+PASS no label on disc P1
+PASS visible axis P2
+PASS orientation P2 90
+PASS local center P2
+PASS degree display P2
+PASS label fits P2
+PASS no label on disc P2
+PASS visible axis P3
+PASS orientation P3 45
+PASS local center P3
+PASS beam position P3
+PASS degree display P3
+PASS selection label P3
+PASS label fits P3
+PASS no label on disc P3
 PASS no Tk callback errors []
-67/67 PASS
+345/345 PASS

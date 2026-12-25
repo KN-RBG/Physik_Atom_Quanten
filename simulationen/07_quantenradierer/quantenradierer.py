@@ -179,14 +179,21 @@ class App:
         def path(points,c):
             for (x1,y1),(x2,y2) in zip(points,points[1:]):
                 ax.annotate("",xy=(x2,y2),xytext=(x1,y1),arrowprops=dict(arrowstyle="-|>",color=c,lw=1.5,shrinkA=0,shrinkB=0),zorder=1)
-        def marker(x,y,angle,c,label,dx=0,dy=.48):
-            ax.add_patch(Circle((x,y),.25,fc="white",ec=c,lw=1.4,zorder=3));q=math.radians(angle);xx=.20*math.cos(q);yy=.20*math.sin(q)
-            ax.plot([x-xx,x+xx],[y-yy,y+yy],c=c,lw=1.8,zorder=4)
-            ax.text(x+dx,y+dy,label,ha="center",va="center",fontsize=8,color=c)
+        def marker(name,x,y,angle,c,label,dx=0,dy=.70,ha="center"):
+            # Each disc is a local cross-section viewed along the beam, not a
+            # projection onto the interferometer plane. A dotted horizontal
+            # reference gives the common zero direction; the solid bar is the
+            # transmission axis (or the ideal marking direction).
+            radius=.32
+            disc=Circle((x,y),radius,fc="white",ec=c,lw=1.5,zorder=3);disc.set_gid(name+"-disc");ax.add_patch(disc)
+            ax.plot([x-.26,x+.26],[y,y],c="#a7b5bf",lw=.8,ls=":",zorder=4,gid=name+"-reference")
+            q=math.radians(angle);xx=.255*math.cos(q);yy=.255*math.sin(q)
+            ax.plot([x-xx,x+xx],[y-yy,y+yy],c=c,lw=2.7,solid_capstyle="round",zorder=5,gid=name+"-axis")
+            ax.text(x+dx,y+dy,label,ha=ha,va="center",fontsize=8,color=c,gid=name+"-label")
         bx,by=3.45,3.55
         ax.add_patch(Rectangle((.24,by-.22),.65,.44,fc="#e4eef5",ec=INK,lw=1));ax.text(.58,by+.47,"Laser",ha="center",fontsize=8)
         path([(.89,by),(bx-.3,by)],INK)
-        marker(1.75,by,45,GRAY,r"$P_0=45^\circ$")
+        marker("P0",1.75,by,45,GRAY,r"$P_0=45^\circ$")
         # beam splitter diagonal, return paths sketched alongside forward paths
         ax.add_patch(Polygon([(bx-.30,by-.30),(bx-.21,by-.39),(bx+.39,by+.21),(bx+.30,by+.30)],closed=True,fc="#a9d8e6",ec=INK,lw=1,zorder=4))
         ax.text(bx-.24,by-.42,"Strahlteiler",ha="right",va="top",fontsize=8)
@@ -194,19 +201,28 @@ class App:
         path([(bx+.08,by+.14),(7.35,by+.14)],RED);path([(7.35,by-.10),(bx+.08,by-.10)],RED)
         ax.add_patch(Rectangle((bx-.55,5.25),1.10,.13,fc="#a9d8e6",ec=INK,zorder=4));ax.text(bx,5.63,"Spiegel 1",ha="center",fontsize=8)
         ax.add_patch(Rectangle((7.35,by-.55),.13,1.10,fc="#a9d8e6",ec=INK,zorder=4));ax.text(7.10,by+.88,"Spiegel 2",ha="center",fontsize=8)
-        marker(bx+.03,4.52,a1,BLUE,rf"$P_1: {mt(a1)}^\circ$",dx=.85,dy=.05)
-        marker(5.58,by+.02,a2,RED,rf"$P_2: {mt(a2)}^\circ$")
+        marker("P1",bx+.03,4.52,a1,BLUE,rf"$P_1: {mt(a1)}^\circ$",dx=.46,dy=.13,ha="left")
+        marker("P2",5.58,by+.02,a2,RED,rf"$P_2: {mt(a2)}^\circ$",dx=-.23)
         ax.text(bx-.45,4.6,"Weg 1",ha="right",color=BLUE,fontsize=8)
-        ax.text(5.3,by-.43,"Weg 2",ha="center",color=RED,fontsize=8)
+        ax.text(5.3,by-.66,"Weg 2",ha="center",color=RED,fontsize=8)
         path([(bx,by-.30),(bx,1.20)],INK)
-        if self.analyzer.get() and mode:
-            marker(bx,2.1,theta if mode==1 else (theta+90)%180,GREEN,rf"$P_3: {mt(theta if mode==1 else (theta+90)%180)}^\circ$",dx=1.15,dy=0)
+        if self.analyzer.get():
+            if mode==0:
+                # All hits represent the unconditional distribution. Show the
+                # selected real analyzer orientation beside the optical path,
+                # even though we are looking at the screen before selection.
+                marker("P3",4.65,2.10,theta,GREEN,rf"$P_3: {mt(theta)}^\circ$"+"\naußerhalb",dx=.46,dy=0,ha="left")
+            elif mode==1:
+                marker("P3",bx,2.10,theta,GREEN,rf"$P_3: {mt(theta)}^\circ$ (Kanal +)",dx=.46,dy=0,ha="left")
+            else:
+                orth=(theta+90)%180
+                marker("P3",bx,2.10,orth,GREEN,rf"$P_3: {mt(orth)}^\circ$ (Kanal −)"+"\n"+rf"$\theta={mt(theta)}^\circ$, orthogonal",dx=.46,dy=0,ha="left")
         else:
-            ax.text(bx+.44,2.1,r"$P_3$ außerhalb des Schirmwegs",fontsize=8,color=GRAY)
+            ax.text(bx+.47,2.10,r"$P_3$ deaktiviert (entfernt)",fontsize=8,color=GRAY,gid="P3-disabled")
         ax.add_patch(Rectangle((bx-.64,.96),1.28,.15,fc="#dae3eb",ec=INK));ax.text(bx,.70,"Schirm",ha="center",fontsize=8)
         ax.text(.15,.28,"P₁/P₂: ideale Markierung ohne Absorption",fontsize=8,color=GRAY)
         ax.text(.15,.03,"Pfeile: mögliche Wege, keine Photonenbahnen",fontsize=7.5,color=GRAY)
-        ax.set_title("Michelson-Interferometer",fontsize=10,color=INK)
+        ax.set_title("Michelson-Interferometer\nFilterachse im Querschnitt · 0° waagrecht",fontsize=9.5,color=INK)
         # joint distributions; normalized to same ensemble, never independently peak-normalized.
         xx=np.linspace(XMIN,XMAX,601);tot,plus,minus=densities(xx,a1,a2,theta,phase)
         ax=self.profiles;self.common(ax,r"$u$ / Ringperioden",r"Dichte (pro Periode)")
