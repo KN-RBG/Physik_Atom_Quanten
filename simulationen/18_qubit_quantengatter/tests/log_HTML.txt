@@ -1,0 +1,1389 @@
+PASS Freigegebener Python-SHA 
+PASS Offline-Start 3 Canvas 
+PASS CNOT und Qubit 2 deaktiviert 
+PASS Eingabe theta 
+PASS Eingabe phi 
+PASS Eingabe gamma 
+PASS Eingabe rate 
+PASS NaN abgelehnt 
+PASS Regler theta 
+PASS Regler phi 
+PASS Regler gamma 
+PASS Regler rate 
+PASS Gemisch 
+PASS Gatter X 
+PASS Gatter Z 
+PASS Gatter H 
+PASS Gatter S 
+PASS Zwei Qubits, freie Erkundung 
+PASS Qubit 2 Ziel 
+PASS CNOT Schritt 
+PASS Bell-Preset 
+PASS Klassisch korreliertes Preset 
+PASS Lernbeispiel 0 
+PASS Superposition 
+PASS Lernbeispiel 1 
+PASS Gemisch vs Superposition 
+PASS Lernbeispiel 2 
+PASS Start Hadamard |0> 
+PASS H einmal 
+PASS H zweimal 
+PASS Lernbeispiel 3 
+PASS Z ändert relative Phase 
+PASS Lernbeispiel 4 
+PASS Bell X/Z 
+PASS Lernbeispiel 5 
+PASS Klassisch X/Z 
+PASS Lernbeispiel 6 
+PASS Katze symbolische Basis 
+PASS Lernbeispiel 7 
+PASS 100 Messungen in sicherer Basis 
+PASS Eine Messung 
+PASS Kollaps und Zähler zurück 
+PASS Animation, Pause 
+PASS Pause hält Zähler 
+PASS Zähler null 
+PASS Kompletter Reset 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Python-Parität Präparation & Messbasen 
+PASS Analytisch normiert/Spur/Bloch/Born 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität X 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität Z 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität H 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität S 
+PASS Gatter Python-Parität CNOT 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Projektionsmessung deterministisch 
+PASS Born-Stichprobe 60000 Ereignisse 
+max Dichteoperator-Abweichung 4.873060251453353e-16
+PASS Layout/DPR 1024x768/1 {'sw': 1024, 'sh': 768, 'cs': [[357.828125, 266.390625, 358, 266], [357.828125, 267.171875, 358, 267], [357.828125, 267.171875, 358, 267]]}
+PASS Layout/DPR 1366x768/1.25 {'sw': 1366, 'sh': 768, 'cs': [[506.328125, 263.640625, 633, 330], [506.328125, 264.421875, 633, 331], [506.328125, 264.4375, 633, 331]]}
+PASS Layout/DPR 1366x768/1.5 {'sw': 1366, 'sh': 768, 'cs': [[506.328125, 263.640625, 759, 395], [506.328125, 264.421875, 759, 397], [506.328125, 264.4375, 759, 397]]}
+PASS Layout/DPR 1366x768/2 {'sw': 1366, 'sh': 768, 'cs': [[506.328125, 263.640625, 1013, 527], [506.328125, 264.421875, 1013, 529], [506.328125, 264.4375, 1013, 529]]}
+PASS Layout/DPR 1920x1080/1 {'sw': 1920, 'sh': 1080, 'cs': [[716.25, 404.71875, 716, 405], [716.25, 405.53125, 716, 406], [716.25, 405.546875, 716, 406]]}
+PASS Resize ohne Zustandsverlust 
+PASS Keine JS-Fehler []
+PASS Keine externen Ressourcen ['file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html']
+FINAL 1387 / 1387

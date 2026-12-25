@@ -1,0 +1,6937 @@
+[
+  {
+    "name": "Freigegebener Python-SHA",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Offline-Start 3 Canvas",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "CNOT und Qubit 2 deaktiviert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe theta",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe phi",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe gamma",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe rate",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "NaN abgelehnt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler theta",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler phi",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler gamma",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler rate",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gemisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zwei Qubits, freie Erkundung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Qubit 2 Ziel",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "CNOT Schritt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Bell-Preset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Klassisch korreliertes Preset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 0",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Superposition",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gemisch vs Superposition",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Start Hadamard |0>",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "H einmal",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "H zweimal",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 3",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Z ändert relative Phase",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 4",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Bell X/Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 5",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Klassisch X/Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 6",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Katze symbolische Basis",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Lernbeispiel 7",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "100 Messungen in sicherer Basis",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eine Messung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kollaps und Zähler zurück",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Animation, Pause",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Pause hält Zähler",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zähler null",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kompletter Reset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität Präparation & Messbasen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytisch normiert/Spur/Bloch/Born",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität X",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität Z",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität H",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität S",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Gatter Python-Parität CNOT",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Projektionsmessung deterministisch",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Born-Stichprobe 60000 Ereignisse",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout/DPR 1024x768/1",
+    "passed": true,
+    "detail": "{'sw': 1024, 'sh': 768, 'cs': [[357.828125, 266.390625, 358, 266], [357.828125, 267.171875, 358, 267], [357.828125, 267.171875, 358, 267]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/1.25",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 263.640625, 633, 330], [506.328125, 264.421875, 633, 331], [506.328125, 264.4375, 633, 331]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/1.5",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 263.640625, 759, 395], [506.328125, 264.421875, 759, 397], [506.328125, 264.4375, 759, 397]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/2",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 263.640625, 1013, 527], [506.328125, 264.421875, 1013, 529], [506.328125, 264.4375, 1013, 529]]}"
+  },
+  {
+    "name": "Layout/DPR 1920x1080/1",
+    "passed": true,
+    "detail": "{'sw': 1920, 'sh': 1080, 'cs': [[716.25, 404.71875, 716, 405], [716.25, 405.53125, 716, 406], [716.25, 405.546875, 716, 406]]}"
+  },
+  {
+    "name": "Resize ohne Zustandsverlust",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Keine JS-Fehler",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "Keine externen Ressourcen",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html18/simulation.html']"
+  }
+]
