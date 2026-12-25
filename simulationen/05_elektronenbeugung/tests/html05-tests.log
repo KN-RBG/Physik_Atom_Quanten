@@ -1,0 +1,82 @@
+/home/agent/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-v09q13ei because there was an issue with the default path (/home/agent/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Chromium 158.0.8127.0
+PASS offline
+PASS 1/8/True/True λ, r, inverse, small angle
+PASS 1/8/True/False λ, r, inverse, small angle
+PASS 1/8/False/True λ, r, inverse, small angle
+PASS 1/8/False/False λ, r, inverse, small angle
+PASS 1/13.5/True/True λ, r, inverse, small angle
+PASS 1/13.5/True/False λ, r, inverse, small angle
+PASS 1/13.5/False/True λ, r, inverse, small angle
+PASS 1/13.5/False/False λ, r, inverse, small angle
+PASS 1/20/True/True λ, r, inverse, small angle
+PASS 1/20/True/False λ, r, inverse, small angle
+PASS 1/20/False/True λ, r, inverse, small angle
+PASS 1/20/False/False λ, r, inverse, small angle
+PASS 1.3/8/True/True λ, r, inverse, small angle
+PASS 1.3/8/True/False λ, r, inverse, small angle
+PASS 1.3/8/False/True λ, r, inverse, small angle
+PASS 1.3/8/False/False λ, r, inverse, small angle
+PASS 1.3/13.5/True/True λ, r, inverse, small angle
+PASS 1.3/13.5/True/False λ, r, inverse, small angle
+PASS 1.3/13.5/False/True λ, r, inverse, small angle
+PASS 1.3/13.5/False/False λ, r, inverse, small angle
+PASS 1.3/20/True/True λ, r, inverse, small angle
+PASS 1.3/20/True/False λ, r, inverse, small angle
+PASS 1.3/20/False/True λ, r, inverse, small angle
+PASS 1.3/20/False/False λ, r, inverse, small angle
+PASS 4/8/True/True λ, r, inverse, small angle
+PASS 4/8/True/False λ, r, inverse, small angle
+PASS 4/8/False/True λ, r, inverse, small angle
+PASS 4/8/False/False λ, r, inverse, small angle
+PASS 4/13.5/True/True λ, r, inverse, small angle
+PASS 4/13.5/True/False λ, r, inverse, small angle
+PASS 4/13.5/False/True λ, r, inverse, small angle
+PASS 4/13.5/False/False λ, r, inverse, small angle
+PASS 4/20/True/True λ, r, inverse, small angle
+PASS 4/20/True/False λ, r, inverse, small angle
+PASS 4/20/False/True λ, r, inverse, small angle
+PASS 4/20/False/False λ, r, inverse, small angle
+PASS 6.7/8/True/True λ, r, inverse, small angle
+PASS 6.7/8/True/False λ, r, inverse, small angle
+PASS 6.7/8/False/True λ, r, inverse, small angle
+PASS 6.7/8/False/False λ, r, inverse, small angle
+PASS 6.7/13.5/True/True λ, r, inverse, small angle
+PASS 6.7/13.5/True/False λ, r, inverse, small angle
+PASS 6.7/13.5/False/True λ, r, inverse, small angle
+PASS 6.7/13.5/False/False λ, r, inverse, small angle
+PASS 6.7/20/True/True λ, r, inverse, small angle
+PASS 6.7/20/True/False λ, r, inverse, small angle
+PASS 6.7/20/False/True λ, r, inverse, small angle
+PASS 6.7/20/False/False λ, r, inverse, small angle
+PASS 10/8/True/True λ, r, inverse, small angle
+PASS 10/8/True/False λ, r, inverse, small angle
+PASS 10/8/False/True λ, r, inverse, small angle
+PASS 10/8/False/False λ, r, inverse, small angle
+PASS 10/13.5/True/True λ, r, inverse, small angle
+PASS 10/13.5/True/False λ, r, inverse, small angle
+PASS 10/13.5/False/True λ, r, inverse, small angle
+PASS 10/13.5/False/False λ, r, inverse, small angle
+PASS 10/20/True/True λ, r, inverse, small angle
+PASS 10/20/True/False λ, r, inverse, small angle
+PASS 10/20/False/True λ, r, inverse, small angle
+PASS 10/20/False/False λ, r, inverse, small angle
+PASS defaults
+PASS numbers comma
+PASS range keyboard
+PASS invalid rejected
+PASS plane ring take
+PASS radius to diameter
+PASS diameter to radius
+PASS invalid inverse outside sphere
+PASS complete reset
+PASS screen pointer
+PASS curve pointer rchart
+PASS curve pointer wchart
+PASS layout 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS no JS exceptions / remote requests
+RESULT 78/78
