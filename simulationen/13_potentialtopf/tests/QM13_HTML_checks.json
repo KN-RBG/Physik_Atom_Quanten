@@ -1,0 +1,402 @@
+{
+  "checks": [
+    [
+      "open 1024x768_DPR1",
+      true
+    ],
+    [
+      "32 Python energy cases",
+      true
+    ],
+    [
+      "32 independent energy formula",
+      true
+    ],
+    [
+      "486 exact Python interval values",
+      true
+    ],
+    [
+      "Independent integral quadrature",
+      true
+    ],
+    [
+      "864 complex wave Python comparisons",
+      true
+    ],
+    [
+      "layout 1024x768_DPR1",
+      true
+    ],
+    [
+      "DPR 1024x768_DPR1",
+      true
+    ],
+    [
+      "default controls",
+      true
+    ],
+    [
+      "decimal comma and slider",
+      true
+    ],
+    [
+      "distinct n",
+      true
+    ],
+    [
+      "scan advances",
+      true
+    ],
+    [
+      "scan stops",
+      true
+    ],
+    [
+      "scan restarts",
+      true
+    ],
+    [
+      "pause",
+      true
+    ],
+    [
+      "rewind",
+      true
+    ],
+    [
+      "time enables cycles",
+      true
+    ],
+    [
+      "Im and time",
+      true
+    ],
+    [
+      "superposition enables second controls",
+      true
+    ],
+    [
+      "lower clamp",
+      true
+    ],
+    [
+      "layout 1024x768_DPR1 superposition",
+      true
+    ],
+    [
+      "DPR 1024x768_DPR1 superposition",
+      true
+    ],
+    [
+      "time animation",
+      true
+    ],
+    [
+      "time rewind",
+      true
+    ],
+    [
+      "actual slider",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "open 1366x768_DPR1",
+      true
+    ],
+    [
+      "layout 1366x768_DPR1",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR1",
+      true
+    ],
+    [
+      "default controls",
+      true
+    ],
+    [
+      "decimal comma and slider",
+      true
+    ],
+    [
+      "distinct n",
+      true
+    ],
+    [
+      "scan advances",
+      true
+    ],
+    [
+      "scan stops",
+      true
+    ],
+    [
+      "scan restarts",
+      true
+    ],
+    [
+      "pause",
+      true
+    ],
+    [
+      "rewind",
+      true
+    ],
+    [
+      "time enables cycles",
+      true
+    ],
+    [
+      "Im and time",
+      true
+    ],
+    [
+      "superposition enables second controls",
+      true
+    ],
+    [
+      "lower clamp",
+      true
+    ],
+    [
+      "layout 1366x768_DPR1 superposition",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR1 superposition",
+      true
+    ],
+    [
+      "time animation",
+      true
+    ],
+    [
+      "time rewind",
+      true
+    ],
+    [
+      "actual slider",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "open 1920x1080_DPR1",
+      true
+    ],
+    [
+      "layout 1920x1080_DPR1",
+      true
+    ],
+    [
+      "DPR 1920x1080_DPR1",
+      true
+    ],
+    [
+      "default controls",
+      true
+    ],
+    [
+      "decimal comma and slider",
+      true
+    ],
+    [
+      "distinct n",
+      true
+    ],
+    [
+      "scan advances",
+      true
+    ],
+    [
+      "scan stops",
+      true
+    ],
+    [
+      "scan restarts",
+      true
+    ],
+    [
+      "pause",
+      true
+    ],
+    [
+      "rewind",
+      true
+    ],
+    [
+      "time enables cycles",
+      true
+    ],
+    [
+      "Im and time",
+      true
+    ],
+    [
+      "superposition enables second controls",
+      true
+    ],
+    [
+      "lower clamp",
+      true
+    ],
+    [
+      "layout 1920x1080_DPR1 superposition",
+      true
+    ],
+    [
+      "DPR 1920x1080_DPR1 superposition",
+      true
+    ],
+    [
+      "time animation",
+      true
+    ],
+    [
+      "time rewind",
+      true
+    ],
+    [
+      "actual slider",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "open 1366x768_DPR2",
+      true
+    ],
+    [
+      "layout 1366x768_DPR2",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR2",
+      true
+    ],
+    [
+      "default controls",
+      true
+    ],
+    [
+      "decimal comma and slider",
+      true
+    ],
+    [
+      "distinct n",
+      true
+    ],
+    [
+      "scan advances",
+      true
+    ],
+    [
+      "scan stops",
+      true
+    ],
+    [
+      "scan restarts",
+      true
+    ],
+    [
+      "pause",
+      true
+    ],
+    [
+      "rewind",
+      true
+    ],
+    [
+      "time enables cycles",
+      true
+    ],
+    [
+      "Im and time",
+      true
+    ],
+    [
+      "superposition enables second controls",
+      true
+    ],
+    [
+      "lower clamp",
+      true
+    ],
+    [
+      "layout 1366x768_DPR2 superposition",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR2 superposition",
+      true
+    ],
+    [
+      "time animation",
+      true
+    ],
+    [
+      "time rewind",
+      true
+    ],
+    [
+      "actual slider",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "no JS errors",
+      true
+    ],
+    [
+      "offline no network calls",
+      true
+    ]
+  ],
+  "errors": [],
+  "external": []
+}

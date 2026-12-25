@@ -1,0 +1,100 @@
+PASS open 1024x768_DPR1
+PASS 32 Python energy cases
+PASS 32 independent energy formula
+PASS 486 exact Python interval values
+PASS Independent integral quadrature
+PASS 864 complex wave Python comparisons
+PASS layout 1024x768_DPR1
+PASS DPR 1024x768_DPR1
+PASS default controls
+PASS decimal comma and slider
+PASS distinct n
+PASS scan advances
+PASS scan stops
+PASS scan restarts
+PASS pause
+PASS rewind
+PASS time enables cycles
+PASS Im and time
+PASS superposition enables second controls
+PASS lower clamp
+PASS layout 1024x768_DPR1 superposition
+PASS DPR 1024x768_DPR1 superposition
+PASS time animation
+PASS time rewind
+PASS actual slider
+PASS invalid rejected
+PASS clamp
+PASS reset all
+PASS open 1366x768_DPR1
+PASS layout 1366x768_DPR1
+PASS DPR 1366x768_DPR1
+PASS default controls
+PASS decimal comma and slider
+PASS distinct n
+PASS scan advances
+PASS scan stops
+PASS scan restarts
+PASS pause
+PASS rewind
+PASS time enables cycles
+PASS Im and time
+PASS superposition enables second controls
+PASS lower clamp
+PASS layout 1366x768_DPR1 superposition
+PASS DPR 1366x768_DPR1 superposition
+PASS time animation
+PASS time rewind
+PASS actual slider
+PASS invalid rejected
+PASS clamp
+PASS reset all
+PASS open 1920x1080_DPR1
+PASS layout 1920x1080_DPR1
+PASS DPR 1920x1080_DPR1
+PASS default controls
+PASS decimal comma and slider
+PASS distinct n
+PASS scan advances
+PASS scan stops
+PASS scan restarts
+PASS pause
+PASS rewind
+PASS time enables cycles
+PASS Im and time
+PASS superposition enables second controls
+PASS lower clamp
+PASS layout 1920x1080_DPR1 superposition
+PASS DPR 1920x1080_DPR1 superposition
+PASS time animation
+PASS time rewind
+PASS actual slider
+PASS invalid rejected
+PASS clamp
+PASS reset all
+PASS open 1366x768_DPR2
+PASS layout 1366x768_DPR2
+PASS DPR 1366x768_DPR2
+PASS default controls
+PASS decimal comma and slider
+PASS distinct n
+PASS scan advances
+PASS scan stops
+PASS scan restarts
+PASS pause
+PASS rewind
+PASS time enables cycles
+PASS Im and time
+PASS superposition enables second controls
+PASS lower clamp
+PASS layout 1366x768_DPR2 superposition
+PASS DPR 1366x768_DPR2 superposition
+PASS time animation
+PASS time rewind
+PASS actual slider
+PASS invalid rejected
+PASS clamp
+PASS reset all
+PASS no JS errors
+PASS offline no network calls
+99/99 PASS
