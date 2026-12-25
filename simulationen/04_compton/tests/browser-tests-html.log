@@ -1,0 +1,46 @@
+PASS Offline and defaults
+PASS 9231 independent kinematics + Python, max absolute error 4.66e-10
+PASS display angle, momentum and energy synchronized
+PASS numerical angle label
+PASS display angle, momentum and energy synchronized
+PASS numerical angle label
+PASS display angle, momentum and energy synchronized
+PASS numerical angle label
+PASS display angle, momentum and energy synchronized
+PASS numerical angle label
+PASS display angle, momentum and energy synchronized
+PASS numerical angle label
+PASS display angle, momentum and energy synchronized
+PASS numerical angle label
+PASS scientific display tiny kinetic energy
+PASS invalid input
+PASS display angle, momentum and energy synchronized
+PASS display angle, momentum and energy synchronized
+PASS target at rewind
+PASS scan paused + target
+PASS display angle, momentum and energy synchronized
+PASS display angle, momentum and energy synchronized
+PASS slider after pause
+PASS display angle, momentum and energy synchronized
+PASS manual edit interrupts scan
+PASS full reset
+PASS no document overflow (1024, 768, 1)
+PASS DPR/backing scale
+PASS resize and redraw
+PASS no document overflow (1366, 768, 1)
+PASS DPR/backing scale
+PASS resize and redraw
+PASS no document overflow (1920, 1080, 1)
+PASS DPR/backing scale
+PASS resize and redraw
+PASS no document overflow (1366, 768, 1.25)
+PASS DPR/backing scale
+PASS resize and redraw
+PASS no document overflow (1366, 768, 1.5)
+PASS DPR/backing scale
+PASS resize and redraw
+PASS no document overflow (1366, 768, 2)
+PASS DPR/backing scale
+PASS resize and redraw
+PASS no runtime errors or external resources
+45/45 Prüfgruppen bestanden
