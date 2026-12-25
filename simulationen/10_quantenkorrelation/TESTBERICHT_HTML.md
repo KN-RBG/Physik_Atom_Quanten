@@ -1,0 +1,7 @@
+# QM10 – HTML-Prüfbericht
+
+Freigegebene Python-Basis SHA256 2af901ca73aac5248c7130a086c557ecf005e31b9b10feda70350d6e240a5a1e; HTML SHA256 1b8ff0cd3904810b255d32ecffdf5043db9b815cd3891075d520e766d54a80b9.
+
+48/48 tatsächliche Chromium-Prüfgruppen bestanden. 3.721 unabhängige Winkelpaare gegen trigonometrische cos²/sin²-Wahrscheinlichkeiten und freigegebenes Python (maximale absolute Differenz 2,5·10⁻¹⁶), lokale Marginalen und Normierung, beide theoretischen CHSH-Werte, alle 16 lokalen deterministischen Strategien, fünf deterministisch erzeugte Stichproben mit je 300.000 Paaren einschließlich unabhängiger Einstellungskombinationen und empirischer CHSH-Werte. Reale GUI: alle fünf Lernschritte, zurück/vor, Winkelschnellwahl, Schieberegler und Dezimaleingaben, Grenzwerte und unzulässige Eingaben, Stichprobengröße, leere Korrelation (kein künstlicher Bell-Wert), Start/Pause/Anfang, neuer Stichprobensatz, vollständiger Reset. Direkt offline geöffnet, keine externen Anfragen und keine JS-Fehler. 1024×768, 1366×768, 1920×1080 sowie 1366×768 bei DPR 1,25/1,5/2; Canvas-Backing und Transformation nach Resize/Bell-Redraw geprüft. Zehn echte Screenshots, visuell kontrolliert; feste Bell-Winkel im Lernauftrag explizit und Korrelationswert am Balken entzerrt, vollständigen Test wiederholt. Native Windows- oder Schul-PC-Prüfung nicht möglich; keine Veröffentlichung oder Live-Pages-Prüfung.
+
+Reproduzierbar: `CHROMIUM_PATH=/pfad/zu/chromium python tests/test_browser_html.py` (Python NumPy/Playwright). Protokolle und Screenshots unter tests/.

@@ -1,0 +1,49 @@
+PASS offline direct and defaults
+PASS 3721 independent angle probability checks and Python max 2.5e-16
+PASS CHSH theoretical S=2 and 2sqrt(2)
+PASS 16 deterministic local strategies bound
+PASS mode 1: 300000 deterministic samples
+PASS mode 2: 300000 deterministic samples
+PASS mode 3: 300000 deterministic samples
+PASS mode 4: 300000 deterministic samples
+PASS uniform independent settings and CHSH sampled
+PASS mode 5: 300000 deterministic samples
+PASS uniform independent settings and CHSH sampled
+PASS initial control state
+PASS guided start
+PASS step 2 correlation
+PASS step 3 enables analyzer controls
+PASS preset 0
+PASS preset 45
+PASS preset 90
+PASS decimal entry and model synchronous
+PASS range sync
+PASS invalid entry
+PASS clamp sample count
+PASS step 4 Bell local
+PASS step 5 Bell quantum
+PASS rewind no fake Bell value
+PASS animation pause
+PASS new sample
+PASS previous learning step
+PASS full reset
+PASS no document overflow (1024, 768, 1)
+PASS DPR/backing scale
+PASS resize, repeated redraw / Bell mode
+PASS no document overflow (1366, 768, 1)
+PASS DPR/backing scale
+PASS resize, repeated redraw / Bell mode
+PASS no document overflow (1920, 1080, 1)
+PASS DPR/backing scale
+PASS resize, repeated redraw / Bell mode
+PASS no document overflow (1366, 768, 1.25)
+PASS DPR/backing scale
+PASS resize, repeated redraw / Bell mode
+PASS no document overflow (1366, 768, 1.5)
+PASS DPR/backing scale
+PASS resize, repeated redraw / Bell mode
+PASS no document overflow (1366, 768, 2)
+PASS DPR/backing scale
+PASS resize, repeated redraw / Bell mode
+PASS no runtime errors or external resources
+48/48 Prüfgruppen bestanden
