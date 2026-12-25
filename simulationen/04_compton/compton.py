@@ -45,7 +45,9 @@ class App:
   self.change(k,v)
  def change(self,k,v):
   if self.sync:return
-  lo,hi,step,d=self.limits[k];v=min(hi,max(lo,lo+round((v-lo)/step)*step));self.sync=True;self.p[k]=v;self.values[k].set(v);self.fields[k].set(fmt(v));self.sync=False;self.edited(k);self.request()
+  lo,hi,step,d=self.limits[k];v=min(hi,max(lo,lo+round((v-lo)/step)*step));old=self.p[k];self.sync=True;self.p[k]=v;self.values[k].set(v);self.fields[k].set(fmt(v));self.sync=False
+  if v!=old:self.edited(k)
+  self.request()
  def edited(self,k):pass
  def request(self):
   if self.pending is None:self.pending=self.root.after_idle(self.refresh)
@@ -91,7 +93,12 @@ class Simulation(App):
   for color,desc,symbol in [(BLUE,'Einfallendes Photon',r'\vec p'),(GREEN,'Gestreutes Photon',r'\vec p^{\,\prime}'),(RED,'Elektron nach Stoß',r'\vec p_\mathrm{e}')]:
    row=self.ttk.Frame(self.controls);row.pack(fill='x',pady=1);self.tk.Label(row,text='━',fg=color,bg=BG,font=('DejaVu Sans',17,'bold')).pack(side='left');self.label(row,symbol);self.ttk.Label(row,text='  '+desc).pack(side='left')
   self.vector_read=self.tk.StringVar();self.ttk.Label(self.controls,textvariable=self.vector_read,justify='left',wraplength=252).pack(fill='x',pady=6)
-  self.hint('Freies, anfangs ruhendes Elektron. Pfeillängen entsprechen den Impulsbeträgen relativ zum einfallenden Photon. Keine Teilchenbahnen. Animation: Winkelscan von 0° zum eingestellten Winkel.')
+  self.hint('Freies, anfangs ruhendes Elektron. Pfeillängen entsprechen den Impulsbeträgen relativ zum einfallenden Photon. Keine Teilchenbahnen. Start: Winkelscan von 0° bis zum gewählten Winkel. Winkeländerung: neue Einstellung direkt anzeigen.')
+ def edited(self,k):
+  # A manually chosen angle becomes the displayed physical state immediately.
+  # Rewind/Start still intentionally show the intermediate states of the scan.
+  if k=='b':
+   self.running=False;self.progress=1.;self.play.configure(text='Start')
  def draw(self):
   self.clear();w,b=self.p['w'],self.p['b']*self.progress;wp,e,ep,T,px,py=scatter(w,b);r=math.radians(b);p=np.hypot(px,py);a,c,d,f=self.ax
   # No endpoint labels: these become illegible where vectors meet
@@ -108,15 +115,18 @@ class Simulation(App):
    ax.set_xlim(min(xs)-.18,max(xs)+.18)
    ax.set_ylim(min(min(ys)-.18,-.42),max(max(ys)+.18,.42))
    if not grid:ax.axis('off')
-  a.set_title('Streuung · Impulse vor und nach dem Stoß')
+  target=self.p['b']
+  current_deg=fmt(b,1).replace(',','{,}');target_deg=fmt(target,1).replace(',','{,}')
+  angle_label=r'$\beta='+current_deg+r'^\circ$'
+  if self.progress<1:angle_label+=r' (Scan; Ziel: $'+target_deg+r'^\circ$)'
+  a.set_title('Streuung · Impulse vor und nach dem Stoß\n'+angle_label,fontsize=10,color=INK)
   view(a,[-1,0,q[0],v[0]],[0,q[1],v[1]])
   a.axhline(0,color='#c4ccd2',ls=':',lw=1,zorder=1)
   arrow(a,(-1,0),(0,0),BLUE,lw=5,z=2);arrow(a,(0,0),q,GREEN);arrow(a,(0,0),v,RED)
   a.scatter([0],[0],s=14,c=INK,zorder=1)
-  if b>=12:
+  if b>0:
    rad=min(.30,max(.08,ep/e*.65));a.add_patch(Arc((0,0),2*rad,2*rad,theta1=0,theta2=b,color=GOLD,lw=1.6,zorder=2))
-   # Arc carries no moving text: the numerical angle is fixed below.
-  a.text(.5,.015,r'$\beta='+fmt(b,1).replace(',','{,}')+r'^\circ$',transform=a.transAxes,ha='center',va='bottom',color=GOLD,bbox=dict(facecolor='white',edgecolor='none',pad=1))
+   # Keep a fixed numerical angle in the title: no label crosses a vector.
   c.set_title(r'$\vec p=\vec p^{\,\prime}+\vec p_\mathrm{e}$ · Impulsbilanz')
   view(c,[0,1,q[0]],[0,q[1]],True)
   c.axhline(0,color='#c4ccd2',lw=.8);c.axvline(0,color='#c4ccd2',lw=.8)
