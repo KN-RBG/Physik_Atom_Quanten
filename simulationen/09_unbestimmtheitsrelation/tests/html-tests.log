@@ -1,0 +1,48 @@
+OK Offline default
+parity cases 800 max Python delta 7.771561172376096e-16 independent delta 4.85722573273506e-17
+OK Python and independent equations
+Gaußpaket 0.15 12 3 FFT max delta 1.870031907102998e-14
+OK Actual numerical FFT parity Gaußpaket 0.15
+Gaußpaket 0.7 0 0 FFT max delta 5.256906021600116e-13
+OK Actual numerical FFT parity Gaußpaket 0.7
+Gaußpaket 3 -12 -3 FFT max delta 7.153166947659884e-13
+OK Actual numerical FFT parity Gaußpaket 3
+Gaußpaket 1.2 2.4 0.5 FFT max delta 1.3322676295501878e-15
+OK Actual numerical FFT parity Gaußpaket 1.2
+Einzelspalt (ideal rechteckig) 0.15 12 3 FFT max delta 1.7166823518266483e-14
+OK Actual numerical FFT parity Einzelspalt (ideal rechteckig) 0.15
+Einzelspalt (ideal rechteckig) 0.7 0 0 FFT max delta 1.0502709812953981e-13
+OK Actual numerical FFT parity Einzelspalt (ideal rechteckig) 0.7
+Einzelspalt (ideal rechteckig) 3 -12 -3 FFT max delta 4.5197179332490123e-13
+OK Actual numerical FFT parity Einzelspalt (ideal rechteckig) 3
+Einzelspalt (ideal rechteckig) 1.2 2.4 0.5 FFT max delta 8.051892486093948e-14
+OK Actual numerical FFT parity Einzelspalt (ideal rechteckig) 1.2
+OK Integrated Gaussian normalization and moments
+OK Input width
+OK Input k0
+OK Input chirp
+OK Reject NaN
+OK Reject range
+OK Slider synchronized
+OK FFT enabled
+OK Wave and marks hidden
+OK Rectangular slit mode
+OK Width animation
+OK Pause stable
+OK Parameter change stops animation
+OK Gauss re-enables chirp
+OK Full reset
+OK Layout 1024x768 DPR1
+OK Layout 1024x768 DPR1.25
+OK Layout 1024x768 DPR1.5
+OK Layout 1024x768 DPR2
+OK Layout 1366x768 DPR1
+OK Layout 1366x768 DPR1.25
+OK Layout 1366x768 DPR1.5
+OK Layout 1366x768 DPR2
+OK Layout 1920x1080 DPR1
+OK Layout 1920x1080 DPR1.25
+OK Layout 1920x1080 DPR1.5
+OK Layout 1920x1080 DPR2
+OK No JS errors or HTTP requests
+38 Prüfgruppen bestanden
