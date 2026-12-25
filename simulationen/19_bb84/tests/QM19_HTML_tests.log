@@ -1,0 +1,112 @@
+PASS open 1024x768_DPR1
+PASS 8 Born Python
+PASS 8 independent Born
+PASS 9 expected sift cases
+PASS 4×200000 independent QBER and intercept
+PASS 8×10000 fixed settings
+PASS 100000 independent sample with no replacements
+PASS same 400 Python events statistics and same sample error
+PASS empty no sample/QBER
+PASS layout 1024x768_DPR1
+PASS DPR 1024x768_DPR1
+PASS default state
+PASS same basis deterministic
+PASS 100+1000
+PASS reveal sample
+PASS table rows
+PASS sample change invalidates disclosure
+PASS new sized sample
+PASS new photon invalidates old sample
+PASS selection clears
+PASS basis mismatch all discarded
+PASS no sift sample
+PASS Eve clears
+PASS full intercept statistical QBER
+PASS last event intercepted
+PASS layout 1024x768_DPR1 Eve
+PASS DPR 1024x768_DPR1 Eve
+PASS start pause tempo
+PASS slider and clear
+PASS invalid rejected
+PASS clamp
+PASS 50000 limit
+PASS clear button
+PASS reset all
+PASS open 1366x768_DPR1
+PASS layout 1366x768_DPR1
+PASS DPR 1366x768_DPR1
+PASS default state
+PASS same basis deterministic
+PASS 100+1000
+PASS reveal sample
+PASS table rows
+PASS sample change invalidates disclosure
+PASS new sized sample
+PASS new photon invalidates old sample
+PASS selection clears
+PASS basis mismatch all discarded
+PASS no sift sample
+PASS Eve clears
+PASS full intercept statistical QBER
+PASS last event intercepted
+PASS layout 1366x768_DPR1 Eve
+PASS DPR 1366x768_DPR1 Eve
+PASS start pause tempo
+PASS slider and clear
+PASS invalid rejected
+PASS clamp
+PASS clear button
+PASS reset all
+PASS open 1920x1080_DPR1
+PASS layout 1920x1080_DPR1
+PASS DPR 1920x1080_DPR1
+PASS default state
+PASS same basis deterministic
+PASS 100+1000
+PASS reveal sample
+PASS table rows
+PASS sample change invalidates disclosure
+PASS new sized sample
+PASS new photon invalidates old sample
+PASS selection clears
+PASS basis mismatch all discarded
+PASS no sift sample
+PASS Eve clears
+PASS full intercept statistical QBER
+PASS last event intercepted
+PASS layout 1920x1080_DPR1 Eve
+PASS DPR 1920x1080_DPR1 Eve
+PASS start pause tempo
+PASS slider and clear
+PASS invalid rejected
+PASS clamp
+PASS clear button
+PASS reset all
+PASS open 1366x768_DPR2
+PASS layout 1366x768_DPR2
+PASS DPR 1366x768_DPR2
+PASS default state
+PASS same basis deterministic
+PASS 100+1000
+PASS reveal sample
+PASS table rows
+PASS sample change invalidates disclosure
+PASS new sized sample
+PASS new photon invalidates old sample
+PASS selection clears
+PASS basis mismatch all discarded
+PASS no sift sample
+PASS Eve clears
+PASS full intercept statistical QBER
+PASS last event intercepted
+PASS layout 1366x768_DPR2 Eve
+PASS DPR 1366x768_DPR2 Eve
+PASS start pause tempo
+PASS slider and clear
+PASS invalid rejected
+PASS clamp
+PASS clear button
+PASS reset all
+PASS no JS errors
+PASS offline no network calls
+111/111 PASS

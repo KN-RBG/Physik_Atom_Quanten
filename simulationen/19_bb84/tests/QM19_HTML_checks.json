@@ -1,0 +1,450 @@
+{
+  "checks": [
+    [
+      "open 1024x768_DPR1",
+      true
+    ],
+    [
+      "8 Born Python",
+      true
+    ],
+    [
+      "8 independent Born",
+      true
+    ],
+    [
+      "9 expected sift cases",
+      true
+    ],
+    [
+      "4\u00d7200000 independent QBER and intercept",
+      true
+    ],
+    [
+      "8\u00d710000 fixed settings",
+      true
+    ],
+    [
+      "100000 independent sample with no replacements",
+      true
+    ],
+    [
+      "same 400 Python events statistics and same sample error",
+      true
+    ],
+    [
+      "empty no sample/QBER",
+      true
+    ],
+    [
+      "layout 1024x768_DPR1",
+      true
+    ],
+    [
+      "DPR 1024x768_DPR1",
+      true
+    ],
+    [
+      "default state",
+      true
+    ],
+    [
+      "same basis deterministic",
+      true
+    ],
+    [
+      "100+1000",
+      true
+    ],
+    [
+      "reveal sample",
+      true
+    ],
+    [
+      "table rows",
+      true
+    ],
+    [
+      "sample change invalidates disclosure",
+      true
+    ],
+    [
+      "new sized sample",
+      true
+    ],
+    [
+      "new photon invalidates old sample",
+      true
+    ],
+    [
+      "selection clears",
+      true
+    ],
+    [
+      "basis mismatch all discarded",
+      true
+    ],
+    [
+      "no sift sample",
+      true
+    ],
+    [
+      "Eve clears",
+      true
+    ],
+    [
+      "full intercept statistical QBER",
+      true
+    ],
+    [
+      "last event intercepted",
+      true
+    ],
+    [
+      "layout 1024x768_DPR1 Eve",
+      true
+    ],
+    [
+      "DPR 1024x768_DPR1 Eve",
+      true
+    ],
+    [
+      "start pause tempo",
+      true
+    ],
+    [
+      "slider and clear",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "50000 limit",
+      true
+    ],
+    [
+      "clear button",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "open 1366x768_DPR1",
+      true
+    ],
+    [
+      "layout 1366x768_DPR1",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR1",
+      true
+    ],
+    [
+      "default state",
+      true
+    ],
+    [
+      "same basis deterministic",
+      true
+    ],
+    [
+      "100+1000",
+      true
+    ],
+    [
+      "reveal sample",
+      true
+    ],
+    [
+      "table rows",
+      true
+    ],
+    [
+      "sample change invalidates disclosure",
+      true
+    ],
+    [
+      "new sized sample",
+      true
+    ],
+    [
+      "new photon invalidates old sample",
+      true
+    ],
+    [
+      "selection clears",
+      true
+    ],
+    [
+      "basis mismatch all discarded",
+      true
+    ],
+    [
+      "no sift sample",
+      true
+    ],
+    [
+      "Eve clears",
+      true
+    ],
+    [
+      "full intercept statistical QBER",
+      true
+    ],
+    [
+      "last event intercepted",
+      true
+    ],
+    [
+      "layout 1366x768_DPR1 Eve",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR1 Eve",
+      true
+    ],
+    [
+      "start pause tempo",
+      true
+    ],
+    [
+      "slider and clear",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "clear button",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "open 1920x1080_DPR1",
+      true
+    ],
+    [
+      "layout 1920x1080_DPR1",
+      true
+    ],
+    [
+      "DPR 1920x1080_DPR1",
+      true
+    ],
+    [
+      "default state",
+      true
+    ],
+    [
+      "same basis deterministic",
+      true
+    ],
+    [
+      "100+1000",
+      true
+    ],
+    [
+      "reveal sample",
+      true
+    ],
+    [
+      "table rows",
+      true
+    ],
+    [
+      "sample change invalidates disclosure",
+      true
+    ],
+    [
+      "new sized sample",
+      true
+    ],
+    [
+      "new photon invalidates old sample",
+      true
+    ],
+    [
+      "selection clears",
+      true
+    ],
+    [
+      "basis mismatch all discarded",
+      true
+    ],
+    [
+      "no sift sample",
+      true
+    ],
+    [
+      "Eve clears",
+      true
+    ],
+    [
+      "full intercept statistical QBER",
+      true
+    ],
+    [
+      "last event intercepted",
+      true
+    ],
+    [
+      "layout 1920x1080_DPR1 Eve",
+      true
+    ],
+    [
+      "DPR 1920x1080_DPR1 Eve",
+      true
+    ],
+    [
+      "start pause tempo",
+      true
+    ],
+    [
+      "slider and clear",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "clear button",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "open 1366x768_DPR2",
+      true
+    ],
+    [
+      "layout 1366x768_DPR2",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR2",
+      true
+    ],
+    [
+      "default state",
+      true
+    ],
+    [
+      "same basis deterministic",
+      true
+    ],
+    [
+      "100+1000",
+      true
+    ],
+    [
+      "reveal sample",
+      true
+    ],
+    [
+      "table rows",
+      true
+    ],
+    [
+      "sample change invalidates disclosure",
+      true
+    ],
+    [
+      "new sized sample",
+      true
+    ],
+    [
+      "new photon invalidates old sample",
+      true
+    ],
+    [
+      "selection clears",
+      true
+    ],
+    [
+      "basis mismatch all discarded",
+      true
+    ],
+    [
+      "no sift sample",
+      true
+    ],
+    [
+      "Eve clears",
+      true
+    ],
+    [
+      "full intercept statistical QBER",
+      true
+    ],
+    [
+      "last event intercepted",
+      true
+    ],
+    [
+      "layout 1366x768_DPR2 Eve",
+      true
+    ],
+    [
+      "DPR 1366x768_DPR2 Eve",
+      true
+    ],
+    [
+      "start pause tempo",
+      true
+    ],
+    [
+      "slider and clear",
+      true
+    ],
+    [
+      "invalid rejected",
+      true
+    ],
+    [
+      "clamp",
+      true
+    ],
+    [
+      "clear button",
+      true
+    ],
+    [
+      "reset all",
+      true
+    ],
+    [
+      "no JS errors",
+      true
+    ],
+    [
+      "offline no network calls",
+      true
+    ]
+  ],
+  "errors": [],
+  "external": []
+}
