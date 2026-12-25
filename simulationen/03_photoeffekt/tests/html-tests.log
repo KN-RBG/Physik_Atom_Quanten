@@ -1,0 +1,40 @@
+OK Offline default
+parity cases 800 max Python delta 0.0 independent delta 6.938893903907228e-16
+OK Python and independent equations
+OK Input wavelength
+OK Input irradiance
+OK Input aperture
+OK Input voltage
+OK Reject NaN
+OK Reject out of range
+OK Slider synchronized
+OK Record three values
+OK Fit matches Python
+OK Replace same frequency
+OK Material clears measurement
+OK Threshold no measurement
+OK Light off
+OK No light not recorded
+OK LED locks wavelength
+OK LED wavelength
+OK Filter unlocks wavelength
+OK Holding mode disables voltage
+OK Actual time evolves
+OK Pause stable
+OK Rewind
+OK Change stops and rewinds
+OK Full reset
+OK Layout 1024x768 DPR1
+OK Layout 1024x768 DPR1.25
+OK Layout 1024x768 DPR1.5
+OK Layout 1024x768 DPR2
+OK Layout 1366x768 DPR1
+OK Layout 1366x768 DPR1.25
+OK Layout 1366x768 DPR1.5
+OK Layout 1366x768 DPR2
+OK Layout 1920x1080 DPR1
+OK Layout 1920x1080 DPR1.25
+OK Layout 1920x1080 DPR1.5
+OK Layout 1920x1080 DPR2
+OK No JS errors or HTTP requests
+38 Prüfgruppen bestanden
