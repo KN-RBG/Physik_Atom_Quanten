@@ -1,0 +1,763 @@
+/home/agent/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-f52ooggk because there was an issue with the default path (/home/agent/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Chromium 158.0.8127.0
+PASS offline
+PASS transition (1, 2)
+PASS transition (1, 3)
+PASS transition (1, 4)
+PASS transition (1, 5)
+PASS transition (1, 6)
+PASS transition (1, 7)
+PASS transition (1, 8)
+PASS transition (1, 9)
+PASS transition (1, 10)
+PASS transition (2, 3)
+PASS transition (2, 4)
+PASS transition (2, 5)
+PASS transition (2, 6)
+PASS transition (2, 7)
+PASS transition (2, 8)
+PASS transition (2, 9)
+PASS transition (2, 10)
+PASS transition (3, 4)
+PASS transition (3, 5)
+PASS transition (3, 6)
+PASS transition (3, 7)
+PASS transition (3, 8)
+PASS transition (3, 9)
+PASS transition (3, 10)
+PASS transition (4, 5)
+PASS transition (4, 6)
+PASS transition (4, 7)
+PASS transition (4, 8)
+PASS transition (4, 9)
+PASS transition (4, 10)
+PASS transition (5, 6)
+PASS transition (5, 7)
+PASS transition (5, 8)
+PASS transition (5, 9)
+PASS transition (5, 10)
+PASS transition (6, 7)
+PASS transition (6, 8)
+PASS transition (6, 9)
+PASS transition (6, 10)
+PASS transition (7, 8)
+PASS transition (7, 9)
+PASS transition (7, 10)
+PASS transition (8, 9)
+PASS transition (8, 10)
+PASS transition (9, 10)
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 0, 'incoming': 10.19871544821527, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 0, 'incoming': 10.18871544821527, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 0, 'incoming': 10.208715448215269, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 1, 'incoming': 10.19871544821527, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 1, 'incoming': 10.18871544821527, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 1, 'incoming': 10.208715448215269, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 2, 'incoming': 10.19871544821527, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 2, 'incoming': 10.18871544821527, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 2, 'incoming': 10.208715448215269, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 2, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 0, 'incoming': 12.087366457144022, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 0, 'incoming': 12.077366457144022, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 0, 'incoming': 12.097366457144021, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 1, 'incoming': 12.087366457144022, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 1, 'incoming': 12.077366457144022, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 1, 'incoming': 12.097366457144021, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 2, 'incoming': 12.087366457144022, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 2, 'incoming': 12.077366457144022, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 2, 'incoming': 12.097366457144021, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 3, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 0, 'incoming': 12.748394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 0, 'incoming': 12.738394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 0, 'incoming': 12.758394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 1, 'incoming': 12.748394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 1, 'incoming': 12.738394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 1, 'incoming': 12.758394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 2, 'incoming': 12.748394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 2, 'incoming': 12.738394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 2, 'incoming': 12.758394310269086, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 4, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 0, 'incoming': 13.054355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 0, 'incoming': 13.044355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 0, 'incoming': 13.064355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 1, 'incoming': 13.054355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 1, 'incoming': 13.044355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 1, 'incoming': 13.064355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 2, 'incoming': 13.054355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 2, 'incoming': 13.044355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 2, 'incoming': 13.064355773715544, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 5, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 0, 'incoming': 13.220557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 0, 'incoming': 13.210557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 0, 'incoming': 13.230557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 1, 'incoming': 13.220557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 1, 'incoming': 13.210557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 1, 'incoming': 13.230557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 2, 'incoming': 13.220557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 2, 'incoming': 13.210557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 2, 'incoming': 13.230557062501275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 6, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 0, 'incoming': 13.320771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 0, 'incoming': 13.310771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 0, 'incoming': 13.330771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 1, 'incoming': 13.320771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 1, 'incoming': 13.310771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 1, 'incoming': 13.330771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 2, 'incoming': 13.320771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 2, 'incoming': 13.310771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 2, 'incoming': 13.330771197668922, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 7, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 0, 'incoming': 13.38581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 0, 'incoming': 13.37581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 0, 'incoming': 13.39581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 1, 'incoming': 13.38581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 1, 'incoming': 13.37581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 1, 'incoming': 13.39581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 2, 'incoming': 13.38581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 2, 'incoming': 13.37581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 2, 'incoming': 13.39581402578254, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 8, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 0, 'incoming': 13.430407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 0, 'incoming': 13.420407174604469, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 0, 'incoming': 13.440407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 1, 'incoming': 13.430407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 1, 'incoming': 13.420407174604469, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 1, 'incoming': 13.440407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 2, 'incoming': 13.430407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 2, 'incoming': 13.420407174604469, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 2, 'incoming': 13.440407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 0, 'incoming': 13.462304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 0, 'incoming': 13.452304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 0, 'incoming': 13.472304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 1, 'incoming': 13.462304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 1, 'incoming': 13.452304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 1, 'incoming': 13.472304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 2, 'incoming': 13.462304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 2, 'incoming': 13.452304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 2, 'incoming': 13.472304391644155, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 1, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 0, 'incoming': 1.8886510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 0, 'incoming': 1.8786510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 0, 'incoming': 1.8986510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 1, 'incoming': 1.8886510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 1, 'incoming': 1.8786510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 1, 'incoming': 1.8986510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 2, 'incoming': 1.8886510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 2, 'incoming': 1.8786510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 2, 'incoming': 1.8986510089287536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 3, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 0, 'incoming': 2.5496788620538173, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 0, 'incoming': 2.5396788620538175, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 0, 'incoming': 2.559678862053817, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 1, 'incoming': 2.5496788620538173, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 1, 'incoming': 2.5396788620538175, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 1, 'incoming': 2.559678862053817, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 2, 'incoming': 2.5496788620538173, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 2, 'incoming': 2.5396788620538175, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 2, 'incoming': 2.559678862053817, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 4, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 0, 'incoming': 2.8556403255002754, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 0, 'incoming': 2.8456403255002756, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 0, 'incoming': 2.865640325500275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 1, 'incoming': 2.8556403255002754, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 1, 'incoming': 2.8456403255002756, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 1, 'incoming': 2.865640325500275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 2, 'incoming': 2.8556403255002754, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 2, 'incoming': 2.8456403255002756, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 2, 'incoming': 2.865640325500275, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 5, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 0, 'incoming': 3.0218416142860054, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 0, 'incoming': 3.0118416142860056, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 0, 'incoming': 3.031841614286005, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 1, 'incoming': 3.0218416142860054, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 1, 'incoming': 3.0118416142860056, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 1, 'incoming': 3.031841614286005, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 2, 'incoming': 3.0218416142860054, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 2, 'incoming': 3.0118416142860056, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 2, 'incoming': 3.031841614286005, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 6, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 0, 'incoming': 3.122055749453654, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 0, 'incoming': 3.112055749453654, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 0, 'incoming': 3.1320557494536536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 1, 'incoming': 3.122055749453654, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 1, 'incoming': 3.112055749453654, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 1, 'incoming': 3.1320557494536536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 2, 'incoming': 3.122055749453654, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 2, 'incoming': 3.112055749453654, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 2, 'incoming': 3.1320557494536536, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 7, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 0, 'incoming': 3.1870985775672716, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 0, 'incoming': 3.1770985775672718, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 0, 'incoming': 3.1970985775672713, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 1, 'incoming': 3.1870985775672716, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 1, 'incoming': 3.1770985775672718, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 1, 'incoming': 3.1970985775672713, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 2, 'incoming': 3.1870985775672716, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 2, 'incoming': 3.1770985775672718, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 2, 'incoming': 3.1970985775672713, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 8, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 0, 'incoming': 3.2316917263892004, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 0, 'incoming': 3.2216917263892006, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 0, 'incoming': 3.2416917263892002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 1, 'incoming': 3.2316917263892004, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 1, 'incoming': 3.2216917263892006, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 1, 'incoming': 3.2416917263892002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 2, 'incoming': 3.2316917263892004, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 2, 'incoming': 3.2216917263892006, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 2, 'incoming': 3.2416917263892002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 0, 'incoming': 3.263588943428886, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 0, 'incoming': 3.2535889434288863, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 0, 'incoming': 3.273588943428886, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 1, 'incoming': 3.263588943428886, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 1, 'incoming': 3.2535889434288863, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 1, 'incoming': 3.273588943428886, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 2, 'incoming': 3.263588943428886, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 2, 'incoming': 3.2535889434288863, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 2, 'incoming': 3.273588943428886, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 2, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 0, 'incoming': 0.6610278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 0, 'incoming': 0.6510278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 0, 'incoming': 0.6710278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 1, 'incoming': 0.6610278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 1, 'incoming': 0.6510278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 1, 'incoming': 0.6710278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 2, 'incoming': 0.6610278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 2, 'incoming': 0.6510278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 2, 'incoming': 0.6710278531250636, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 4, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 0, 'incoming': 0.9669893165715217, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 0, 'incoming': 0.9569893165715216, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 0, 'incoming': 0.9769893165715217, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 1, 'incoming': 0.9669893165715217, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 1, 'incoming': 0.9569893165715216, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 1, 'incoming': 0.9769893165715217, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 2, 'incoming': 0.9669893165715217, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 2, 'incoming': 0.9569893165715216, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 2, 'incoming': 0.9769893165715217, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 5, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 0, 'incoming': 1.133190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 0, 'incoming': 1.123190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 0, 'incoming': 1.143190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 1, 'incoming': 1.133190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 1, 'incoming': 1.123190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 1, 'incoming': 1.143190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 2, 'incoming': 1.133190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 2, 'incoming': 1.123190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 2, 'incoming': 1.143190605357252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 6, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 0, 'incoming': 1.2334047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 0, 'incoming': 1.2234047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 0, 'incoming': 1.2434047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 1, 'incoming': 1.2334047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 1, 'incoming': 1.2234047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 1, 'incoming': 1.2434047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 2, 'incoming': 1.2334047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 2, 'incoming': 1.2234047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 2, 'incoming': 1.2434047405249002, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 7, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 0, 'incoming': 1.298447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 0, 'incoming': 1.288447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 0, 'incoming': 1.308447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 1, 'incoming': 1.298447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 1, 'incoming': 1.288447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 1, 'incoming': 1.308447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 2, 'incoming': 1.298447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 2, 'incoming': 1.288447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 2, 'incoming': 1.308447568638518, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 8, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 0, 'incoming': 1.3430407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 0, 'incoming': 1.3330407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 0, 'incoming': 1.3530407174604469, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 1, 'incoming': 1.3430407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 1, 'incoming': 1.3330407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 1, 'incoming': 1.3530407174604469, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 2, 'incoming': 1.3430407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 2, 'incoming': 1.3330407174604468, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 2, 'incoming': 1.3530407174604469, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 0, 'incoming': 1.3749379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 0, 'incoming': 1.3649379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 0, 'incoming': 1.3849379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 1, 'incoming': 1.3749379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 1, 'incoming': 1.3649379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 1, 'incoming': 1.3849379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 2, 'incoming': 1.3749379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 2, 'incoming': 1.3649379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 2, 'incoming': 1.3849379345001325, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 3, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 0, 'incoming': 0.305961463446458, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 0, 'incoming': 0.295961463446458, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 0, 'incoming': 0.31596146344645804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 1, 'incoming': 0.305961463446458, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 1, 'incoming': 0.295961463446458, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 1, 'incoming': 0.31596146344645804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 2, 'incoming': 0.305961463446458, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 2, 'incoming': 0.295961463446458, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 2, 'incoming': 0.31596146344645804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 5, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 0, 'incoming': 0.4721627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 0, 'incoming': 0.4621627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 0, 'incoming': 0.4821627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 1, 'incoming': 0.4721627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 1, 'incoming': 0.4621627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 1, 'incoming': 0.4821627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 2, 'incoming': 0.4721627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 2, 'incoming': 0.4621627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 2, 'incoming': 0.4821627522321884, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 6, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 0, 'incoming': 0.5723768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 0, 'incoming': 0.5623768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 0, 'incoming': 0.5823768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 1, 'incoming': 0.5723768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 1, 'incoming': 0.5623768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 1, 'incoming': 0.5823768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 2, 'incoming': 0.5723768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 2, 'incoming': 0.5623768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 2, 'incoming': 0.5823768873998365, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 7, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 0, 'incoming': 0.6374197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 0, 'incoming': 0.6274197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 0, 'incoming': 0.6474197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 1, 'incoming': 0.6374197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 1, 'incoming': 0.6274197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 1, 'incoming': 0.6474197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 2, 'incoming': 0.6374197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 2, 'incoming': 0.6274197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 2, 'incoming': 0.6474197155134543, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 8, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 0, 'incoming': 0.6820128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 0, 'incoming': 0.6720128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 0, 'incoming': 0.6920128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 1, 'incoming': 0.6820128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 1, 'incoming': 0.6720128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 1, 'incoming': 0.6920128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 2, 'incoming': 0.6820128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 2, 'incoming': 0.6720128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 2, 'incoming': 0.6920128643353832, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 0, 'incoming': 0.7139100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 0, 'incoming': 0.7039100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 0, 'incoming': 0.7239100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 1, 'incoming': 0.7139100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 1, 'incoming': 0.7039100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 1, 'incoming': 0.7239100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 2, 'incoming': 0.7139100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 2, 'incoming': 0.7039100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 2, 'incoming': 0.7239100813750688, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 4, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 0, 'incoming': 0.16620128878573037, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 0, 'incoming': 0.15620128878573036, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 0, 'incoming': 0.17620128878573038, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 1, 'incoming': 0.16620128878573037, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 1, 'incoming': 0.15620128878573036, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 1, 'incoming': 0.17620128878573038, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 2, 'incoming': 0.16620128878573037, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 2, 'incoming': 0.15620128878573036, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 2, 'incoming': 0.17620128878573038, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 6, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 0, 'incoming': 0.26641542395337847, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 0, 'incoming': 0.25641542395337846, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 0, 'incoming': 0.2764154239533785, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 1, 'incoming': 0.26641542395337847, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 1, 'incoming': 0.25641542395337846, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 1, 'incoming': 0.2764154239533785, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 2, 'incoming': 0.26641542395337847, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 2, 'incoming': 0.25641542395337846, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 2, 'incoming': 0.2764154239533785, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 7, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 0, 'incoming': 0.3314582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 0, 'incoming': 0.3214582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 0, 'incoming': 0.3414582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 1, 'incoming': 0.3314582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 1, 'incoming': 0.3214582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 1, 'incoming': 0.3414582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 2, 'incoming': 0.3314582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 2, 'incoming': 0.3214582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 2, 'incoming': 0.3414582520669963, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 8, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 0, 'incoming': 0.3760514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 0, 'incoming': 0.3660514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 0, 'incoming': 0.3860514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 1, 'incoming': 0.3760514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 1, 'incoming': 0.3660514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 1, 'incoming': 0.3860514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 2, 'incoming': 0.3760514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 2, 'incoming': 0.3660514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 2, 'incoming': 0.3860514008889252, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 0, 'incoming': 0.4079486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 0, 'incoming': 0.3979486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 0, 'incoming': 0.4179486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 1, 'incoming': 0.4079486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 1, 'incoming': 0.3979486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 1, 'incoming': 0.4179486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 2, 'incoming': 0.4079486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 2, 'incoming': 0.3979486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 2, 'incoming': 0.4179486179286108, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 5, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 0, 'incoming': 0.1002141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 0, 'incoming': 0.0902141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 0, 'incoming': 0.1102141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 1, 'incoming': 0.1002141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 1, 'incoming': 0.0902141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 1, 'incoming': 0.1102141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 2, 'incoming': 0.1002141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 2, 'incoming': 0.0902141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 2, 'incoming': 0.1102141351676481, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 7, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 0, 'incoming': 0.1652569632812659, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 0, 'incoming': 0.1552569632812659, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 0, 'incoming': 0.17525696328126592, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 1, 'incoming': 0.1652569632812659, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 1, 'incoming': 0.1552569632812659, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 1, 'incoming': 0.17525696328126592, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 2, 'incoming': 0.1652569632812659, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 2, 'incoming': 0.1552569632812659, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 2, 'incoming': 0.17525696328126592, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 8, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 0, 'incoming': 0.20985011210319482, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 0, 'incoming': 0.1998501121031948, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 0, 'incoming': 0.21985011210319483, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 1, 'incoming': 0.20985011210319482, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 1, 'incoming': 0.1998501121031948, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 1, 'incoming': 0.21985011210319483, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 2, 'incoming': 0.20985011210319482, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 2, 'incoming': 0.1998501121031948, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 2, 'incoming': 0.21985011210319483, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 0, 'incoming': 0.2417473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 0, 'incoming': 0.2317473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 0, 'incoming': 0.2517473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 1, 'incoming': 0.2417473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 1, 'incoming': 0.2317473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 1, 'incoming': 0.2517473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 2, 'incoming': 0.2417473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 2, 'incoming': 0.2317473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 2, 'incoming': 0.2517473291428804, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 6, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 0, 'incoming': 0.0650428281136178, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 0, 'incoming': 0.055042828113617805, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 0, 'incoming': 0.0750428281136178, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 1, 'incoming': 0.0650428281136178, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 1, 'incoming': 0.055042828113617805, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 1, 'incoming': 0.0750428281136178, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 2, 'incoming': 0.0650428281136178, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 2, 'incoming': 0.055042828113617805, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 2, 'incoming': 0.0750428281136178, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 8, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 0, 'incoming': 0.10963597693554672, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 0, 'incoming': 0.09963597693554672, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 0, 'incoming': 0.11963597693554671, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 1, 'incoming': 0.10963597693554672, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 1, 'incoming': 0.09963597693554672, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 1, 'incoming': 0.11963597693554671, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 2, 'incoming': 0.10963597693554672, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 2, 'incoming': 0.09963597693554672, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 2, 'incoming': 0.11963597693554671, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 0, 'incoming': 0.1415331939752323, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 0, 'incoming': 0.1315331939752323, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 0, 'incoming': 0.15153319397523232, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 1, 'incoming': 0.1415331939752323, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 1, 'incoming': 0.1315331939752323, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 1, 'incoming': 0.15153319397523232, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 2, 'incoming': 0.1415331939752323, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 2, 'incoming': 0.1315331939752323, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 2, 'incoming': 0.15153319397523232, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 7, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 0, 'incoming': 0.04459314882192891, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 0, 'incoming': 0.03459314882192891, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 0, 'incoming': 0.054593148821928915, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 1, 'incoming': 0.04459314882192891, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 1, 'incoming': 0.03459314882192891, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 1, 'incoming': 0.054593148821928915, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 2, 'incoming': 0.04459314882192891, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 2, 'incoming': 0.03459314882192891, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 2, 'incoming': 0.054593148821928915, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 9, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 0, 'incoming': 0.0764903658616145, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 0, 'incoming': 0.06649036586161451, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 0, 'incoming': 0.0864903658616145, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 1, 'incoming': 0.0764903658616145, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 1, 'incoming': 0.06649036586161451, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 1, 'incoming': 0.0864903658616145, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 2, 'incoming': 0.0764903658616145, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 2, 'incoming': 0.06649036586161451, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 2, 'incoming': 0.0864903658616145, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 8, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 0, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 0, 'incoming': 0.031897217039685594, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 0, 'incoming': 0.02189721703968559, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 0, 'incoming': 0.041897217039685596, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 0, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 1, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 1, 'incoming': 0.031897217039685594, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 1, 'incoming': 0.02189721703968559, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 1, 'incoming': 0.041897217039685596, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 1, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 2, 'incoming': 0, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 2, 'incoming': 0.031897217039685594, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 2, 'incoming': 0.02189721703968559, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 2, 'incoming': 0.041897217039685596, 'series': 0, 'zoom': False}
+PASS outcome {'lower': 9, 'upper': 10, 'mode': 2, 'incoming': 16, 'series': 0, 'zoom': False}
+PASS series 7 counts
+PASS known Hα Hβ and Lyman α
+PASS preset 0
+PASS preset 1
+PASS preset 2
+PASS preset 3
+PASS preset 4
+PASS preset 5
+PASS preset 6
+PASS start defaults and no incoming
+PASS native slider
+PASS entry level
+PASS reject crossed levels
+PASS decimal comma
+PASS match resonance
+PASS animation advances
+PASS pause stable
+PASS completed discrete change
+PASS rewind
+PASS nonresonance no transition
+PASS stoß surplus
+PASS click spectrum visible
+PASS click spectrum spectrum
+PASS reset all
+PASS layout Emission 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Absorption 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Stoss 1024 768 DPR 1: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Emission 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Absorption 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Stoss 1366 768 DPR 1.25: {'w': 1366, 'h': 768, 'can': True, 'controls': True}
+PASS layout Emission 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Absorption 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Stoss 1920 1080 DPR 1.5: {'w': 1920, 'h': 1080, 'can': True, 'controls': True}
+PASS layout Emission 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Absorption 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS layout Stoss 1024 768 DPR 2: {'w': 1024, 'h': 768, 'can': True, 'controls': True}
+PASS no JS exceptions / remote requests
+ERRORS [] REMOTE []
+RESULT 758/758
