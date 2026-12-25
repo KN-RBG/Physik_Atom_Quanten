@@ -16,12 +16,12 @@ def monte(U,G,K,w,gas,count=160000):
    pos=np.maximum(pos,(j*EX-E)/A)+rng.exponential(FREE_PATH,count)
    active&=pos<=1;N+=active
  return np.mean(E+A-EX*N>=G-1e-12)
-for U,G,K,w,gas in itertools.product([0,2,4.9,6.25,9.8,11.15,16.05,25],[0,1.5,3],[0,.5],[0,.65,1.5],[True,False]):
+for U,G,K,w,gas in itertools.product([0,2,4.9,6.25,9.8,11.15,16.05,25,28],[0,1.5,3],[0,.5],[0,.65,1.5],[True,False]):
  f=fraction(U,G,K,w,gas)
  approx=monte(U,G,K,w,gas)
  worst=max(worst,abs(f-approx))
  check(0<=f<=1 and abs(f-approx)<.012,"unabhängiger kontinuierlicher Stoßweg / Durchlassquote")
- check(0<=current(U,G,K,w,gas)<=4 and (U>K or current(U,G,K,w,gas)==0),"Stromgrenzen")
+ check(0<=current(U,G,K,w,gas)<=supply(U,K)+1e-12 and (U>K or current(U,G,K,w,gas)==0),"Stromgrenzen")
  if gas:
   fine=float(fractions([U],G,K,w,gas,steps=640)[0])
   convergence=max(convergence,abs(f-fine))
@@ -33,11 +33,22 @@ for E0,U,G,K,gas,seed in itertools.product([0,.3,1.5],[0,4.9,9.8,12,25],[0,1.5,3
  check(all(E0+A*t-(j+1)*EX>=-1e-10 for j,t in enumerate(c)),"Anregung erst ab Schwelle")
  check(ok==(en>=G-1e-12) and (ok or end<1.25),"Gegenfeld-Grenzfall")
  check(abs(e[-1]-(max(0,en-G) if ok else 0))<1e-10,"Endenergie")
-u,v=curve(1.5,.5,1.1,False)
+u,v=curve(1.5,.5,1.5,False)
 check(np.min(np.diff(v))>=-1e-12,"Vakuum-Kennlinie monoton")
-u,v=curve(1.5,.5,1.1,True)
+u,v=curve(1.5,.5,1.5,True)
 mins=np.where((v[1:-1]<v[:-2])&(v[1:-1]<v[2:])&(u[1:-1]>4))[0]+1
-check(len(mins)==4 and np.all(v[mins]>.1),"Standardkennlinie: 4 Minima, kein periodischer Nullstrom")
+check(len(mins)==5 and np.all(v[mins]>.1),"Standardkennlinie: 5 Minima, kein periodischer Nullstrom")
 check(np.allclose(np.diff(u[mins]),EX,atol=.11),"Minimaabstände ca. 4,9 V")
 check(np.all(np.diff(v[mins])>0),"Steigende Minima durch endliche freie Wege")
+peaks=peak_indices(u,v)
+check(len(peaks)==5 and np.allclose(np.diff(u[peaks]),EX,atol=.11),"Standardkennlinie: fünf erkennbare Maxima und Abstände ca. 4,9 V")
+check(np.all(peaks<mins) and np.all(mins[:-1]<peaks[1:]),"Abwechselnde Strommaxima und -minima")
+check(np.all(np.diff(v[peaks])>0),"Ansteigende Maxima ohne vorzeitige Sättigung")
+check(np.all(np.diff(v[peaks]-v[mins])>0),"Zunehmende absolute Wellenhöhe")
+check(v[-1]>v[peaks[-1]] and v[-1]>v[mins[-1]],"Erneuter Stromanstieg nach fünftem Minimum")
+for j in range(1,11):
+ check(abs(supply(2*j,.5)-I_REF*((2*j-.5)/25)**1.5)<1e-12,"Normierte steigende Emissionshülle")
+check(len(peak_indices(*curve(0,.5,1.5,True)))==0,"Keine künstlichen Maxima ohne Gegenfeld")
+print("Maxima (V, nA):",list(zip(u[peaks].tolist(),v[peaks].tolist())))
+print("Minima (V, nA):",list(zip(u[mins].tolist(),v[mins].tolist())))
 print(n,"passed; max Monte-Carlo-Abweichung",worst,"max Gitterabstand",convergence)

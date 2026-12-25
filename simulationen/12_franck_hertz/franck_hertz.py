@@ -92,7 +92,28 @@ def fmt(v,n=3):
     if abs(v)<.5*10**(-n):v=0.
     return (f"{v:.{n}f}".rstrip("0").rstrip(".") if n else f"{v:.0f}").replace(".",",").replace("-","−")
 def effective(U,K):return max(0.,U-K)
-def supply(U,K):return 4*(1-math.exp(-effective(U,K)/5)) # µA, illustrative monotonic envelope
+# Illustrative current envelope in a space-charge-like rising regime.
+# Arbitrary educational normalization (50 nA at 25 V effective acceleration),
+# not a measured characteristic or calibrated tube model.
+U_MAX=28.0
+I_REF=50.0
+
+def supply(U,K):return I_REF*(effective(U,K)/25.)**1.5 # nA
+
+def peak_indices(us,vs):
+    """Resolve visible local maxima; tiny numerical ripples are not peaks."""
+    us,vs=np.asarray(us),np.asarray(vs)
+    if len(us)<3 or not np.any(vs>0):return np.array([],int)
+    tol=.004*max(vs)
+    peaks=[]
+    for i in np.flatnonzero((vs[1:-1]>vs[:-2])&(vs[1:-1]>=vs[2:]))+1:
+        left=vs[(us>=us[i]-EX/2)&(us<=us[i])]
+        right=vs[(us>=us[i])&(us<=us[i]+EX/2)]
+        if vs[i]-min(left)<tol or vs[i]-min(right)<tol:continue
+        if peaks and us[i]-us[peaks[-1]]<EX/2:
+            if vs[i]>vs[peaks[-1]]:peaks[-1]=i
+        else:peaks.append(i)
+    return np.array(peaks,int)
 # Finite free path in a uniform model field; fraction of the acceleration length.
 # The same exponential waiting-distance model drives trajectories and the mean curve.
 FREE_PATH=.075
@@ -150,7 +171,7 @@ def fraction(U,G,K,w,gas):
 def current(U,G,K,w,gas):return supply(U,K)*fraction(U,G,K,w,gas)
 @_lru_cache(maxsize=24)
 def curve(G,K,w,gas):
-    us=np.linspace(0,25,501)
+    us=np.linspace(0,U_MAX,int(U_MAX*20)+1)
     return us,np.array([supply(u,K) for u in us])*fractions(us,G,K,w,gas)
 def energy_profile(E0,U,G,K,gas,seed=0):
     A=effective(U,K);positions=collisions(E0,U,K,gas,seed);xs=[0.];es=[E0];lost=0.
@@ -161,7 +182,7 @@ def energy_profile(E0,U,G,K,gas,seed=0):
     final=1.25 if collect or G==0 else 1+.25*end/G
     xs.append(final);es.append(max(0.,end-G) if collect else 0.)
     return np.array(xs),np.array(es),positions,collect,final
-SPECS=[("U",r"$U_\mathrm{B}$ / V",0,25,.1,12),("G",r"$U_\mathrm{G}$ / V",0,3,.05,1.5),("K",r"$U_\mathrm{K}$ / V",0,2,.05,.5),("w",r"$w$ / eV",0,1.5,.05,1.1),("speed","Tempo / ×",.25,3,.25,1)]
+SPECS=[("U",r"$U_\mathrm{B}$ / V",0,U_MAX,.1,12),("G",r"$U_\mathrm{G}$ / V",0,3,.05,1.5),("K",r"$U_\mathrm{K}$ / V",0,2,.05,.5),("w",r"$w$ / eV",0,1.5,.05,1.5),("speed","Tempo / ×",.25,3,.25,1)]
 class App:
     def __init__(self,root):
         import tkinter as tk
@@ -178,7 +199,8 @@ class App:
         m=ttk.LabelFrame(left,text="Versuch",padding=4);m.pack(fill="x");self.gas=tk.BooleanVar(value=True);self.rad={}
         for val,t in [(True,"Quecksilberdampf (Hg)"),(False,"Vakuum")]:
             w=ttk.Radiobutton(m,text=t,variable=self.gas,value=val,command=self.change_mode);w.pack(anchor="w");self.rad[val]=w
-        self.compare=tk.BooleanVar(value=True);self.comparecheck=ttk.Checkbutton(m,text="Beide Kennlinien anzeigen",variable=self.compare,command=self.render);self.comparecheck.pack(anchor="w")
+        self.compare=tk.BooleanVar(value=False);self.comparecheck=ttk.Checkbutton(m,text="Beide Kennlinien anzeigen",variable=self.compare,command=self.render);self.comparecheck.pack(anchor="w")
+        self.peakmarks=tk.BooleanVar(value=True);self.peakcheck=ttk.Checkbutton(m,text="Abstände der Strommaxima",variable=self.peakmarks,command=self.render);self.peakcheck.pack(anchor="w")
         par=ttk.LabelFrame(left,text="Versuchsparameter",padding=4);par.pack(fill="x");par.columnconfigure(1,weight=1)
         self.p={z[0]:z[-1] for z in SPECS};self.vars={};self.scales={};self.entries={};self.spec={z[0]:z for z in SPECS};self.busy=True
         for i,z in enumerate(SPECS):
@@ -231,8 +253,8 @@ class App:
         now=time.monotonic();dt=(now-self.last)*self.p["speed"];self.last=now;self.tau+=dt*.4
         if self.tau>=1:self.tau%=1;self.E0=float(self.rng.beta(2,2)*self.p["w"]);self.seed=int(self.rng.integers(0,2**32))
         if self.scan.get():
-            self.p["U"]=min(25.,self.p["U"]+dt*2);self.sync()
-            if self.p["U"]>=25:self.stop()
+            self.p["U"]=min(U_MAX,self.p["U"]+dt*2);self.sync()
+            if self.p["U"]>=U_MAX:self.stop()
         self.render();self.root.update_idletasks()
         if self.running:self.job=self.root.after(85,self.tick)
     def new_electron(self):
@@ -244,7 +266,7 @@ class App:
         self.measurements.append((p["U"],v,self.gas.get()));self.status.set("Virtueller Messpunkt: 400 zufällige Durchgänge.");self.render()
     def clear_measurements(self):self.measurements=[];self.status.set("Messreihe gelöscht.");self.render()
     def reset(self):
-        self.stop();self.p={z[0]:z[-1] for z in SPECS};self.gas.set(True);self.compare.set(True);self.scan.set(False);self.E0=self.p["w"]/2;self.seed=0;self.tau=0;self.measurements=[];self.sync();self.render()
+        self.stop();self.p={z[0]:z[-1] for z in SPECS};self.gas.set(True);self.compare.set(False);self.peakmarks.set(True);self.scan.set(False);self.E0=self.p["w"]/2;self.seed=0;self.tau=0;self.measurements=[];self.sync();self.render()
     def close(self):self.stop();self.root.destroy()
     def axes(self,a,title,xlab,ylab):
         a.clear();a.set_title(title,fontsize=11,color=NAVY,pad=7);a.set_xlabel(xlab,fontsize=10);a.set_ylabel(ylab,fontsize=10);a.tick_params(labelsize=9)
@@ -269,14 +291,26 @@ class App:
         a=self.ax1;self.axes(a,"Kinetische Energie",r"$x/l_\mathrm{B}$",r"$E_\mathrm{kin}$ / eV")
         a.plot(x,e,c=BLUE,lw=2);a.axvline(1,c=MUTED,ls=":");a.axhline(G,c=RED,ls="--",lw=1,label=r"$eU_\mathrm{G}$")
         a.scatter(pos,np.interp(pos,x,e),c=col,s=30,zorder=5);a.set_xlim(0,1.27);a.set_ylim(0,max(6,1.12*max(e),G+.4));a.legend(loc="upper right",fontsize=8)
-        b=self.ax2;self.axes(b,"Modellkennlinie (keine Messdaten) und virtuelle Messpunkte",r"$U_\mathrm{B}$ / V",r"$I_\mathrm{A}$ / µA")
-        us=np.linspace(0,25,501)
+        b=self.ax2;self.axes(b,"Modellkennlinie (keine Messdaten) und virtuelle Messpunkte",r"$U_\mathrm{B}$ / V",r"$I_\mathrm{A}$ / nA")
+        us=np.linspace(0,U_MAX,int(U_MAX*20)+1)
         for g,c,t in [(False,MUTED,"Vakuum"),(True,BLUE,"Hg-Dampf")]:
             if self.compare.get() or g==gas:b.plot(*curve(G,K,w,g),c=c,lw=2 if g==gas else 1.4,ls="-" if g else "--",label=t)
             points=[(u,v) for u,v,gg in self.measurements if gg==g]
             if points and (self.compare.get() or g==gas):b.scatter(*np.array(points).T,s=22,c=c,marker="x",label=t+" Messung")
-        I=current(U,G,K,w,gas);b.scatter(U,I,c=RED,s=35,zorder=5);b.axvline(U,c=RED,alpha=.5,ls=":");b.set_xlim(0,25);b.set_ylim(0,4.35);b.legend(loc="upper left",fontsize=8,ncol=2)
-        self.read.set("Anregungen: "+str(len(coll))+"\n$E_\\mathrm{Start}$ = "+fmt(self.E0,3)+" eV\n$E_\\mathrm{Netz}$ = "+fmt(exit_energy(self.E0,U,K,gas,self.seed),3)+" eV\n$ I_\\mathrm{A}$ = "+fmt(I,3)+" µA\nMesspunkte: "+str(len(self.measurements)))
+        I=current(U,G,K,w,gas);b.scatter(U,I,c=RED,s=35,zorder=5);b.axvline(U,c=RED,alpha=.5,ls=":");b.set_xlim(0,U_MAX)
+        ymax=supply(U_MAX,K);b.set_ylim(0,1.15*ymax)
+        if self.peakmarks.get() and (self.compare.get() or gas):
+            ux,iy=curve(G,K,w,True);peaks=peak_indices(ux,iy)
+            if len(peaks)>1:
+                b.scatter(ux[peaks],iy[peaks],s=20,facecolors="white",edgecolors=BLUE,zorder=4)
+                for i,j in zip(peaks,peaks[1:]):
+                    y=max(iy[i],iy[j])+.045*ymax
+                    b.plot([ux[i],ux[i]],[iy[i],y],c=MUTED,lw=.75,ls=":")
+                    b.plot([ux[j],ux[j]],[iy[j],y],c=MUTED,lw=.75,ls=":")
+                    b.annotate("",xy=(ux[j],y),xytext=(ux[i],y),arrowprops=dict(arrowstyle="<->",color=MUTED,lw=.85))
+                    b.annotate(fmt(ux[j]-ux[i],2)+" V",((ux[i]+ux[j])/2,y),xytext=(0,3),textcoords="offset points",ha="center",va="bottom",fontsize=8,color=INK)
+        b.legend(loc="upper left",fontsize=8,ncol=2)
+        self.read.set("Anregungen: "+str(len(coll))+"   ·   Messpunkte: "+str(len(self.measurements))+"\n$E_\\mathrm{Start}$ = "+fmt(self.E0,3)+" eV\n$E_\\mathrm{Netz}$ = "+fmt(exit_energy(self.E0,U,K,gas,self.seed),3)+" eV\n$ I_\\mathrm{A}$ = "+fmt(I,3)+" nA")
         self.canvas.draw_idle()
 if __name__=="__main__":
     import tkinter as tk

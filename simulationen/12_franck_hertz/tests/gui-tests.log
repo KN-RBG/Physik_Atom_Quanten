@@ -8,6 +8,7 @@ PASS Slider
 PASS Virtueller Messpunkt
 PASS Vakuum
 PASS Vakuum-Messwert
+PASS Vergleich ein
 PASS Vergleich aus
 PASS Messreihe löschen
 PASS Neues Elektron
@@ -16,6 +17,10 @@ PASS Pause stabil
 PASS Anfang
 PASS Spannungsscan
 PASS Vollständiger Reset
+PASS Vier Maxima-Abstände (Pfeil und Beschriftung je Abstand)
+PASS Abstandsmarken aus
+PASS Abstandsmarken ein
+PASS Achse nA und Bereich 0 bis 28 V
 PASS Screenshot QM12_Hg_1000x690
 PASS Screenshot QM12_Vakuum_1000x690
 PASS Screenshot QM12_Hg_1326x722
@@ -24,5 +29,6 @@ PASS Screenshot QM12_Hg_1600x900
 PASS Screenshot QM12_Vakuum_1600x900
 PASS Gegenfeld-Fall tatsächlich reflektiert
 PASS Screenshot QM12_Gegenfeld_1600x900
+PASS Screenshot QM12_Vergleich_1600x900
 PASS keine Callback-Ausnahmen
-27 passed
+33 passed
