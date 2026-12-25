@@ -1,0 +1,5217 @@
+[
+  {
+    "name": "Freigegebener Python-SHA",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Offline-Start",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Hg-Standard ohne Vakuum, Maxima an",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe U",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe G",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe K",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe w",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Eingabe speed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "NaN abgelehnt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Virtueller Messpunkt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vakuum",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vakuum-Messwert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vergleich an",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Messreihe löschen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Neue Startenergie",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Animation und Pause",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Pause hält Zustand",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Scan erhöht Spannung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Maxima aus",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Maxima an",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "nA und U-Max 28",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (0, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (0, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (2, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (2, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (4.9, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (4.9, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (6.25, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (6.25, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (9.8, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (9.8, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (11.15, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (11.15, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (16.05, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (16.05, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (25, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (25, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 0, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 1.5, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0.5, 0, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0.5, 0, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0.5, 0.65, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0.5, 0.65, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0.5, 1.5, True)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität (28, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Unabhängige MC-Durchlassquote (28, 3, 0.5, 1.5, False)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Komplette Standardkurve 561 Punkte",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Fünf Maxima, 4,90 V",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Wachsende Maxima/Minima/Tiefen, Anstieg nach fünftem Minimum",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 0, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 4.9, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 9.8, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 12, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0, 28, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 0, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 4.9, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 9.8, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 12, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (0.3, 28, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 0, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 4.9, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 9.8, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 12, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 0, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 1.5, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0.5, True, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0.5, True, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0.5, False, 0)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Energiebilanz, Stoßschwellen, Gegenfeld (1.5, 28, 3, 0.5, False, 19)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Layout/DPR 1024x768/1",
+    "passed": true,
+    "detail": "{'sw': 1024, 'sh': 768, 'cs': [[357.828125, 270.21875, 358, 270], [357.828125, 271, 358, 271], [737.53125, 296.765625, 738, 297]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/1.25",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 267.578125, 633, 334], [506.328125, 268.359375, 633, 335], [1034.53125, 293.921875, 1293, 367]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/1.5",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 267.578125, 759, 401], [506.328125, 268.359375, 759, 403], [1034.53125, 293.921875, 1552, 441]]}"
+  },
+  {
+    "name": "Layout/DPR 1366x768/2",
+    "passed": true,
+    "detail": "{'sw': 1366, 'sh': 768, 'cs': [[506.328125, 267.578125, 1013, 535], [506.328125, 268.359375, 1013, 537], [1034.53125, 293.921875, 2069, 588]]}"
+  },
+  {
+    "name": "Layout/DPR 1920x1080/1",
+    "passed": true,
+    "detail": "{'sw': 1920, 'sh': 1080, 'cs': [[716.25, 404.109375, 716, 404], [716.25, 404.921875, 716, 405], [1460, 441.984375, 1460, 442]]}"
+  },
+  {
+    "name": "Resize ohne Zustandsverlust",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Keine JS-Fehler",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "Keine externen Ressourcen",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html12/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html12/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html12/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html12/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html12/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-qm/html12/simulation.html']"
+  }
+]
