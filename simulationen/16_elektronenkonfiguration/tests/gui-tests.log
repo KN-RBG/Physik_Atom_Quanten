@@ -1,1 +1,62 @@
-20/20 GUI Prüfgruppen
+PASS 1 Default Elemente
+PASS 2 Modellwahl elements
+PASS 3 Z nur im Elementemodell
+PASS 4 Quantenzahlen nur bei H
+PASS 5 Nur passende Diagramme
+PASS 6 Plotgrenzen 1000
+PASS 7 Bedienelemente sichtbar 1000
+PASS 8 Überschrift nicht abgeschnitten
+PASS 9 Plotgrenzen 1336
+PASS 10 Bedienelemente sichtbar 1336
+PASS 11 Überschrift nicht abgeschnitten
+PASS 12 Plotgrenzen 1600
+PASS 13 Bedienelemente sichtbar 1600
+PASS 14 Überschrift nicht abgeschnitten
+PASS 15 Modellwahl hydrogen
+PASS 16 Z nur im Elementemodell
+PASS 17 Quantenzahlen nur bei H
+PASS 18 Nur passende Diagramme
+PASS 19 Plotgrenzen 1000
+PASS 20 Bedienelemente sichtbar 1000
+PASS 21 Plotgrenzen 1336
+PASS 22 Bedienelemente sichtbar 1336
+PASS 23 Plotgrenzen 1600
+PASS 24 Bedienelemente sichtbar 1600
+PASS 25 Modellwahl elements
+PASS 26 Z nur im Elementemodell
+PASS 27 Quantenzahlen nur bei H
+PASS 28 Nur passende Diagramme
+PASS 29 Aufbaufolge unten nach oben
+PASS 30 Chrom
+PASS 31 Kupfer
+PASS 32 Z-Direkteingabe und synchroner Slider
+PASS 33 Anfang
+PASS 34 Anfang: keine Elektronen
+PASS 35 Aufbauanimation
+PASS 36 Aufbau startet unten
+PASS 37 Modellwahl hydrogen
+PASS 38 Z nur im Elementemodell
+PASS 39 Quantenzahlen nur bei H
+PASS 40 Nur passende Diagramme
+PASS 41 Modellwechsel stoppt Animation
+PASS 42 H immer Z=1, Elementwahl bleibt getrennt
+PASS 43 Erlaubte Emission
+PASS 44 H-Anfang ohne Übergangspfeil
+PASS 45 H-Animation: Übergangspfeil sichtbar
+PASS 46 Pause
+PASS 47 Anfangsquantenzahlen begrenzt
+PASS 48 Endquantenzahlen begrenzt
+PASS 49 Verboten: kein E1-Pfeil
+PASS 50 Modellwahl elements
+PASS 51 Z nur im Elementemodell
+PASS 52 Quantenzahlen nur bei H
+PASS 53 Nur passende Diagramme
+PASS 54 Elementwahl persistent
+PASS 55 Modellwahl hydrogen
+PASS 56 Z nur im Elementemodell
+PASS 57 Quantenzahlen nur bei H
+PASS 58 Nur passende Diagramme
+PASS 59 H-Einstellung persistent
+PASS 60 Startwerte bei gewähltem Modell
+PASS 61 Keine Callback-Fehler
+61/61 GUI Prüfgruppen
